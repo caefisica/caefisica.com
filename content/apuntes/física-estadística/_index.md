@@ -29,6 +29,7 @@ São Paulo. Estos capítulos ya están en español:
 6. [Formalismo de Gibbs]({{< relref "6-formalismo-de-gibbs" >}})
 7. [Formalismo de Gibbs para sistemas
    cuánticos]({{< relref "7-sistemas-cuánticos" >}})
+8. [Las leyes de la termodinámica]({{< relref "8-leyes-de-la-termodinámica" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).

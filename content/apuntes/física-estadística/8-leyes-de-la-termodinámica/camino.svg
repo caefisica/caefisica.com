@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 224" font-size="13" fill="var(--muted)">
+<path d="M62 20V196" stroke="var(--line)"/><text x="62.0" y="214.0" text-anchor="middle" fill="var(--fg)">λ<tspan dy='4' font-size='10'>0</tspan></text>
+<path d="M152 20V196" stroke="var(--line)"/><text x="152.0" y="214.0" text-anchor="middle" fill="var(--fg)">λ<tspan dy='4' font-size='10'>1</tspan></text>
+<path d="M242 20V196" stroke="var(--line)"/><text x="242.0" y="214.0" text-anchor="middle" fill="var(--fg)">λ<tspan dy='4' font-size='10'>2</tspan></text>
+<path d="M332 20V196" stroke="var(--line)"/><text x="332.0" y="214.0" text-anchor="middle" fill="var(--fg)">λ<tspan dy='4' font-size='10'>3</tspan></text>
+<text x="395.0" y="214.0" text-anchor="middle" font-weight="600" fill="var(--fg)">λ</text>
+<text x="14.0" y="16.0" text-anchor="start" font-weight="600" fill="var(--fg)">Estado</text>
+<path d="M62.0 168.0L147.0 168.0" stroke="var(--accent)" stroke-width="2.5"/><path d="M152.0 168.0L143.8 164.3L143.8 171.7Z" fill="var(--accent)"/>
+<path d="M152.0 168.0L152.0 82.0" stroke="var(--fg)" stroke-width="2.5"/><path d="M152.0 77.0L148.3 85.2L155.7 85.2Z" fill="var(--fg)"/>
+<path d="M152.0 72.0L237.0 72.0" stroke="var(--accent)" stroke-width="2.5"/><path d="M242.0 72.0L233.8 68.3L233.8 75.7Z" fill="var(--accent)"/>
+<path d="M242.0 72.0L242.0 110.0" stroke="var(--fg)" stroke-width="2.5"/><path d="M242.0 115.0L245.7 106.8L238.3 106.8Z" fill="var(--fg)"/>
+<path d="M242.0 120.0L327.0 120.0" stroke="var(--accent)" stroke-width="2.5"/><path d="M332.0 120.0L323.8 116.3L323.8 123.7Z" fill="var(--accent)"/>
+<path d="M332.0 120.0L332.0 50.0" stroke="var(--fg)" stroke-width="2.5"/><path d="M332.0 45.0L328.3 53.2L335.7 53.2Z" fill="var(--fg)"/>
+<circle cx="62" cy="168" r="4.5" fill="var(--fg)"/><text x="52.0" y="173.0" text-anchor="end" font-weight="600" fill="var(--fg)">X<tspan dy='4' font-size='10'>0</tspan></text>
+<circle cx="152" cy="72" r="4.5" fill="var(--fg)"/><text x="142.0" y="77.0" text-anchor="end" font-weight="600" fill="var(--fg)">X<tspan dy='4' font-size='10'>1</tspan></text>
+<circle cx="242" cy="120" r="4.5" fill="var(--fg)"/><text x="232.0" y="125.0" text-anchor="end" font-weight="600" fill="var(--fg)">X<tspan dy='4' font-size='10'>2</tspan></text>
+<circle cx="332" cy="40" r="4.5" fill="var(--fg)"/><text x="322.0" y="45.0" text-anchor="end" font-weight="600" fill="var(--fg)">X<tspan dy='4' font-size='10'>3</tspan></text>
+<text x="107.0" y="188.0" text-anchor="middle" font-weight="600" fill="var(--accent)">Trabajo</text>
+<text x="162.0" y="130.0" text-anchor="start" font-weight="600" fill="var(--fg)">Calor</text>
+</svg>
