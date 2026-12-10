@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" font-size="13" fill="var(--muted)">
+<rect x="20" y="12" width="170" height="100" fill="var(--accent)" fill-opacity="0.08" stroke="var(--fg)" stroke-width="2"/>
+<text x="105.0" y="160.0" text-anchor="middle" font-weight="600" fill="var(--fg)">antes</text>
+<circle cx="45.3" cy="30.3" r="4" fill="var(--accent)"/>
+<circle cx="34.3" cy="54.1" r="4" fill="var(--accent)"/>
+<circle cx="89.7" cy="86.0" r="4" fill="var(--accent)"/>
+<circle cx="79.7" cy="39.8" r="4" fill="var(--accent)"/>
+<circle cx="64.9" cy="44.1" r="4" fill="var(--accent)"/>
+<circle cx="43.9" cy="96.2" r="4" fill="var(--accent)"/>
+<circle cx="50.1" cy="72.2" r="4" fill="var(--accent)"/>
+<circle cx="69.4" cy="75.7" r="4" fill="var(--accent)"/>
+<circle cx="60.8" cy="29.1" r="4" fill="var(--accent)"/>
+<circle cx="89.1" cy="67.8" r="4" fill="var(--accent)"/>
+<circle cx="82.8" cy="25.5" r="4" fill="var(--accent)"/>
+<circle cx="33.0" cy="72.1" r="4" fill="var(--accent)"/>
+<circle cx="133.2" cy="64.8" r="4" fill="var(--accent)"/>
+<circle cx="145.6" cy="49.4" r="4" fill="var(--accent)"/>
+<circle cx="179.8" cy="37.6" r="4" fill="var(--accent)"/>
+<circle cx="138.1" cy="81.8" r="4" fill="var(--accent)"/>
+<circle cx="119.0" cy="40.3" r="4" fill="var(--accent)"/>
+<circle cx="164.7" cy="71.2" r="4" fill="var(--accent)"/>
+<circle cx="130.4" cy="48.5" r="4" fill="var(--accent)"/>
+<circle cx="117.8" cy="77.8" r="4" fill="var(--accent)"/>
+<circle cx="173.2" cy="98.4" r="4" fill="var(--accent)"/>
+<circle cx="177.8" cy="84.0" r="4" fill="var(--accent)"/>
+<circle cx="141.7" cy="97.5" r="4" fill="var(--accent)"/>
+<circle cx="155.3" cy="87.4" r="4" fill="var(--accent)"/>
+<rect x="230" y="12" width="170" height="100" fill="var(--accent)" fill-opacity="0.08" stroke="var(--fg)" stroke-width="2"/>
+<text x="315.0" y="160.0" text-anchor="middle" font-weight="600" fill="var(--fg)">después</text>
+<circle cx="259.1" cy="37.3" r="4" fill="var(--accent)"/>
+<circle cx="264.8" cy="98.9" r="4" fill="var(--accent)"/>
+<circle cx="261.5" cy="22.8" r="4" fill="var(--accent)"/>
+<circle cx="242.9" cy="35.6" r="4" fill="var(--accent)"/>
+<circle cx="290.9" cy="51.0" r="4" fill="var(--accent)"/>
+<circle cx="284.0" cy="34.0" r="4" fill="var(--accent)"/>
+<circle cx="242.7" cy="61.3" r="4" fill="var(--accent)"/>
+<circle cx="304.2" cy="60.2" r="4" fill="var(--accent)"/>
+<circle cx="255.7" cy="54.8" r="4" fill="var(--accent)"/>
+<circle cx="298.6" cy="74.3" r="4" fill="var(--accent)"/>
+<circle cx="298.5" cy="96.0" r="4" fill="var(--accent)"/>
+<circle cx="261.9" cy="74.6" r="4" fill="var(--accent)"/>
+<circle cx="377.0" cy="73.4" r="4" fill="var(--accent)"/>
+<circle cx="342.4" cy="95.8" r="4" fill="var(--accent)"/>
+<circle cx="387.2" cy="28.0" r="4" fill="var(--accent)"/>
+<circle cx="388.1" cy="98.9" r="4" fill="var(--accent)"/>
+<circle cx="368.4" cy="25.6" r="4" fill="var(--accent)"/>
+<circle cx="328.9" cy="35.4" r="4" fill="var(--accent)"/>
+<circle cx="373.5" cy="96.2" r="4" fill="var(--accent)"/>
+<circle cx="339.2" cy="22.3" r="4" fill="var(--accent)"/>
+<circle cx="368.6" cy="48.5" r="4" fill="var(--accent)"/>
+<circle cx="355.6" cy="64.1" r="4" fill="var(--accent)"/>
+<circle cx="334.0" cy="51.0" r="4" fill="var(--accent)"/>
+<circle cx="325.7" cy="89.0" r="4" fill="var(--accent)"/>
+<path d="M105 12v100" stroke="var(--fg)" stroke-width="3"/>
+<text x="62.0" y="134.0" text-anchor="middle" fill="var(--fg)">N, V</text>
+<text x="148.0" y="134.0" text-anchor="middle" fill="var(--fg)">N, V</text>
+<text x="315.0" y="134.0" text-anchor="middle" fill="var(--fg)">2N, 2V</text>
+</svg>

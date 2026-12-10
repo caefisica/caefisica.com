@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 84" font-size="13" fill="var(--muted)">
+<path d="M20.0 46.0L399.0 46.0" stroke="var(--muted)" stroke-width="1.5"/><path d="M404.0 46.0L395.8 42.3L395.8 49.7Z" fill="var(--muted)"/>
+<text x="404.0" y="72.0" text-anchor="middle" font-weight="600" fill="var(--fg)">k</text>
+<circle cx="73" cy="46" r="5" fill="var(--accent)"/>
+<text x="73.0" y="72.0" text-anchor="middle" fill="var(--fg)">−4π/L</text>
+<circle cx="139" cy="46" r="5" fill="var(--accent)"/>
+<text x="139.0" y="72.0" text-anchor="middle" fill="var(--fg)">−2π/L</text>
+<circle cx="205" cy="46" r="5" fill="var(--accent)"/>
+<text x="205.0" y="72.0" text-anchor="middle" fill="var(--fg)">0</text>
+<circle cx="271" cy="46" r="5" fill="var(--accent)"/>
+<text x="271.0" y="72.0" text-anchor="middle" fill="var(--fg)">2π/L</text>
+<circle cx="337" cy="46" r="5" fill="var(--accent)"/>
+<text x="337.0" y="72.0" text-anchor="middle" fill="var(--fg)">4π/L</text>
+<path d="M205 30v-6h66v6" fill="none" stroke="var(--fg)"/>
+<text x="238.0" y="17.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Δk</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 212" font-size="13" fill="var(--muted)">
+<path d="M46 184H400" stroke="var(--muted)"/>
+<path d="M46 12V184" stroke="var(--muted)"/>
+<path d="M46.0 184.0L400.0 77.0" fill="none" stroke="var(--fg)" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M46.0 184.0L58.5 184.0L60.4 184.0L62.4 184.0L64.3 184.0L66.3 184.0L68.2 184.0L70.2 184.0L72.1 184.0L74.1 184.0L76.0 184.0L78.0 184.0L79.9 183.9L81.9 183.9L83.8 183.8L85.8 183.7L87.7 183.6L89.6 183.4L91.6 183.2L93.5 183.0L95.5 182.7L97.4 182.4L99.4 182.0L101.3 181.5L103.3 181.0L105.2 180.4L107.2 179.8L109.1 179.1L111.1 178.4L113.0 177.6L115.0 176.7L116.9 175.8L118.9 174.9L120.8 173.9L122.7 172.8L124.7 171.7L126.6 170.5L128.6 169.3L130.5 168.0L132.5 166.7L134.4 165.4L136.4 164.0L138.3 162.6L140.3 161.2L142.2 159.7L144.2 158.1L146.1 156.6L148.1 155.0L150.0 153.4L152.0 151.8L153.9 150.1L155.8 148.4L157.8 146.7L159.7 144.9L161.7 143.2L163.6 141.4L165.6 139.6L167.5 137.7L169.5 135.9L171.4 134.0L173.4 132.1L175.3 130.2L177.3 128.2L179.2 126.3L181.2 124.3L183.1 122.3L185.0 120.2L187.0 118.2L188.9 116.1L190.9 114.0L192.8 111.9L194.8 109.8L196.7 107.6L198.7 105.4L200.6 103.2L202.6 101.0L204.5 98.7L206.5 96.5L208.4 94.2L210.4 91.8L212.3 89.5L214.3 87.1L216.2 84.7L218.1 82.3L220.1 79.8L222.0 77.3L224.0 74.8L225.9 72.2L227.9 69.6L229.8 67.0L231.8 64.4L233.7 61.7L235.7 58.9L237.6 56.2L239.6 53.4L241.5 50.5L243.5 47.6L245.4 44.7L247.4 41.7L249.3 38.7L251.2 35.7L253.2 32.6" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+<path d="M254.2 31.0V184" stroke="var(--muted)" stroke-dasharray="3 4"/>
+<text x="254.2" y="202.0" text-anchor="middle" fill="var(--fg)">T<tspan dy='4' font-size='10'>c</tspan></text>
+<text x="46.0" y="202.0" text-anchor="middle" fill="var(--muted)">0</text>
+<text x="400.0" y="202.0" text-anchor="middle" font-weight="600" fill="var(--fg)">T</text>
+<text x="36.0" y="22.0" text-anchor="end" font-weight="600" fill="var(--fg)">c</text>
+<text x="212.6" y="61.2" text-anchor="end" font-weight="600" fill="var(--accent)">superconductor</text>
+<text x="306.3" y="130.5" text-anchor="start" font-weight="600" fill="var(--fg)">con campo</text>
+<text x="306.3" y="146.5" text-anchor="start" font-weight="600" fill="var(--fg)">magnético</text>
+</svg>
