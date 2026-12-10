@@ -23,6 +23,8 @@ São Paulo. Estos capítulos ya están en español:
    continuas]({{< relref "2-variables-aleatorias-continuas" >}})
 3. [Función característica y sumas de variables
    aleatorias]({{< relref "3-función-característica" >}})
+4. [Distribuciones
+   multivariadas]({{< relref "4-distribuciones-multivariadas" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).
