@@ -16,7 +16,7 @@ weight: 30
 ## Notas de Landi
 
 Gabriel Landi publicó las notas manuscritas de su curso en la Universidade de
-São Paulo. Estos capítulos ya están en español:
+São Paulo. Todos los capítulos están en español:
 
 1. [Variables aleatorias discretas]({{< relref "1-variables-aleatorias" >}})
 2. [Variables aleatorias
@@ -37,6 +37,7 @@ São Paulo. Estos capítulos ya están en español:
 12. [Ferromagnetismo y modelo de Ising]({{< relref "12-modelo-de-ising" >}})
 13. [Gases cuánticos y ensamble gran
     canónico]({{< relref "13-ensamble-gran-canónico" >}})
+14. [Gases de Fermi]({{< relref "14-gases-de-fermi" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).

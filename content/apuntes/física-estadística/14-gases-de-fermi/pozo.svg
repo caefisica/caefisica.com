@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 244" font-size="13" fill="var(--muted)">
+<rect x="70" y="110" width="230" height="100" fill="var(--accent)" fill-opacity="0.16"/>
+<path d="M70.0 191.1L300.0 191.1" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 177.0L300.0 177.0" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 164.4L300.0 164.4" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 152.6L300.0 152.6" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 141.3L300.0 141.3" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 130.6L300.0 130.6" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 120.1L300.0 120.1" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M70.0 110.0L300.0 110.0" stroke="var(--accent)" stroke-width="2"/>
+<path d="M14.0 40.0L70.0 40.0L70.0 210.0L300.0 210.0L300.0 40.0L406.0 40.0" fill="none" stroke="var(--fg)" stroke-width="2.2"/>
+<path d="M300.0 110.0L372.0 110.0" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M345.0 77.0L345.0 46.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M345.0 41.0L341.3 49.2L348.7 49.2Z" fill="var(--fg)"/>
+<path d="M345.0 73.0L345.0 104.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M345.0 109.0L348.7 100.8L341.3 100.8Z" fill="var(--fg)"/>
+<text x="355.0" y="80.0" text-anchor="start" font-weight="600" fill="var(--fg)"><tspan font-style='italic'>W</tspan></text>
+<text x="308.0" y="128.0" text-anchor="start" font-size="12" fill="var(--accent)">último nivel lleno</text>
+<text x="185.0" y="234.0" text-anchor="middle" font-weight="600" fill="var(--fg)">metal</text>
+<text x="38.0" y="30.0" text-anchor="middle" fill="var(--fg)">afuera</text>
+<text x="380.0" y="30.0" text-anchor="middle" fill="var(--fg)">afuera</text>
+<text x="185.0" y="100.0" text-anchor="middle" font-weight="600" fill="var(--accent)">electrones</text>
+</svg>
