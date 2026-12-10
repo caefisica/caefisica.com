@@ -21,6 +21,8 @@ São Paulo. Estos capítulos ya están en español:
 1. [Variables aleatorias discretas]({{< relref "1-variables-aleatorias" >}})
 2. [Variables aleatorias
    continuas]({{< relref "2-variables-aleatorias-continuas" >}})
+3. [Función característica y sumas de variables
+   aleatorias]({{< relref "3-función-característica" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).
