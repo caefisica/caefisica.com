@@ -118,6 +118,23 @@ archivo.
 | `class`   | `img`, `img-simple` | Clases CSS adicionales.           |
 | `caption` | `img`               | Pie de imagen en HTML.            |
 
+## `svg`
+
+Gráfico SVG de la carpeta de la página, insertado en el HTML para que sus
+colores sigan el tema claro u oscuro. En el archivo usa las variables del sitio:
+`var(--accent)` para los datos, `var(--fg)` y `var(--muted)` para el texto y
+`var(--line)` para la cuadrícula.
+
+```markdown
+{{< svg src="poisson.svg" alt="Barras de la distribución de Poisson" caption="Distribución de Poisson." >}}
+```
+
+| Parámetro | Valores                                                 |
+| --------- | ------------------------------------------------------- |
+| `src`     | Nombre del archivo. Si no existe, la compilación falla. |
+| `alt`     | Texto alternativo: describe lo que muestra el gráfico.  |
+| `caption` | Pie del gráfico, en texto simple.                       |
+
 ## `mermaid`
 
 Diagrama [Mermaid](https://mermaid.js.org). La página debe tener `mermaid: true`

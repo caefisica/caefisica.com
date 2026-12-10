@@ -54,6 +54,10 @@ date: 2022-09-09T16:00:00
 | Undergraduate Statistical Mechanics          | Gabriel Teixeira | Universidad de São Paulo​       | [2017](https://web.archive.org/web/20200220124922/http://www.fmt.if.usp.br/~gtlandi/lecture-notes/stat-mech.html) |
 | ME 334 Introduction to Statistical Mechanics | Wei Cai          | Stanford University​            | [2012](http://micro.stanford.edu/~caiwei/me334/ME346A_Lecture_Notes_Win2012.pdf)                                  |
 
+El primer capítulo de las notas de Gabriel Teixeira Landi está en español:
+[Variables aleatorias
+discretas]({{< relref "/apuntes/física-estadística/1-variables-aleatorias" >}}).
+
 ## Listas de reproducción
 
 {{< img-simple src="Leonard_Susskind.jpg" alt="Miniatura del video titulado 'Statistical Mechanics Lecture 10'" class="mx-auto block shadow-lg my-6" >}}

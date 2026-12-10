@@ -117,6 +117,23 @@ name.
 | `class`   | `img`, `img-simple` | Extra CSS classes.         |
 | `caption` | `img`               | Caption in HTML.           |
 
+## `svg`
+
+An SVG chart from the page's folder, inlined in the HTML so that its colours
+follow the light or dark theme. In the file, use the site's variables:
+`var(--accent)` for data, `var(--fg)` and `var(--muted)` for text and
+`var(--line)` for the grid.
+
+```markdown
+{{< svg src="poisson.svg" alt="Barras de la distribución de Poisson" caption="Distribución de Poisson." >}}
+```
+
+| Parameter | Values                                             |
+| --------- | -------------------------------------------------- |
+| `src`     | Name of the file. The build fails if it is absent. |
+| `alt`     | Alternative text: describes what the chart shows.  |
+| `caption` | Plain-text caption.                                |
+
 ## `mermaid`
 
 A [Mermaid](https://mermaid.js.org) diagram. The page must have `mermaid: true`

@@ -1,0 +1,10 @@
+{{- /* A chart from the page's folder, inlined so that its colours follow the theme. Params: src (file name), alt, caption. */ -}}
+{{- $src := .Get "src" -}}
+{{- with .Page.Resources.Get $src -}}
+	<figure class="chart-figure">
+		<div role="img" aria-label="{{ $.Get "alt" }}">{{ .Content | safeHTML }}</div>
+		{{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+	</figure>
+{{- else -}}
+	{{- errorf "The %q shortcode found no file %q. See %s" .Name $src .Position -}}
+{{- end -}}

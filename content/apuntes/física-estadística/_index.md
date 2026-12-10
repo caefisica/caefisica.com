@@ -15,6 +15,9 @@ weight: 30
 
 ## Notas de Landi
 
-Las notas manuscritas del curso de Gabriel Landi, transcritas por un modelo y
-revisadas por personas, están en [Notas de Landi]({{< relref "landi" >}}).
-Puedes ayudar a revisarlas desde cada capítulo.
+Gabriel Landi publicó las notas manuscritas de su curso en la Universidade de
+São Paulo. El primer capítulo ya está en español: [Variables aleatorias
+discretas]({{< relref "1-variables-aleatorias" >}}).
+
+La transcripción automática de los capítulos, en inglés, está en [Notas de
+Landi]({{< relref "landi" >}}). Puedes ayudar a revisarla desde cada capítulo.

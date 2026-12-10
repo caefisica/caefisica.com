@@ -3,7 +3,9 @@ title: "Apuntes"
 cascade:
   type: docs
 headline: "Notas de clase, por tema"
-lead: "Escritas por estudiantes."
+lead:
+  "Escritas por estudiantes, junto con las notas de física estadística de
+  Gabriel Landi."
 date: 2020-10-06T08:48:23+00:00
 draft: false
 images: []
