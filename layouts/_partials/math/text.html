@@ -1,22 +1,24 @@
 {{- /* Prints text with its LaTeX formulas drawn. Any HTML in it is escaped, and a formula that Typst could not read shows its source. Params: page; text; markdown, true to read the text as Markdown instead of plain text. The pattern repeats the one in scripts/math.ts. */ -}}
 {{- $pattern := `(?s)\$\$(.+?)\$\$|\\\[(.+?)\\\]|\$([^$]+?)\$|\\\((.+?)\\\)` -}}
 {{- $formulas := findRESubmatch $pattern .text -}}
-{{- /* A private-use character stands for each formula: goldmark leaves it alone. */ -}}
-{{- $mark := printf "%c" 0xE000 -}}
-{{- $text := "" -}}
-{{- if .markdown -}}
-	{{- $text = .page.RenderString (dict "display" "block") (htmlEscape (replaceRE $pattern $mark .text)) -}}
-{{- else -}}
+{{- $text := .text -}}
+{{- if not .markdown -}}
 	{{- /* Plain text keeps its line breaks, and a block formula already starts and ends a line. */ -}}
-	{{- $text = replaceRE `(?s)\s*(\$\$.+?\$\$|\\\[.+?\\\])\s*` "$1" .text -}}
-	{{- $text = htmlEscape (replaceRE $pattern $mark $text) -}}
+	{{- $text = replaceRE `(?s)\s*(\$\$.+?\$\$|\\\[.+?\\\])\s*` "$1" $text -}}
 {{- end -}}
-{{- range $i, $piece := split $text $mark -}}
-	{{- safeHTML $piece -}}
-	{{- with index $formulas $i -}}
-		{{- $block := or (index . 1) (index . 2) -}}
-		{{- $tex := or $block (index . 3) (index . 4) -}}
-		{{- $html := partial "math/formula.html" (dict "page" $.page "type" (cond (ne $block "") "block" "inline") "tex" $tex) -}}
-		{{- if $html }}{{ $html }}{{ else }}<code>{{ $tex }}</code>{{ end -}}
-	{{- end -}}
+{{- /* One private-use character of its own stands for each formula. Goldmark keeps it with its text when it moves a footnote, and leaves it out of heading ids. */ -}}
+{{- range $i, $formula := $formulas -}}
+	{{- $text = replace $text (index $formula 0) (printf "%c" (add 0xE000 $i)) 1 -}}
 {{- end -}}
+{{- $text = htmlEscape $text -}}
+{{- if .markdown -}}
+	{{- $text = .page.RenderString (dict "display" "block") $text -}}
+{{- end -}}
+{{- range $i, $formula := $formulas -}}
+	{{- $block := or (index $formula 1) (index $formula 2) -}}
+	{{- $tex := or $block (index $formula 3) (index $formula 4) -}}
+	{{- $html := partial "math/formula.html" (dict "page" $.page "type" (cond (ne $block "") "block" "inline") "tex" $tex) -}}
+	{{- if not $html }}{{ $html = printf "<code>%s</code>" (htmlEscape $tex) }}{{ end -}}
+	{{- $text = replace $text (printf "%c" (add 0xE000 $i)) $html -}}
+{{- end -}}
+{{- safeHTML $text -}}
