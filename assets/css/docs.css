@@ -87,6 +87,17 @@
 }
 
 @layer components {
+  /* Only on a narrow screen: inside a box that scrolls, a header sticks to the box and covers the first rows. */
+  .table-scroll {
+    @media (width < 48rem) {
+      overflow-x: auto;
+
+      & thead {
+        position: static;
+      }
+    }
+  }
+
   .hljs {
     display: block;
     padding: 1.25rem 1.5rem;
