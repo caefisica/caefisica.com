@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 84" font-size="13" fill="var(--muted)">
+<circle cx="40.0" cy="22.0" r="9" fill="var(--accent)"/>
+<path d="M24.0 48.0L51.0 48.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M56.0 48.0L47.8 44.3L47.8 51.7Z" fill="var(--fg)"/>
+<text x="40.0" y="74.0" text-anchor="middle" fill="var(--muted)">+1</text>
+<circle cx="108.0" cy="22.0" r="9" fill="var(--accent)"/>
+<path d="M124.0 48.0L97.0 48.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M92.0 48.0L100.2 51.7L100.2 44.3Z" fill="var(--fg)"/>
+<text x="108.0" y="74.0" text-anchor="middle" fill="var(--muted)">−1</text>
+<circle cx="176.0" cy="22.0" r="9" fill="var(--accent)"/>
+<path d="M160.0 48.0L187.0 48.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M192.0 48.0L183.8 44.3L183.8 51.7Z" fill="var(--fg)"/>
+<text x="176.0" y="74.0" text-anchor="middle" fill="var(--muted)">+1</text>
+<circle cx="244.0" cy="22.0" r="9" fill="var(--accent)"/>
+<path d="M260.0 48.0L233.0 48.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M228.0 48.0L236.2 51.7L236.2 44.3Z" fill="var(--fg)"/>
+<text x="244.0" y="74.0" text-anchor="middle" fill="var(--muted)">−1</text>
+<circle cx="312.0" cy="22.0" r="9" fill="var(--accent)"/>
+<path d="M296.0 48.0L323.0 48.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M328.0 48.0L319.8 44.3L319.8 51.7Z" fill="var(--fg)"/>
+<text x="312.0" y="74.0" text-anchor="middle" fill="var(--muted)">+1</text>
+<circle cx="380.0" cy="22.0" r="9" fill="var(--accent)"/>
+<path d="M396.0 48.0L369.0 48.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M364.0 48.0L372.2 51.7L372.2 44.3Z" fill="var(--fg)"/>
+<text x="380.0" y="74.0" text-anchor="middle" fill="var(--muted)">−1</text>
+</svg>
