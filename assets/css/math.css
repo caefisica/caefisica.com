@@ -109,40 +109,40 @@
     padding: 0.5ex 0.4em;
   }
 
-  /* The rest is the style sheet that Typst writes in the head of its own pages: the alignment, spacing and size of tables, fractions and accents. */
-  mtable.right-align mtd,
+  /* The rest is the style sheet that Typst writes in the head of its own pages: the alignment, spacing and size of tables, fractions and accents. Here a table's class reaches only its own cells, so a matrix inside an aligned formula keeps its gaps. */
+  mtable.right-align > * > mtd,
   mtable mtd.right-align,
-  mtable.left-align mtd.right-align,
-  mtable.aligned mtd:nth-child(odd) {
+  mtable.left-align > * > mtd.right-align,
+  mtable.aligned > * > mtd:nth-child(odd) {
     justify-items: end;
     text-align: right;
   }
 
-  mtable.cases mtd,
-  mtable.left-align mtd,
+  mtable.cases > * > mtd,
+  mtable.left-align > * > mtd,
   mtable mtd.left-align,
-  mtable.aligned mtd:nth-child(even),
-  math:not([display]) > mtable.multiline-equation mtd {
+  mtable.aligned > * > mtd:nth-child(even),
+  math:not([display]) > mtable.multiline-equation > * > mtd {
     justify-items: start;
     text-align: left;
   }
 
-  mtable.cases mtd,
-  mtable.aligned mtd,
+  mtable.cases > * > mtd,
+  mtable.aligned > * > mtd,
   mtable mtd.flushed,
   mtable mtd.left-flush {
     padding-left: 0;
   }
 
-  mtable.cases mtd,
-  mtable.aligned mtd,
+  mtable.cases > * > mtd,
+  mtable.aligned > * > mtd,
   mtable mtd.flushed,
   mtable mtd.right-flush {
     padding-right: 0;
   }
 
   /* LaTeX's space between a case and its condition. */
-  mtable.cases mtd:not(:first-child) {
+  mtable.cases > * > mtd:not(:first-child) {
     padding-left: 1em;
   }
 
@@ -156,15 +156,15 @@
     math-shift: compact;
   }
 
-  mtable.multiline-equation mtd {
+  mtable.multiline-equation > * > mtd {
     padding: 0;
     math-depth: inherit;
     math-style: inherit;
     math-shift: inherit;
   }
 
-  math > mtable.multiline-equation mtr:not(:last-child) mtd,
-  math > .boxed > mtable.multiline-equation mtr:not(:last-child) mtd {
+  math > mtable.multiline-equation > mtr:not(:last-child) > mtd,
+  math > .boxed > mtable.multiline-equation > mtr:not(:last-child) > mtd {
     padding-bottom: 0.5em;
   }
 
