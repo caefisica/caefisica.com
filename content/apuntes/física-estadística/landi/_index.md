@@ -14,8 +14,7 @@ images: []
 Las notas son de Gabriel Landi y se publican con su permiso bajo la licencia
 Apache 2.0. El original está en la
 [página del curso](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html).
-La transcripción es un borrador: cada fragmento indica si ya fue revisado y por
-quién.
+Los fragmentos que faltan revisar están marcados.
 
-El capítulo 1 también está [adaptado al
-español]({{< relref "../1-variables-aleatorias" >}}).
+Los primeros capítulos también están [adaptados al
+español]({{< relref "/apuntes/física-estadística" >}}).

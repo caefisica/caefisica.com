@@ -16,8 +16,11 @@ weight: 30
 ## Notas de Landi
 
 Gabriel Landi publicó las notas manuscritas de su curso en la Universidade de
-São Paulo. El primer capítulo ya está en español: [Variables aleatorias
-discretas]({{< relref "1-variables-aleatorias" >}}).
+São Paulo. Estos capítulos ya están en español:
 
-La transcripción automática de los capítulos, en inglés, está en [Notas de
-Landi]({{< relref "landi" >}}). Puedes ayudar a revisarla desde cada capítulo.
+1. [Variables aleatorias discretas]({{< relref "1-variables-aleatorias" >}})
+2. [Variables aleatorias
+   continuas]({{< relref "2-variables-aleatorias-continuas" >}})
+
+La transcripción de todos los capítulos, en inglés, está en [Notas de
+Landi]({{< relref "landi" >}}).
