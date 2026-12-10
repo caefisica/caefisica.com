@@ -2,16 +2,17 @@
 {{- /* Sticky and exactly h-14 tall: the docs sidebar, the table of contents and table headers stick right below it. */}}
 <header class="sticky top-0 z-1000 border-b border-edge bg-glass backdrop-blur-md lg:z-1025">
 	<nav class="mx-auto flex h-14 w-full max-w-page items-center gap-1 px-gutter" aria-label="Navegación principal">
+		{{- $section := "" }}
+		{{- with .FirstSection }}{{ if not .IsHome }}{{ $section = . }}{{ end }}{{ end }}
 		<p class="m-0 mr-auto flex min-w-0 items-center gap-2 text-lg">
 			<a class="flex shrink-0 items-center gap-2 font-semibold text-fg" href="{{ "/" | relURL }}">
 				{{- partial "ui/logo.html" (dict "class" "size-5 shrink-0") }}
-				{{- site.Params.title -}}
+				{{- /* A narrow phone has no room for both the site name and the section name. */}}
+				<span{{ if $section }} class="max-[26rem]:sr-only"{{ end }}>{{ site.Params.title }}</span>
 			</a>
-			{{- with .FirstSection }}
-				{{- if not .IsHome }}
-					<span class="text-muted" aria-hidden="true">/</span>
-					<a class="truncate text-muted hover:text-fg" href="{{ .RelPermalink }}">{{ .Title | lower }}</a>
-				{{- end }}
+			{{- with $section }}
+				<span class="text-muted" aria-hidden="true">/</span>
+				<a class="truncate text-muted hover:text-fg" href="{{ .RelPermalink }}">{{ .LinkTitle | lower }}</a>
 			{{- end }}
 		</p>
 

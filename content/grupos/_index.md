@@ -1,5 +1,6 @@
 ---
 title: "Grupos de investigación"
+linkTitle: "Grupos"
 headline: "Quién investiga física en San Marcos y la PUCP"
 description:
   "Los grupos de investigación de física de la UNMSM y la PUCP: quiénes los
