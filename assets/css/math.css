@@ -91,6 +91,14 @@
     margin-left: -0.18em;
   }
 
+  /* Chrome takes the area of a stretched brace from the short one, and without a GPU it cuts the ends. The shadow widens that area. */
+  munder > mo,
+  mover > mo {
+    box-shadow:
+      -20em 0 transparent,
+      20em 0 transparent;
+  }
+
   /* The browser's own padding, which Tailwind's reset removes. */
   mtd {
     padding: 0.5ex 0.4em;
