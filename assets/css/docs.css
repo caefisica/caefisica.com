@@ -131,6 +131,24 @@
     font-size: var(--text-lg);
   }
 
+  /* A formula wider than the column scrolls on its own. KaTeX positions its hidden MathML absolutely, so the scroller must contain it. */
+  .katex-display {
+    position: relative;
+    overflow: auto hidden;
+
+    & > .katex > .katex-html {
+      width: max-content;
+      min-width: 100%;
+    }
+
+    /* KaTeX places the equation number over the formula's right edge. */
+    @media (width < 48rem) {
+      & > .katex > .katex-html:has(> .katex-tag) {
+        padding-right: 3rem;
+      }
+    }
+  }
+
   .mermaid {
     margin: 1.5rem 0;
     padding: 1.5rem;

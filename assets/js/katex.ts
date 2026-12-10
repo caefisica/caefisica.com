@@ -1,3 +1,13 @@
+// Safari does not let the keyboard focus a scrolling box without a tabindex.
+const focusWhenScrollable = new ResizeObserver((entries) => {
+  for (const { target } of entries) {
+    const display = target.closest<HTMLElement>(".katex-display");
+    if (!display) continue;
+    if (display.scrollWidth > display.clientWidth) display.tabIndex = 0;
+    else display.removeAttribute("tabindex");
+  }
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   renderMathInElement(document.body, {
     delimiters: [
@@ -14,4 +24,10 @@ document.addEventListener("DOMContentLoaded", () => {
       "\\label": "\\htmlId{#1}{}",
     },
   });
+
+  for (const formula of document.querySelectorAll(
+    ".katex-display > .katex > .katex-html",
+  )) {
+    focusWhenScrollable.observe(formula);
+  }
 });
