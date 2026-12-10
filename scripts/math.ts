@@ -15,6 +15,12 @@ const OUTPUT = "assets/math.json";
 const FORMULA = /\$\$(.+?)\$\$|\\\[(.+?)\\\]|\$([^$]+?)\$|\\\((.+?)\\\)/gs;
 const REFERENCE = /^\\eqref\{(.+)\}$/;
 const TAG = /\\tag\{([^}]*)\}/;
+// Goldmark reads these lines as a list, a heading or the end of a paragraph
+// before it looks for formulas, so the page prints the LaTeX source.
+const MARKDOWN_LINE =
+  /\n[ \t]*(?:(?:[-+*]|1[.)]|#{1,6})[ \t].*|=+[ \t]*(?=\n)|(?=\n))/;
+// math/text.html takes the formulas out of a transcript before goldmark.
+const TRANSCRIPT = /\/p\d+-c\d+\.md$/;
 // A bar on its own, or else one of the places where a bar has another meaning:
 // a sized delimiter, a double bar or the columns of an array.
 const BAR =
@@ -72,6 +78,13 @@ async function findFormulas(): Promise<Map<string, Source>> {
       const tex = (quoted ? source.replace(/\n\s*> ?/g, "\n") : source)
         .replace(/\s+/g, " ")
         .trim();
+      const split = block?.match(MARKDOWN_LINE);
+      if (split && !TRANSCRIPT.test(file)) {
+        console.error(
+          `${file}: Markdown splits a formula at "${split[0].trim()}". Join that line to the one before it.`,
+        );
+        process.exitCode = 1;
+      }
       const reference = tex.match(REFERENCE);
       if (reference) {
         references.add(reference[1]!);
