@@ -25,6 +25,7 @@ São Paulo. Estos capítulos ya están en español:
    aleatorias]({{< relref "3-función-característica" >}})
 4. [Distribuciones
    multivariadas]({{< relref "4-distribuciones-multivariadas" >}})
+5. [Cadenas de Markov]({{< relref "5-cadenas-de-markov" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).

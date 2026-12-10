@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" font-size="13" fill="var(--muted)">
+<path d="M139.6 36.1Q210.0 22.0 275.5 35.1" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M280.4 36.1L273.0 30.9L271.6 38.1Z" fill="var(--fg)"/>
+<path d="M280.4 43.9Q210.0 58.0 144.5 44.9" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M139.6 43.9L147.0 49.1L148.4 41.9Z" fill="var(--fg)"/>
+<path d="M135.8 52.3Q210.0 110.0 280.3 164.7" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M284.2 167.7L280.0 159.8L275.5 165.6Z" fill="var(--fg)"/>
+<path d="M300.0 60.0Q300.0 110.0 300.0 155.0" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M300.0 160.0L303.7 151.8L296.3 151.8Z" fill="var(--fg)"/>
+<path d="M280.4 183.9Q210.0 198.0 144.5 184.9" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M139.6 183.9L147.0 189.1L148.4 181.9Z" fill="var(--fg)"/>
+<path d="M139.6 176.1Q210.0 162.0 275.5 175.1" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M280.4 176.1L273.0 170.9L271.6 178.1Z" fill="var(--fg)"/>
+<path d="M120.0 160.0Q120.0 110.0 120.0 65.0" fill="none" stroke="var(--fg)" stroke-width="1.5"/><path d="M120.0 60.0L116.3 68.2L123.7 68.2Z" fill="var(--fg)"/>
+<circle cx="120" cy="40" r="17" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="2"/><text x="120.0" y="45.0" text-anchor="middle" font-weight="600" font-size="14" fill="var(--fg)">1</text>
+<circle cx="300" cy="40" r="17" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="2"/><text x="300.0" y="45.0" text-anchor="middle" font-weight="600" font-size="14" fill="var(--fg)">2</text>
+<circle cx="300" cy="180" r="17" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="2"/><text x="300.0" y="185.0" text-anchor="middle" font-weight="600" font-size="14" fill="var(--fg)">3</text>
+<circle cx="120" cy="180" r="17" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="2"/><text x="120.0" y="185.0" text-anchor="middle" font-weight="600" font-size="14" fill="var(--fg)">4</text>
+</svg>

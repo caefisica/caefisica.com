@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 168" font-size="13" fill="var(--muted)">
+<path d="M40 30H412" stroke="var(--line)"/><text x="28.0" y="34.5" text-anchor="middle" font-size="15" fill="var(--fg)">a</text>
+<path d="M40 80H412" stroke="var(--line)"/><text x="28.0" y="84.5" text-anchor="middle" font-size="15" fill="var(--fg)">b</text>
+<path d="M40 130H412" stroke="var(--line)"/><text x="28.0" y="134.5" text-anchor="middle" font-size="15" fill="var(--fg)">c</text>
+<path d="M60 30L108 80L156 80L204 130L252 30L300 130L348 80L396 30" fill="none" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="60" cy="30" r="4.5" fill="var(--accent)"/>
+<circle cx="108" cy="80" r="4.5" fill="var(--accent)"/>
+<circle cx="156" cy="80" r="4.5" fill="var(--accent)"/>
+<circle cx="204" cy="130" r="4.5" fill="var(--accent)"/>
+<circle cx="252" cy="30" r="4.5" fill="var(--accent)"/>
+<circle cx="300" cy="130" r="4.5" fill="var(--accent)"/>
+<circle cx="348" cy="80" r="4.5" fill="var(--accent)"/>
+<circle cx="396" cy="30" r="4.5" fill="var(--accent)"/>
+<text x="60.0" y="160.0" text-anchor="middle" fill="var(--muted)">1</text>
+<text x="108.0" y="160.0" text-anchor="middle" fill="var(--muted)">2</text>
+<text x="156.0" y="160.0" text-anchor="middle" fill="var(--muted)">3</text>
+<text x="204.0" y="160.0" text-anchor="middle" fill="var(--muted)">4</text>
+<text x="252.0" y="160.0" text-anchor="middle" fill="var(--muted)">5</text>
+<text x="300.0" y="160.0" text-anchor="middle" fill="var(--muted)">6</text>
+<text x="348.0" y="160.0" text-anchor="middle" fill="var(--muted)">7</text>
+<text x="396.0" y="160.0" text-anchor="middle" fill="var(--muted)">8</text>
+</svg>
