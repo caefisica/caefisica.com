@@ -192,16 +192,17 @@ $$
 
 Esta tabla muestra los valores de algunos metales. Las densidades son las de la
 tabla 1.1 de Ashcroft y Mermin, _Solid State Physics_. Lo demás sale de las
-ecuaciones (4) a (6).
+ecuaciones (4) a (6). Cada átomo de aluminio aporta tres electrones. En los
+demás metales, cada átomo aporta uno.
 
-| Metal    | Electrones por átomo | $n$ ($10^{28}$ m⁻³) | $\epsilon_F$ (eV) | $T_F$ (K) | $v_F$ ($10^6$ m/s) |
-| -------- | -------------------: | ------------------: | ----------------: | --------: | -----------------: |
-| Sodio    |                    1 |                2.65 |               3.2 |    38 000 |                1.1 |
-| Potasio  |                    1 |                1.40 |               2.1 |    25 000 |                0.9 |
-| Cobre    |                    1 |                8.47 |               7.0 |    82 000 |                1.6 |
-| Plata    |                    1 |                5.86 |               5.5 |    64 000 |                1.4 |
-| Oro      |                    1 |                5.90 |               5.5 |    64 000 |                1.4 |
-| Aluminio |                    3 |                18.1 |              11.7 |   135 000 |                2.0 |
+| Metal    | $n$ ($10^{28}$ m⁻³) | $\epsilon_F$ (eV) | $T_F$ (K) | $v_F$ ($10^6$ m/s) |
+| -------- | ------------------: | ----------------: | --------: | -----------------: |
+| Sodio    |                2.65 |               3.2 |    38 000 |                1.1 |
+| Potasio  |                1.40 |               2.1 |    25 000 |                0.9 |
+| Cobre    |                8.47 |               7.0 |    82 000 |                1.6 |
+| Plata    |                5.86 |               5.5 |    64 000 |                1.4 |
+| Oro      |                5.90 |               5.5 |    64 000 |                1.4 |
+| Aluminio |                18.1 |              11.7 |   135 000 |                2.0 |
 
 Los electrones se comportarían de forma clásica a temperaturas mucho mayores que
 $T_F$. Ningún metal sigue siendo sólido a esas temperaturas. Por eso **los
