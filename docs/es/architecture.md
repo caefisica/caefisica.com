@@ -105,14 +105,15 @@ reproducción, con un botón por enlace.
   pintado.
 - [`site/scripts.html`](../../layouts/_partials/site/scripts.html) compila los
   `.ts` de `assets/js/` con `js.Build` (esbuild) a través de `site/script.html`.
-  El paquete base reúne la navegación (`assets/js/navigation.ts`), instant.page
-  según `params.toml`, y clipboard solo si el contenido tiene un `<pre>`;
-  highlight.js y `math.ts` (la copia de fórmulas y el foco del teclado en las
-  que se desplazan) se cargan solo donde se usan, y el reproductor de video
-  (`player.ts`) solo en las páginas de `/videos/` y en las charlas de YouTube o
-  Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El buscador
-  (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas las
-  páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
+  El paquete base reúne la navegación (`assets/js/navigation.ts`), el foco del
+  teclado en las tablas y fórmulas que se desplazan (`scroll-focus.ts`),
+  instant.page según `params.toml`, y clipboard solo si el contenido tiene un
+  `<pre>`; highlight.js y `math.ts` (la copia de fórmulas) se cargan solo donde
+  se usan, y el reproductor de video (`player.ts`) solo en las páginas de
+  `/videos/` y en las charlas de YouTube o Facebook, y el de mp4 (`video.ts`)
+  solo en las de Educast. El buscador (`assets/js/search.ts`, sobre la API de
+  Pagefind) se carga en todas las páginas, con sus atajos Ctrl/⌘ K y `/`; su
+  diálogo está en
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). El paquete
   base y el buscador se piden después de `load` y del primer pintado
   (`site/load-after.html`).

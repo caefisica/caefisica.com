@@ -475,6 +475,7 @@
     a:not(.doc-btn, .cite a, .doc-meta a, .stop-head a),
   .facts dd a,
   p.text-muted a,
+  .opp-calls p a,
   .byline a,
   .person-note a {
     color: var(--fg);
