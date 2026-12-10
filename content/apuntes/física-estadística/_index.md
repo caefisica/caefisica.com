@@ -32,6 +32,7 @@ São Paulo. Estos capítulos ya están en español:
 8. [Las leyes de la termodinámica]({{< relref "8-leyes-de-la-termodinámica" >}})
    - Complemento: [Entropía y flujo de calor]({{< relref "8a-entropía" >}})
 9. [El gas ideal con niveles cuánticos]({{< relref "9-gas-ideal" >}})
+10. [El ensamble microcanónico]({{< relref "10-ensamble-microcanónico" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).
