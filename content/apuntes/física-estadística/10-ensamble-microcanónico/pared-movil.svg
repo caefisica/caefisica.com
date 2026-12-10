@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 152" font-size="13" fill="var(--muted)">
+<rect x="50" y="10" width="140" height="110" fill="var(--accent)" fill-opacity="0.22"/>
+<rect x="190" y="10" width="180" height="110" fill="var(--accent)" fill-opacity="0.07"/>
+<rect x="50" y="10" width="320" height="110" fill="none" stroke="var(--fg)" stroke-width="3"/>
+<text x="120.0" y="70.0" text-anchor="middle" font-weight="600" fill="var(--fg)">E<tspan dy='4' font-size='10'>1</tspan><tspan dy='-4'>, </tspan><tspan dx='4'>V</tspan><tspan dy='4' font-size='10'>1</tspan></text>
+<text x="280.0" y="70.0" text-anchor="middle" font-weight="600" fill="var(--fg)">E<tspan dy='4' font-size='10'>2</tspan><tspan dy='-4'>, </tspan><tspan dx='4'>V</tspan><tspan dy='4' font-size='10'>2</tspan></text>
+<rect x="185" y="12" width="10" height="106" fill="var(--fg)"/>
+<path d="M195.0 100.0L221.0 100.0" stroke="var(--accent)" stroke-width="2"/><path d="M226.0 100.0L217.8 96.3L217.8 103.7Z" fill="var(--accent)"/>
+<path d="M185.0 100.0L159.0 100.0" stroke="var(--accent)" stroke-width="2"/><path d="M154.0 100.0L162.2 103.7L162.2 96.3Z" fill="var(--accent)"/>
+<text x="190.0" y="142.0" text-anchor="middle" fill="var(--fg)">pared móvil que deja pasar el calor</text>
+</svg>
