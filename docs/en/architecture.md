@@ -149,7 +149,10 @@ and text.
   [`scripts/math-font.py`](../../scripts/math-font.py) cuts by the
   `unicode-range` of each rule in `math.css`. A page loads only the parts it
   uses. A character outside the ranges shows in another font: add it to a range
-  and run the script again.
+  and run the script again. The script also seats each accent mark on the
+  baseline with a width, and makes fraction and root bars one pixel thick:
+  without this, Safari and Chrome draw a `\vec` beside its letter and Safari
+  drops the bars.
 - No browser breaks a line inside `<math>`, so `scripts/mathml.ts` splits a long
   inline formula into several. A block formula wider than the column scrolls.
 - The site search leaves formulas out, because their letters in a row are not

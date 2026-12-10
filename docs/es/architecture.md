@@ -151,7 +151,10 @@ su texto.
   [`scripts/math-font.py`](../../scripts/math-font.py) corta según el
   `unicode-range` de cada regla de `math.css`. Una página carga solo las partes
   que usa. Un carácter fuera de los rangos se ve en otra fuente: agrégalo a un
-  rango y vuelve a ejecutar el script.
+  rango y vuelve a ejecutar el script. El script también apoya cada acento en la
+  línea base y le da un ancho, y engrosa a un píxel las líneas de fracciones y
+  raíces: sin eso, Safari y Chrome dibujan un `\vec` al lado de su letra y
+  Safari no muestra las líneas.
 - Ningún navegador parte una línea dentro de `<math>`, así que
   `scripts/mathml.ts` divide en varias una fórmula larga dentro del texto. Una
   fórmula en bloque más ancha que la columna se desplaza.
