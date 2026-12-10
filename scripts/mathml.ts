@@ -125,6 +125,19 @@ function raisePrimes(node: Node): void {
   node.children = children;
 }
 
+// An operator that is a whole script, as in μ⁺, is a sign. WebKit puts the
+// space of an operator beside it.
+function tightenScripts(node: Node): void {
+  if (typeof node === "string") return;
+  node.children.forEach(tightenScripts);
+  if (!/^m(sub|sup|subsup)$/.test(node.tag)) return;
+  for (const script of node.children.slice(1)) {
+    if (isElement(script, "mo") && !script.attributes.includes("space=")) {
+      script.attributes += ' lspace="0em" rspace="0em"';
+    }
+  }
+}
+
 // The font gives these letters the width of their top, and a subscript goes
 // under it. math.css moves the subscript back.
 function tuckSubscripts(node: Node): void {
@@ -164,6 +177,7 @@ export function adapt(html: string, type: "block" | "inline"): string {
   keepSize(root);
   widenAccents(root);
   raisePrimes(root);
+  tightenScripts(root);
   tuckSubscripts(root);
   const math = root.children.find((node) => isElement(node, "math"));
   // A formula that is only a \tag has nothing to draw.
