@@ -39,7 +39,7 @@ Education estarían limitadas a 100 terabytes
 [[3](https://blog.google/outreach-initiatives/education/google-workspace-for-education/)].
 
 ¿Por qué comprensible? Habían universidades que ocupaban cantidades en la escala
-de petabytes (equivalente a $10^5$ gigabytes) 😬:
+de petabytes (un petabyte equivale a $10^6$ gigabytes) 😬:
 
 - [Boston University](https://www.bu.edu/articles/2022/university-negotiates-discount-for-new-google-workspace-charges/):
   (6.5 PB)

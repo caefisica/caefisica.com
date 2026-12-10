@@ -31,7 +31,7 @@ con las condiciones de ortogonalidad y completez dados por
 $$
 \begin{gathered}
 \left\langle\boldsymbol{r} \mid \boldsymbol{r}^{\prime}\right\rangle=\delta\left(\boldsymbol{r}-\boldsymbol{r}^{\prime}\right) \Longleftrightarrow\left\langle x, y, z \mid x^{\prime}, y^{\prime}, z^{\prime}\right\rangle=\delta\left(x-x^{\prime}\right) \delta\left(y-y^{\prime}\right) \delta\left(z-z^{\prime}\right) \\
-\hat{1}=\int d \boldsymbol{r}|\boldsymbol{r}\rangle\left\langle\boldsymbol{r}\left|\Longleftrightarrow \hat{1}=\iiint d x d y d z\right| x, y, z\right\rangle\langle x, y, z|
+\hat{1}=\int d \boldsymbol{r}|\boldsymbol{r}\rangle\langle\boldsymbol{r}| \Longleftrightarrow \hat{1}=\iiint d x d y d z|x, y, z\rangle\langle x, y, z|
 \end{gathered}
 $$
 
@@ -99,8 +99,8 @@ $\Psi(\boldsymbol{r})=\langle\boldsymbol{r} \mid \alpha\rangle=\sum_{i} c_{i}
 \Psi^{\ast}(\boldsymbol{r})=\langle\alpha \mid \boldsymbol{r}\rangle=\sum_{i}
 c_{i}^{\ast} \Phi_{i}^{\ast}(\boldsymbol{r})$
 
-Para analizar la dinámica espacial de un sistema cuántico definimos el ope-
-rador de traslación en las tres dimensiones, en coordenadas cartesianas, como
+Para analizar la dinámica espacial de un sistema cuántico definimos el operador
+de traslación en las tres dimensiones, en coordenadas cartesianas, como
 
 $$
 \begin{aligned}
@@ -123,7 +123,7 @@ $$
 \begin{array}{r}
 \hat{T}\left(a_{x} \mathbf{i}\right)=\exp \left[-i \hat{p}_{x} a_{x} / \hbar\right] \\
 \hat{T}\left(a_{y} \mathbf{j}\right)=\exp \left[-i \hat{p}_{y} a_{y} / \hbar\right] \\
-\hat{T}\left(a_{x} \mathbf{k}\right)=\exp \left[-i \hat{p}_{z} a_{z} / \hbar\right]
+\hat{T}\left(a_{z} \mathbf{k}\right)=\exp \left[-i \hat{p}_{z} a_{z} / \hbar\right]
 \end{array}
 $$
 
@@ -135,7 +135,7 @@ $$
 \hat{T}\left(a_{y} \mathbf{j}\right) \hat{T}\left(a_{x} \mathbf{i}\right)=\hat{T}\left(a_{x} \mathbf{i}\right) \hat{T}\left(a_{y} \mathbf{j}\right) .
 $$
 
-{{< img-simple src="fig_1.jpg" alt="Cursos electivos cuando te encuentras en la Escuela de Estudios Generales" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< img-simple src="fig_1.jpg" alt="Dos caminos del punto A al punto D: trasladar a_x y luego a_y, pasando por B, o a_y y luego a_x, pasando por C" class="mx-auto block w-1/2 shadow-lg my-12" >}}
 
 Probando la última expresión, hacemos
 
@@ -230,7 +230,7 @@ $$
 y
 
 $$
-\hat{1}=\int d \boldsymbol{p}|\boldsymbol{p}\rangle\left\langle\boldsymbol{p}\left|\Longleftrightarrow \hat{1}=\iiint d p_{x} d p_{y} d p_{z}\right| p_{x}, p_{y}, p_{z}\right\rangle\left\langle p_{x}, p_{y}, p_{z}\right|
+\hat{1}=\int d \boldsymbol{p}|\boldsymbol{p}\rangle\langle\boldsymbol{p}| \Longleftrightarrow \hat{1}=\iiint d p_{x} d p_{y} d p_{z}\left|p_{x}, p_{y}, p_{z}\right\rangle\left\langle p_{x}, p_{y}, p_{z}\right|
 $$
 
 La ecuación de autovalor del operador de momento lineal y las condiciones de
