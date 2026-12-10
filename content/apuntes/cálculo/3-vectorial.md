@@ -72,8 +72,8 @@ define el producto vectorial de dos vectores en $\mathbb{R}^3$ como:
 $$
 \vec{u} \times \vec{v}=\left |
 \begin{matrix}
-\hat{i} & \hat{j} & \hat{k} \\\\
-u_1     & u_2     & u_3 \\\\
+\hat{i} & \hat{j} & \hat{k} \\
+u_1     & u_2     & u_3 \\
 v_1     & v_2     & v_3
 \end{matrix}
 \right|
@@ -90,9 +90,9 @@ $\mathbb{D}$ de números reales, un único vector $f(t)$.
 
 $$
 \begin{aligned}
-f:\mathbb{D} & \subseteq \mathbb{R} \rightarrow \mathbb{R}^n\\\\
-t & \rightarrow f(t) \\\\
-f(t) = \[ x_1 (t) &, x_2 (t), \ldots , x_n (t) \] \in \mathbb{R}^n
+f:\mathbb{D} & \subseteq \mathbb{R} \rightarrow \mathbb{R}^n\\
+t & \rightarrow f(t) \\
+f(t) = [ x_1 (t) &, x_2 (t), \ldots , x_n (t) ] \in \mathbb{R}^n
 \end{aligned}
 $$
 
@@ -195,8 +195,8 @@ del vector en movimiento $\mathbf{r}(t)$.
 
    $$
    \begin{aligned}
-   \int_a^b \mathbf{r}(t)dt & = \lim_{n \rightarrow \infty} \sum_{i=1}^n \mathbf{r}(t_i^{*})\Delta t \\\\
-   & = \lim_{n\rightarrow \infty} \left[ \left( \sum_{i=1}^n x_1(t_i^{\*})\Delta t \right)\hat{i}+\left( \sum_{i=1}^n x_2(t_i^{\*})\Delta t \right)\hat{j}+\left( \sum_{i=1}^n x_3(t_i^{\*})\Delta t \right)\hat{k} \right]
+   \int_a^b \mathbf{r}(t)dt & = \lim_{n \rightarrow \infty} \sum_{i=1}^n \mathbf{r}(t_i^{*})\Delta t \\
+   & = \lim_{n\rightarrow \infty} \left[ \left( \sum_{i=1}^n x_1(t_i^{*})\Delta t \right)\hat{i}+\left( \sum_{i=1}^n x_2(t_i^{*})\Delta t \right)\hat{j}+\left( \sum_{i=1}^n x_3(t_i^{*})\Delta t \right)\hat{k} \right]
    \end{aligned}
    $$
 
@@ -210,7 +210,7 @@ del vector en movimiento $\mathbf{r}(t)$.
    continuas como sigue:
 
    $$
-   \int_a^b \mathbf{r}(t)dt=\mathbf{R}(t)]\_{a}^b =\mathbf{R}(b)-\mathbf{R}(a)
+   \int_a^b \mathbf{r}(t)dt=\mathbf{R}(t)]_{a}^b =\mathbf{R}(b)-\mathbf{R}(a)
    $$
 
    donde $\mathbf{R}$ es una antiderivada de $\mathbf{r}$, es decir
@@ -227,7 +227,7 @@ del vector en movimiento $\mathbf{r}(t)$.
 
    $$
    \begin{aligned}
-   L&=\int_a^b \sqrt{\[x_1^{\prime}]^2+\[x_2^{\prime}]^2+\[x_3^{\prime}]^2} dt \\\\
+   L&=\int_a^b \sqrt{[x_1^{\prime}]^2+[x_2^{\prime}]^2+[x_3^{\prime}]^2} dt \\
    &=\int_a^b \sqrt{\left(\dfrac{dx}{dt} \right)^2+\left(\dfrac{dy}{dt} \right)^2+\left(\dfrac{dz}{dt} \right)^2} dt
    \end{aligned}
    $$
@@ -348,10 +348,10 @@ segundas derivadas parciales de $f$.
 
 $$
 \begin{aligned}
-(f_x)\_x=f\_{xx}&=\dfrac{\partial}{\partial x} \left ( \dfrac{\partial f}{\partial x} \right)=\dfrac{\partial^2 f}{\partial x^2} \\\\
-(f_x)\_y=f\_{xy}&=\dfrac{\partial}{\partial y} \left ( \dfrac{\partial f}{\partial x} \right)=\dfrac{\partial^2 f}{\partial y \partial x} \\\\
-(f_y)\_x=f\_{xx}&=\dfrac{\partial}{\partial x} \left ( \dfrac{\partial f}{\partial y} \right)=\dfrac{\partial^2 f}{\partial x \partial y} \\\\
-(f_y)\_y=f\_{yy}&=\dfrac{\partial}{\partial y} \left ( \dfrac{\partial f}{\partial y} \right)=\dfrac{\partial^2 f}{\partial y^2}
+(f_x)_x=f_{xx}&=\dfrac{\partial}{\partial x} \left ( \dfrac{\partial f}{\partial x} \right)=\dfrac{\partial^2 f}{\partial x^2} \\
+(f_x)_y=f_{xy}&=\dfrac{\partial}{\partial y} \left ( \dfrac{\partial f}{\partial x} \right)=\dfrac{\partial^2 f}{\partial y \partial x} \\
+(f_y)_x=f_{xx}&=\dfrac{\partial}{\partial x} \left ( \dfrac{\partial f}{\partial y} \right)=\dfrac{\partial^2 f}{\partial x \partial y} \\
+(f_y)_y=f_{yy}&=\dfrac{\partial}{\partial y} \left ( \dfrac{\partial f}{\partial y} \right)=\dfrac{\partial^2 f}{\partial y^2}
 \end{aligned}
 $$
 
@@ -363,7 +363,7 @@ Definición: La **derivada direccional** de $f$ en $(x_0,y_0)$ en la direccion d
 un vector unitario $\mathbf{u}=\langle a, b \rangle$ se define como:
 
 $$
-\mathbb{D}_{\mathbf{u}} f(x\_0,y\_0)=\dfrac{\partial f(x\_0,y\_0)}{\partial \mathbf{u}}=\lim\_{h \rightarrow 0} \dfrac{f(x\_0+h_a,y\_0+h_b)-f(x\_0,y\_0)}{h}
+\mathbb{D}_{\mathbf{u}} f(x_0,y_0)=\dfrac{\partial f(x_0,y_0)}{\partial \mathbf{u}}=\lim_{h \rightarrow 0} \dfrac{f(x_0+h_a,y_0+h_b)-f(x_0,y_0)}{h}
 $$
 
 Teorema: Si $f$ es una función derivable de $x$ y $y$, entonces $f$ tiene una

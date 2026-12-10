@@ -35,7 +35,7 @@ Calculamos la evolución energetica del sistema hallando la diferencial de $U$:
 
 $$
 \begin{align}
-  dU &=\left( \frac{\partial U}{\partial T} \right)_V dT + \left( \frac{\partial U}{\partial V} \right)_T dV \\\\
+  dU &=\left( \frac{\partial U}{\partial T} \right)_V dT + \left( \frac{\partial U}{\partial V} \right)_T dV \\
   dU &=\alpha(T)dT+\beta(V)dV
 \end{align}
 $$

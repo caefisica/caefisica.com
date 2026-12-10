@@ -127,4 +127,8 @@ El contenido es Markdown procesado por goldmark. Está activado el HTML sin
 escapar (`unsafe = true`) y los identificadores de títulos al estilo de GitHub
 (`markup.toml`). Para insertar tablas, imágenes, PDF y avisos usa los
 [shortcodes](shortcodes.md). Para fórmulas, agrega `math: true` al front matter
-y escribe LaTeX con KaTeX.
+y escribe LaTeX con KaTeX: `$...$` o `\(...\)` dentro del texto, `$$...$$` o
+`\[...\]` en un bloque. Goldmark no toca lo que va entre esos delimitadores, así
+que escribe `\\` y `_` sin escapar. `bun run fix` sí puede confundir una fórmula
+con Markdown: escribe `\ast` para el asterisco y no empieces una línea de la
+fórmula con `+` o `-`.

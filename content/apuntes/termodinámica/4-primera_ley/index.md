@@ -79,7 +79,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-    \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left( \frac{\partial U}{\partial V}\right)_T dV+pdV \\\\
+    \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left( \frac{\partial U}{\partial V}\right)_T dV+pdV \\
     \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV
     \label{ecuación 8}
   \end{align}
@@ -100,8 +100,8 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-    C_v&= \left[\frac{\left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV}{dT}\right]_V \\\\
-    C_v&= \left(\frac{\partial U}{\partial T}\right)_V \frac{dT}{dT}+\left[ \left(\frac{\partial U}{\partial V}\right)_T+p\right] \underbrace{\frac{dV}{dT}}\_{0} \\\\
+    C_v&= \left[\frac{\left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV}{dT}\right]_V \\
+    C_v&= \left(\frac{\partial U}{\partial T}\right)_V \frac{dT}{dT}+\left[ \left(\frac{\partial U}{\partial V}\right)_T+p\right] \underbrace{\frac{dV}{dT}}_{0} \\
     C_v&=\left(\frac{\partial U}{\partial T}\right)_V \dfrac{dT}{dT}=\left(\frac{\partial U}{\partial T}\right)_V
   \end{align}
   $$
@@ -138,9 +138,9 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align*}
-      dU&=C_v dT \\\\
-      \int_{U_0}^{U} dU&=\int_{T_0}^T C_v dT \\\\
-      U-U_0&=\int_{T_0}^T C_v dT \\\\
+      dU&=C_v dT \\
+      \int_{U_0}^{U} dU&=\int_{T_0}^T C_v dT \\
+      U-U_0&=\int_{T_0}^T C_v dT \\
       U&=U_0+\int_{T_0}^T C_v dT
   \end{align*}
   $$
@@ -151,7 +151,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-    \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left( \frac{\partial U}{\partial V}\right)_T dV+pdV \\\\
+    \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left( \frac{\partial U}{\partial V}\right)_T dV+pdV \\
     \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV
     \label{ec36}
   \end{align}
@@ -170,7 +170,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-    C_p&=\left[ \dfrac{ \displaystyle \left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV}{dT}\right]_p \\\\
+    C_p&=\left[ \dfrac{ \displaystyle \left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV}{dT}\right]_p \\
     C_p&=\left[ \left(\frac{\partial U}{\partial T}\right)_V+\left[\left(\frac{\partial U}{\partial V}\right)_T+p\right]\dfrac{dV}{dT}\right]_p
   \end{align}
   $$
