@@ -135,20 +135,6 @@ colores sigan el tema claro u oscuro. En el archivo usa las variables del sitio:
 | `alt`     | Texto alternativo: describe lo que muestra el gráfico.  |
 | `caption` | Pie del gráfico, en texto simple.                       |
 
-## `mermaid`
-
-Diagrama [Mermaid](https://mermaid.js.org). La página debe tener `mermaid: true`
-en el front matter; sin él la compilación falla.
-
-```text
-{{< mermaid class="text-center" >}}
-graph LR
-A[Física Matemática III] --> B[Ecuaciones de la Física Matemática]
-{{< /mermaid >}}
-```
-
-`class` agrega clases CSS al contenedor.
-
 ## `transcripcion`
 
 Transcripción automática de apuntes manuscritos, mostrada fragmento por

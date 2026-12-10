@@ -37,7 +37,6 @@ Front matter fields the templates use:
 | `working`       | With `true`, shows the notice "Estamos trabajando en este curso".                                 |
 | `organization`  | Id of an organization under `/organizaciones/`; the guide links it and that page lists the guide. |
 | `math`          | With `true`, draws the LaTeX formulas.                                                            |
-| `mermaid`       | With `true`, loads Mermaid for the `mermaid` shortcode.                                           |
 | `weight`        | Page order; Hugo sorts from lowest to highest.                                                    |
 | `draft`         | With `true`, the page is not published. `bun run dev` shows it.                                   |
 

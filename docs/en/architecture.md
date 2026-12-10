@@ -105,14 +105,14 @@ button per link.
   `.ts` files of `assets/js/` with `js.Build` (esbuild) through
   `site/script.html`. The base bundle gathers the navigation
   (`assets/js/navigation.ts`), instant.page according to `params.toml`, and
-  clipboard only if the content has a `<pre>`; highlight.js, Mermaid and
-  `math.ts` (copying formulas, and keyboard focus on those that scroll) load
-  only where they are used, and the video player (`player.ts`) only on the pages
-  of `/videos/` and on YouTube or Facebook talks, and the mp4 one (`video.ts`)
-  only on Educast ones. The search (`assets/js/search.ts`, over the Pagefind
-  API) loads on every page, with its Ctrl/⌘ K and `/` shortcuts; its dialog is
-  in [`search/dialog.html`](../../layouts/_partials/search/dialog.html). The
-  base bundle and the search are requested after `load` and the first paint
+  clipboard only if the content has a `<pre>`; highlight.js and `math.ts`
+  (copying formulas, and keyboard focus on those that scroll) load only where
+  they are used, and the video player (`player.ts`) only on the pages of
+  `/videos/` and on YouTube or Facebook talks, and the mp4 one (`video.ts`) only
+  on Educast ones. The search (`assets/js/search.ts`, over the Pagefind API)
+  loads on every page, with its Ctrl/⌘ K and `/` shortcuts; its dialog is in
+  [`search/dialog.html`](../../layouts/_partials/search/dialog.html). The base
+  bundle and the search are requested after `load` and the first paint
   (`site/load-after.html`).
 - [`media/document.html`](../../layouts/_partials/media/document.html) draws a
   PDF as a document: title, size, "Descargar" and, with `open`, the viewer open;
@@ -122,10 +122,10 @@ button per link.
   pdf.js only when a viewer opens and draws one page at a time on a `<canvas>`.
   If the PDF does not load, the viewer shows the error and leaves the "Abrir en
   otra pestaña" link.
-- `module.toml` mounts `mermaid` and `pdfjs-dist` from `node_modules` in
-  `assets/js/vendor/`, and the Jost fonts (`.woff2` only) in
-  `static/fonts/jost/`. `assets/js/vendor/` is not edited. The Jost `@font-face`
-  rules are in `site.css`, and `site/head/fonts.html` preloads the upright Jost.
+- `module.toml` mounts `pdfjs-dist` from `node_modules` in `assets/js/vendor/`,
+  and the Jost fonts (`.woff2` only) in `static/fonts/jost/`.
+  `assets/js/vendor/` is not edited. The Jost `@font-face` rules are in
+  `site.css`, and `site/head/fonts.html` preloads the upright Jost.
 
 **The formulas.** Hugo cannot run Typst, so
 [`scripts/math.ts`](../../scripts/math.ts) runs first. It finds every LaTeX

@@ -75,10 +75,6 @@
     }
   }
 
-  code.language-mermaid {
-    background: none;
-  }
-
   figcaption {
     margin: 0.25rem 0 0.75rem;
     color: var(--muted);
@@ -144,15 +140,6 @@
 
     & svg {
       width: 100%;
-      height: auto;
-    }
-  }
-
-  .mermaid {
-    margin: 1.5rem 0;
-    padding: 1.5rem;
-
-    & svg {
       height: auto;
     }
   }
