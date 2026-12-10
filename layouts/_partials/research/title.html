@@ -1,0 +1,2 @@
+{{- /* A publication's title with its formulas drawn. Publishers mark some of them $$…$$, but a title holds no block formula; scripts/math.ts reads them the same way. Params: page; title. */ -}}
+{{- partial "math/text.html" (dict "page" .page "text" (replace .title "$$" "$")) -}}

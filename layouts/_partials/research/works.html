@@ -11,9 +11,9 @@
 		<li class="group">
 			<div class="row-main">
 				{{- if .doi }}
-					<a class="card-link" href="{{ .doi }}">{{ .title }}</a>
+					<a class="card-link" href="{{ .doi }}">{{ partial "research/title.html" (dict "page" page "title" .title) }}</a>
 				{{- else }}
-					<span>{{ .title }}</span>
+					<span>{{ partial "research/title.html" (dict "page" page "title" .title) }}</span>
 				{{- end }}
 				<p>{{ delimit $names ", " | safeHTML }}{{ if gt $more 0 }} y {{ $more }} más{{ end }}</p>
 				<p>{{ .year }}{{ with .venue }} · {{ . }}{{ end }}</p>

@@ -132,18 +132,19 @@ reproducción, con un botón por enlace.
 
 **Las fórmulas.** Hugo no puede ejecutar Typst, así que
 [`scripts/math.ts`](../../scripts/math.ts) corre antes. Busca cada fórmula LaTeX
-de `content/`, la traduce con el paquete
-[MiTeX](https://typst.app/universe/package/mitex) y la exporta como MathML con
-Typst. Después, [`scripts/mathml.ts`](../../scripts/mathml.ts) corrige lo que
-los navegadores dibujan distinto de Typst. El resultado es `assets/math.json`,
-que git ignora: el MathML de cada fórmula, con una clave que sale de su tipo y
-su texto.
+de `content/` y de los títulos de publicaciones de `data/`, la traduce con el
+paquete [MiTeX](https://typst.app/universe/package/mitex) y la exporta como
+MathML con Typst. Después, [`scripts/mathml.ts`](../../scripts/mathml.ts)
+corrige lo que los navegadores dibujan distinto de Typst. El resultado es
+`assets/math.json`, que git ignora: el MathML de cada fórmula, con una clave que
+sale de su tipo y su texto.
 
 - [`_markup/render-passthrough.html`](../../layouts/_markup/render-passthrough.html)
   recibe de goldmark las fórmulas de una página con `math: true`, y
   `math/formula.html` pone el MathML de cada una. En las transcripciones,
   `math/text.html` las busca en el texto. Su patrón y la clave se repiten en
-  `scripts/math.ts`: cámbialos juntos.
+  `scripts/math.ts`: cámbialos juntos. `research/title.html` dibuja igual las
+  fórmulas del título de una publicación.
 - El navegador dibuja las fórmulas sin ningún script. Su texto se puede
   seleccionar y un lector de pantalla lee el MathML. El LaTeX va en `data-tex`:
   `assets/js/math.ts` lo pone en el texto copiado.
@@ -162,8 +163,8 @@ su texto.
   palabras. Los lectores de feeds quitan el MathML, así que el RSS usa la
   `description` de una página cuando su resumen tiene fórmulas.
 - Una fórmula que Typst no puede leer detiene la compilación. En una
-  transcripción se muestra su código fuente, porque ese texto todavía está en
-  revisión.
+  transcripción o en el título de una publicación se muestra su código fuente:
+  la primera todavía está en revisión y el segundo viene del editor.
 - La salida HTML de Typst es experimental. Al subir la versión de Typst en
   `mise.toml` o la de MiTeX en `scripts/math.ts`, mira una página con fórmulas.
 
