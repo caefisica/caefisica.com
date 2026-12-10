@@ -167,9 +167,10 @@ el sitio de revisión. Su texto no se procesa como Markdown: solo se dibujan sus
 fórmulas. Un fragmento `blurry` no muestra texto.
 
 El texto de un fragmento `checked` es Markdown sin HTML. Los fragmentos
-`checked` seguidos de una misma página se leen como un solo texto, bajo el
-número de página y los revisores.
+`checked` seguidos se leen como un solo texto, sin números de página ni
+revisores.
 
-Una fórmula que Typst no puede leer muestra su LaTeX. El aviso del inicio dice
-borrador hasta que todos los fragmentos estén `checked`. Sin archivos de
-fragmentos, la página dice que la transcripción aún no está publicada.
+Una fórmula que Typst no puede leer muestra su LaTeX. Un aviso al inicio dice
+borrador hasta que todos los fragmentos estén `checked`; entonces la página ya
+no muestra aviso. Sin archivos de fragmentos, la página dice que la
+transcripción aún no está publicada.

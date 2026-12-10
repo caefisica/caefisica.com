@@ -1,46 +1,41 @@
-{{- /* A machine transcription of handwritten notes with its review status. Chunks without a review appear one by one with a link to review them; reviewed chunks of a page that follow each other read as one text. Place it in a page bundle whose files pXX-cYY.md are written by review.rising.sh. Params: none. */ -}}
+{{- /* A transcription of handwritten notes. Reviewed chunks that follow each other read as one text. A chunk without a review shows its status and a link to review it. Place it in a page bundle whose files pXX-cYY.md are written by review.rising.sh. Params: none. */ -}}
 {{- $source := .Page.File.ContentBaseName -}}
 {{- $blocks := slice -}}
 {{- $pending := false -}}
 {{- range sort (.Page.Resources.Match "p*.md") "Name" -}}
 	{{- $checked := eq .Params.status "checked" -}}
 	{{- if not $checked }}{{ $pending = true }}{{ end -}}
-	{{- $block := dict "id" (strings.TrimSuffix ".md" .Name) "status" .Params.status "page" .Params.page "reviewers" (delimit .Params.reviewers ", ") "text" (strings.TrimSpace .RawContent) -}}
+	{{- $block := dict "id" (strings.TrimSuffix ".md" .Name) "status" .Params.status "page" .Params.page "text" (strings.TrimSpace .RawContent) -}}
 	{{- $previous := dict -}}
 	{{- range last 1 $blocks }}{{ $previous = . }}{{ end -}}
-	{{- if and $checked (eq $previous.status "checked") (eq $previous.page $block.page) (eq $previous.reviewers $block.reviewers) -}}
+	{{- if and $checked (eq $previous.status "checked") -}}
 		{{- $block = merge $previous (dict "text" (printf "%s\n\n%s" $previous.text $block.text)) -}}
 		{{- $blocks = first (sub (len $blocks) 1) $blocks -}}
 	{{- end -}}
 	{{- $blocks = $blocks | append (slice $block) -}}
 {{- end -}}
-{{- if not $blocks }}<p>Esta transcripción aún no está publicada.</p>
-{{ else -}}
+{{- if not $blocks }}<p>Esta transcripción aún no está publicada.</p>{{ end }}
+{{- if $pending }}
 	<aside class="callout">
 		<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "edit" }}</span>
 		<div>
-			{{- if $pending }}
-				<p class="callout-title">Borrador de transcripción</p>
-				<p>La transcripción de estos apuntes manuscritos es automática y puede tener errores. Cada fragmento indica si ya fue revisado y por quién. <a href="https://review.rising.sh/">Ayúdanos a revisarlos</a>; no necesitas saber de git.</p>
-			{{- else }}
-				<p class="callout-title">Transcripción revisada</p>
-				<p>Este texto es la transcripción de unos apuntes manuscritos, comparada con el original. Cada página indica quién la revisó. Las notas entre corchetes son nuestras.</p>
-			{{- end }}
+			<p class="callout-title">Borrador de transcripción</p>
+			<p>La transcripción de estos apuntes manuscritos es automática y puede tener errores. Los fragmentos sin revisar están marcados. <a href="https://review.rising.sh/">Ayúdanos a revisarlos</a>; no necesitas saber de git.</p>
 		</div>
 	</aside>
-	{{ range $blocks }}
-		{{- $checked := eq .status "checked" -}}
-		<section class="transcript-chunk" id="{{ .id }}" data-status="{{ .status }}">
+{{- end }}
+{{ range $blocks }}
+	{{- $checked := eq .status "checked" -}}
+	<section class="transcript-chunk" id="{{ .id }}" data-status="{{ .status }}">
+		{{- if not $checked }}
 			<p class="text-muted">
 				Página {{ .page }} ·
-				{{- if $checked }} Revisado{{ with .reviewers }} por {{ . }}{{ end }}
-				{{- else if eq .status "blurry" }} Pendiente de revisión: el escaneo es poco legible
+				{{- if eq .status "blurry" }} Pendiente de revisión: el escaneo es poco legible
 				{{- else if eq .status "disputed" }} Sin revisar: dos lecturas automáticas discrepan
 				{{- else }} Sin revisar: transcripción automática
-				{{- end }}
-				{{- if not $checked }} · <a href="https://review.rising.sh/?chunk={{ printf "%s/%s" $source .id | urlquery }}">Revisar este fragmento</a>{{ end }}
+				{{- end }} · <a href="https://review.rising.sh/?chunk={{ printf "%s/%s" $source .id | urlquery }}">Revisar este fragmento</a>
 			</p>
-			{{- with strings.TrimSpace .text }}<div class="transcript-text">{{ partial "math/text.html" (dict "page" $.Page "text" . "markdown" $checked) }}</div>{{ end }}
-		</section>
-	{{ end }}
-{{- end }}
+		{{- end }}
+		{{- with .text }}<div class="transcript-text">{{ partial "math/text.html" (dict "page" $.Page "text" . "markdown" $checked) }}</div>{{ end }}
+	</section>
+{{ end }}

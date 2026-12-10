@@ -164,10 +164,9 @@ A chunk without a review shows its page, its status and a link that opens it on
 the review site. Its text is not processed as Markdown: only its formulas are
 drawn. A `blurry` chunk shows no text.
 
-The text of a `checked` chunk is Markdown without HTML. The `checked` chunks of
-a page that follow each other read as one text, under the page number and the
-reviewers.
+The text of a `checked` chunk is Markdown without HTML. The `checked` chunks
+that follow each other read as one text, without page numbers or reviewers.
 
-A formula that Typst cannot read shows its LaTeX. The notice at the top says
-draft until every chunk is `checked`. With no chunk files the page says the
-transcription is not published yet.
+A formula that Typst cannot read shows its LaTeX. A notice at the top says draft
+until every chunk is `checked`; then the page shows no notice. With no chunk
+files the page says the transcription is not published yet.
