@@ -2,7 +2,7 @@
 Words a reader searches for that the page never says, such as "malla" for a study plan, "calculo 1" for "Cálculo I" or "UNI" for a university. Search weighs a keywords match above a title match. Context: any page. Returns a slice of strings.
 */ -}}
 {{- $words := slice -}}
-{{- with .Params.keywords }}{{ $words = $words | append . }}{{ end -}}
+{{- with .Keywords }}{{ $words = $words | append . }}{{ end -}}
 {{- if and .Params.showInformationBox .Params.id -}}
 	{{- $words = $words | append .Params.id -}}
 	{{- /* Readers type the course number in digits. */ -}}
