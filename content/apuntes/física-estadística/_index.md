@@ -34,6 +34,7 @@ São Paulo. Estos capítulos ya están en español:
 9. [El gas ideal con niveles cuánticos]({{< relref "9-gas-ideal" >}})
 10. [El ensamble microcanónico]({{< relref "10-ensamble-microcanónico" >}})
 11. [Fotones y fonones]({{< relref "11-fotones-y-fonones" >}})
+12. [Ferromagnetismo y modelo de Ising]({{< relref "12-modelo-de-ising" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).

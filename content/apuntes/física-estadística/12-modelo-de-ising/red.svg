@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 204" font-size="13" fill="var(--muted)">
+<path d="M66.0 24.0L354.0 24.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M66.0 76.0L354.0 76.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M66.0 128.0L354.0 128.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M66.0 180.0L354.0 180.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M90.0 8.0L90.0 196.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M150.0 8.0L150.0 196.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M210.0 8.0L210.0 196.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M270.0 8.0L270.0 196.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M330.0 8.0L330.0 196.0" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M210.0 128.0L270.0 128.0" stroke="var(--accent)" stroke-width="4"/>
+<path d="M210.0 128.0L210.0 76.0" stroke="var(--accent)" stroke-width="4"/>
+<circle cx="90.0" cy="24.0" r="5" fill="var(--muted)"/>
+<circle cx="90.0" cy="76.0" r="5" fill="var(--muted)"/>
+<circle cx="90.0" cy="128.0" r="5" fill="var(--muted)"/>
+<circle cx="90.0" cy="180.0" r="5" fill="var(--muted)"/>
+<circle cx="150.0" cy="24.0" r="5" fill="var(--muted)"/>
+<circle cx="150.0" cy="76.0" r="5" fill="var(--muted)"/>
+<circle cx="150.0" cy="128.0" r="5" fill="var(--muted)"/>
+<circle cx="150.0" cy="180.0" r="5" fill="var(--muted)"/>
+<circle cx="210.0" cy="24.0" r="5" fill="var(--muted)"/>
+<circle cx="210.0" cy="76.0" r="5" fill="var(--muted)"/>
+<circle cx="210.0" cy="180.0" r="5" fill="var(--muted)"/>
+<circle cx="270.0" cy="24.0" r="5" fill="var(--muted)"/>
+<circle cx="270.0" cy="76.0" r="5" fill="var(--muted)"/>
+<circle cx="270.0" cy="128.0" r="5" fill="var(--muted)"/>
+<circle cx="270.0" cy="180.0" r="5" fill="var(--muted)"/>
+<circle cx="330.0" cy="24.0" r="5" fill="var(--muted)"/>
+<circle cx="330.0" cy="76.0" r="5" fill="var(--muted)"/>
+<circle cx="330.0" cy="128.0" r="5" fill="var(--muted)"/>
+<circle cx="330.0" cy="180.0" r="5" fill="var(--muted)"/>
+<circle cx="210.0" cy="128.0" r="7" fill="var(--accent)"/>
+<text x="202.0" y="148.0" text-anchor="end" fill="var(--fg)"><tspan font-style='italic'>σ</tspan><tspan dy='4' font-size='10'>n,m</tspan></text>
+<text x="278.0" y="148.0" text-anchor="start" fill="var(--fg)"><tspan font-style='italic'>σ</tspan><tspan dy='4' font-size='10'>n+1,m</tspan></text>
+<text x="202.0" y="67.0" text-anchor="end" fill="var(--fg)"><tspan font-style='italic'>σ</tspan><tspan dy='4' font-size='10'>n,m+1</tspan></text>
+</svg>
