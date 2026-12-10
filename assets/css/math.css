@@ -158,7 +158,8 @@
     math-shift: inherit;
   }
 
-  math > mtable.multiline-equation mtr:not(:last-child) mtd {
+  math > mtable.multiline-equation mtr:not(:last-child) mtd,
+  math > .boxed > mtable.multiline-equation mtr:not(:last-child) mtd {
     padding-bottom: 0.5em;
   }
 
