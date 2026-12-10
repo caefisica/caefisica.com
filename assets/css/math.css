@@ -99,6 +99,11 @@
       20em 0 transparent;
   }
 
+  /* Chrome sets a dot, a bar or a hat right on its letter, without the gap that the font gives it. */
+  mover[accent="true" i] > mo[stretchy="false" i] {
+    padding-bottom: 0.1em;
+  }
+
   /* The browser's own padding, which Tailwind's reset removes. */
   mtd {
     padding: 0.5ex 0.4em;
