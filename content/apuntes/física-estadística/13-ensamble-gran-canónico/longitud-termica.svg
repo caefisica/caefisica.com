@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 214" font-size="13" fill="var(--muted)">
+<rect x="10" y="8" width="190" height="178" rx="4" fill="none" stroke="var(--muted)"/>
+<circle cx="99.2" cy="104.3" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="99.2" cy="104.3" r="2" fill="var(--fg)"/>
+<circle cx="156.8" cy="92.8" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="156.8" cy="92.8" r="2" fill="var(--fg)"/>
+<circle cx="66.5" cy="98.5" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="66.5" cy="98.5" r="2" fill="var(--fg)"/>
+<circle cx="120.8" cy="132.7" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="120.8" cy="132.7" r="2" fill="var(--fg)"/>
+<circle cx="55.5" cy="73.0" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="55.5" cy="73.0" r="2" fill="var(--fg)"/>
+<circle cx="55.1" cy="134.8" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="55.1" cy="134.8" r="2" fill="var(--fg)"/>
+<circle cx="128.6" cy="41.1" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="128.6" cy="41.1" r="2" fill="var(--fg)"/>
+<circle cx="163.8" cy="153.7" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="163.8" cy="153.7" r="2" fill="var(--fg)"/>
+<circle cx="63.2" cy="37.8" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="63.2" cy="37.8" r="2" fill="var(--fg)"/>
+<circle cx="99.8" cy="69.9" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="99.8" cy="69.9" r="2" fill="var(--fg)"/>
+<circle cx="146.5" cy="122.4" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="146.5" cy="122.4" r="2" fill="var(--fg)"/>
+<circle cx="139.0" cy="68.9" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="139.0" cy="68.9" r="2" fill="var(--fg)"/>
+<circle cx="81.1" cy="144.0" r="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="81.1" cy="144.0" r="2" fill="var(--fg)"/>
+<text x="105.0" y="206.0" text-anchor="middle" font-weight="600" fill="var(--fg)">temperatura alta</text>
+<rect x="220" y="8" width="190" height="178" rx="4" fill="none" stroke="var(--muted)"/>
+<circle cx="309.2" cy="104.3" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="309.2" cy="104.3" r="2" fill="var(--fg)"/>
+<circle cx="366.8" cy="92.8" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="366.8" cy="92.8" r="2" fill="var(--fg)"/>
+<circle cx="276.5" cy="98.5" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="276.5" cy="98.5" r="2" fill="var(--fg)"/>
+<circle cx="330.8" cy="132.7" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="330.8" cy="132.7" r="2" fill="var(--fg)"/>
+<circle cx="265.5" cy="73.0" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="265.5" cy="73.0" r="2" fill="var(--fg)"/>
+<circle cx="265.1" cy="134.8" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="265.1" cy="134.8" r="2" fill="var(--fg)"/>
+<circle cx="338.6" cy="41.1" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="338.6" cy="41.1" r="2" fill="var(--fg)"/>
+<circle cx="373.8" cy="153.7" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="373.8" cy="153.7" r="2" fill="var(--fg)"/>
+<circle cx="273.2" cy="37.8" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="273.2" cy="37.8" r="2" fill="var(--fg)"/>
+<circle cx="309.8" cy="69.9" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="309.8" cy="69.9" r="2" fill="var(--fg)"/>
+<circle cx="356.5" cy="122.4" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="356.5" cy="122.4" r="2" fill="var(--fg)"/>
+<circle cx="349.0" cy="68.9" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="349.0" cy="68.9" r="2" fill="var(--fg)"/>
+<circle cx="291.1" cy="144.0" r="26" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)"/><circle cx="291.1" cy="144.0" r="2" fill="var(--fg)"/>
+<text x="315.0" y="206.0" text-anchor="middle" font-weight="600" fill="var(--fg)">temperatura baja</text>
+</svg>

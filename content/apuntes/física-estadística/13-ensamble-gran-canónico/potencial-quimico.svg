@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 254" font-size="13" fill="var(--muted)">
+<path d="M46.0 50.0L400.0 50.0" stroke="var(--muted)" stroke-width="1"/>
+<text x="38.0" y="54.0" text-anchor="end" fill="var(--muted)">0</text>
+<path d="M46.0 90.0L400.0 90.0" stroke="var(--line)" stroke-width="1"/>
+<text x="38.0" y="94.0" text-anchor="end" fill="var(--muted)">−1</text>
+<path d="M46.0 130.0L400.0 130.0" stroke="var(--line)" stroke-width="1"/>
+<text x="38.0" y="134.0" text-anchor="end" fill="var(--muted)">−2</text>
+<path d="M46.0 170.0L400.0 170.0" stroke="var(--line)" stroke-width="1"/>
+<text x="38.0" y="174.0" text-anchor="end" fill="var(--muted)">−3</text>
+<path d="M46.0 210.0L400.0 210.0" stroke="var(--line)" stroke-width="1"/>
+<text x="38.0" y="214.0" text-anchor="end" fill="var(--muted)">−4</text>
+<text x="46.0" y="224.0" text-anchor="middle" fill="var(--muted)">1</text>
+<text x="164.0" y="224.0" text-anchor="middle" fill="var(--muted)">1.5</text>
+<text x="282.0" y="224.0" text-anchor="middle" fill="var(--muted)">2</text>
+<text x="400.0" y="224.0" text-anchor="middle" fill="var(--muted)">2.5</text>
+<text x="223.0" y="244.0" text-anchor="middle" fill="var(--muted)"><tspan font-style='italic'>T</tspan>&#160;/&#160;<tspan font-style='italic'>T</tspan><tspan dy='4' font-size='10'>0</tspan></text>
+<text x="46.0" y="12.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>μ</tspan>&#160;/ (<tspan font-style='italic'>k</tspan><tspan dy='4' font-size='10'>B</tspan><tspan dy='-4' font-style='italic'>T</tspan><tspan dy='4' font-size='10'>0</tspan><tspan dy='-4'>)</tspan></text>
+<path d="M46.0 36.1L57.8 39.4L69.6 43.0L81.4 46.6L93.2 50.4L105.0 54.2L116.8 58.2L128.6 62.2L140.4 66.4L152.2 70.7L164.0 75.0L175.8 79.5L187.6 84.0L199.4 88.6L211.2 93.3L223.0 98.1L234.8 103.0L246.6 107.9L258.4 113.0L270.2 118.1L282.0 123.2L293.8 128.5L305.6 133.8L317.4 139.1L329.2 144.6L341.0 150.1L352.8 155.7L364.6 161.3L376.4 167.0L388.2 172.7L400.0 178.5" fill="none" stroke="var(--fg)" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M46.0 50.0L57.8 53.1L69.6 56.3L81.4 59.6L93.2 63.1L105.0 66.7L116.8 70.5L128.6 74.3L140.4 78.3L152.2 82.3L164.0 86.5L175.8 90.8L187.6 95.1L199.4 99.6L211.2 104.1L223.0 108.8L234.8 113.5L246.6 118.3L258.4 123.2L270.2 128.1L282.0 133.2L293.8 138.3L305.6 143.5L317.4 148.7L329.2 154.1L341.0 159.5L352.8 164.9L364.6 170.5L376.4 176.1L388.2 181.7L400.0 187.4" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M46.0 64.3L57.8 67.1L69.6 69.9L81.4 73.0L93.2 76.2L105.0 79.5L116.8 83.0L128.6 86.6L140.4 90.3L152.2 94.2L164.0 98.1L175.8 102.2L187.6 106.4L199.4 110.7L211.2 115.0L223.0 119.5L234.8 124.1L246.6 128.7L258.4 133.5L270.2 138.3L282.0 143.2L293.8 148.2L305.6 153.3L317.4 158.4L329.2 163.7L341.0 168.9L352.8 174.3L364.6 179.7L376.4 185.2L388.2 190.8L400.0 196.4" fill="none" stroke="var(--accent)" stroke-width="2"/>
+<path d="M64.0 132.0L88.0 132.0" stroke="var(--fg)" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="94.0" y="136.0" text-anchor="start" font-weight="600" fill="var(--fg)">fermiones</text>
+<path d="M64.0 152.0L88.0 152.0" stroke="var(--muted)" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="94.0" y="156.0" text-anchor="start" font-weight="600" fill="var(--muted)">clásico</text>
+<path d="M64.0 172.0L88.0 172.0" stroke="var(--accent)" stroke-width="2"/>
+<text x="94.0" y="176.0" text-anchor="start" font-weight="600" fill="var(--accent)">bosones</text>
+</svg>
