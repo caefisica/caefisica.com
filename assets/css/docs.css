@@ -136,6 +136,10 @@
     fill: currentColor;
   }
 
+  .math-inline {
+    white-space: nowrap;
+  }
+
   /* Spans, because a block formula can sit inside a paragraph. */
   .math-block {
     display: flex;

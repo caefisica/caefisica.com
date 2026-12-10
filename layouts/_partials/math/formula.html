@@ -15,8 +15,8 @@
 	{{- if eq $.type "block" -}}
 		{{- $html = printf `<span class="math-block"%s><span class="math-scroll">%s</span>%s</span>` $id .svg $number -}}
 	{{- else -}}
-		{{- /* The word joiner (U+2060) keeps the punctuation after a formula on the same line. */ -}}
-		{{- $html = printf "%s%s\u2060" .svg $number -}}
+		{{- /* The span and the word joiner (U+2060) keep the punctuation after a formula on the same line. Chrome ignores the joiner outside a span that does not wrap. */ -}}
+		{{- $html = printf "<span class=\"math-inline\">%s%s\u2060</span>" .svg $number -}}
 	{{- end -}}
 {{- end -}}
 {{- return safeHTML $html -}}
