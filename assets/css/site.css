@@ -768,23 +768,10 @@
     }
   }
 
-  @keyframes reveal {
-    from {
-      opacity: 0;
-      filter: blur(10px);
-      translate: 0 20%;
-    }
-  }
-
   @media (prefers-reduced-motion: no-preference) {
     .enter {
       animation: rise 0.5s var(--ease-snap) both;
       animation-delay: calc(var(--i, 0) * 80ms);
-    }
-
-    .hero-fade {
-      animation: reveal 1s ease both;
-      animation-delay: calc(var(--i, 0) * 100ms);
     }
   }
 
@@ -820,6 +807,7 @@
 @layer components {
   .icon-btn {
     display: inline-grid;
+    flex: none;
     place-items: center;
     width: 2.5rem;
     height: 2.5rem;

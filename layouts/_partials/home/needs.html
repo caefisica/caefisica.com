@@ -3,7 +3,7 @@
 {{- range site.Menus.main }}{{ range .Children }}{{ $entries = merge $entries (dict .Name .) }}{{ end }}{{ end -}}
 <section class="needs mx-auto w-full max-w-page px-gutter" aria-label="Secciones">
 	{{- range $g, $group := hugo.Data.home.needs }}
-		<div class="hero-fade" style="--i: {{ add $g 3 }}">
+		<div class="enter" style="--i: {{ add $g 3 }}">
 			<h2 class="mono-label m-0">{{ $group.title }}</h2>
 			<ul class="need-rows">
 				{{- range $group.rows }}

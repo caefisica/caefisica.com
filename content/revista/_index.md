@@ -1,5 +1,6 @@
 ---
 title: "Revista de Investigación de Física"
+linkTitle: "Revista"
 headline: "Lo que publica la Facultad de Ciencias Físicas desde 1998"
 description:
   "Todos los artículos de la Revista de Investigación de Física de la Facultad

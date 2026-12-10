@@ -1623,16 +1623,15 @@
 
   .index-tabs {
     display: flex;
-    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 0 1rem;
     align-items: center;
     min-height: 2.5rem;
     margin: 0;
     padding: 0;
-    /* A fieldset is as wide as its content unless told otherwise, so it would not scroll. */
+    /* A fieldset is as wide as its content unless told otherwise, so it would not wrap. */
     min-width: 0;
-    overflow-x: auto;
     border: 0;
-    scrollbar-width: none;
     white-space: nowrap;
 
     & input {
@@ -2101,12 +2100,34 @@
       border-radius: 0.25rem;
       background: var(--surface);
       text-align: center;
+      vertical-align: middle;
     }
 
     & td.on {
       background: var(--link);
       color: var(--bg);
       font-weight: 500;
+    }
+
+    /* Twelve months fit a phone only if the cells share the width. */
+    @media (width < 30rem) {
+      table-layout: fixed;
+      width: 100%;
+      border-spacing: 2px;
+      font-size: 0.6875rem;
+
+      & tr > :first-child {
+        width: 2rem;
+      }
+
+      & th {
+        padding: 0 0.125rem 0 0;
+      }
+
+      & td {
+        width: auto;
+        padding: 0;
+      }
     }
   }
 
@@ -2983,16 +3004,29 @@
       align-self: center;
     }
 
+    /* A phone is too narrow for a title beside a spelled-out month, so the month goes under it. */
+    & > li.row-stack {
+      @media (width < 30rem) {
+        flex-wrap: wrap;
+        row-gap: 0.25rem;
+
+        & > .row-main {
+          flex-basis: calc(100% - 2rem);
+        }
+
+        & > .row-meta {
+          order: 2;
+          flex-basis: 100%;
+        }
+      }
+    }
+
     &.row-line > li {
       align-items: center;
-      padding-block: 0;
 
       & > .card-link {
         flex: 1;
         min-width: 0;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
       }
     }
 

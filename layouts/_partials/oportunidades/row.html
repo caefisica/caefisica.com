@@ -5,7 +5,7 @@
 {{- with $p.fields }}{{ $bits = $bits | append (delimit . ", ") }}{{ end -}}
 {{- with $p.stipend }}{{ $bits = $bits | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}
 {{- if eq $p.state "retirado" }}{{ $bits = $bits | append "aviso retirado" }}{{ end -}}
-<li class="group">
+<li class="group row-stack">
 	<div class="row-main">
 		{{- if $page }}
 			<a class="card-link" href="{{ $page.RelPermalink }}#{{ $p.id }}">{{ $p.title }}</a>
