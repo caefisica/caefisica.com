@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 204" font-size="13" fill="var(--muted)">
+<text x="92.0" y="20.0" text-anchor="middle" font-weight="600" fill="var(--accent)">Bosones</text>
+<path d="M30.0 190.0L154.0 190.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="68.0" cy="180.0" r="8" fill="var(--accent)"/>
+<circle cx="92.0" cy="180.0" r="8" fill="var(--accent)"/>
+<circle cx="116.0" cy="180.0" r="8" fill="var(--accent)"/>
+<text x="164.0" y="192.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>1</tspan><tspan dy='-4'>&#160;= 3</tspan></text>
+<path d="M30.0 156.0L154.0 156.0" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="164.0" y="158.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>2</tspan><tspan dy='-4'>&#160;= 0</tspan></text>
+<path d="M30.0 122.0L154.0 122.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="80.0" cy="112.0" r="8" fill="var(--accent)"/>
+<circle cx="104.0" cy="112.0" r="8" fill="var(--accent)"/>
+<text x="164.0" y="124.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>3</tspan><tspan dy='-4'>&#160;= 2</tspan></text>
+<path d="M30.0 88.0L154.0 88.0" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="164.0" y="90.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>4</tspan><tspan dy='-4'>&#160;= 0</tspan></text>
+<path d="M30.0 54.0L154.0 54.0" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="164.0" y="56.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>5</tspan><tspan dy='-4'>&#160;= 0</tspan></text>
+<text x="297.0" y="20.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Fermiones</text>
+<path d="M235.0 190.0L359.0 190.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="297.0" cy="180.0" r="8" fill="var(--fg)"/>
+<text x="369.0" y="192.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>1</tspan><tspan dy='-4'>&#160;= 1</tspan></text>
+<path d="M235.0 156.0L359.0 156.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="297.0" cy="146.0" r="8" fill="var(--fg)"/>
+<text x="369.0" y="158.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>2</tspan><tspan dy='-4'>&#160;= 1</tspan></text>
+<path d="M235.0 122.0L359.0 122.0" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="369.0" y="124.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>3</tspan><tspan dy='-4'>&#160;= 0</tspan></text>
+<path d="M235.0 88.0L359.0 88.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="297.0" cy="78.0" r="8" fill="var(--fg)"/>
+<text x="369.0" y="90.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>4</tspan><tspan dy='-4'>&#160;= 1</tspan></text>
+<path d="M235.0 54.0L359.0 54.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="297.0" cy="44.0" r="8" fill="var(--fg)"/>
+<text x="369.0" y="56.0" text-anchor="start" fill="var(--muted)"><tspan font-style='italic'>n</tspan><tspan dy='4' font-size='10'>5</tspan><tspan dy='-4'>&#160;= 1</tspan></text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 238" font-size="13" fill="var(--muted)">
+<path d="M46.0 190.0L400.0 190.0" stroke="var(--muted)" stroke-width="1"/>
+<text x="38.0" y="194.0" text-anchor="end" fill="var(--muted)">0.5</text>
+<path d="M46.0 105.0L400.0 105.0" stroke="var(--line)" stroke-width="1"/>
+<text x="38.0" y="109.0" text-anchor="end" fill="var(--muted)">1</text>
+<path d="M46.0 20.0L400.0 20.0" stroke="var(--line)" stroke-width="1"/>
+<text x="38.0" y="24.0" text-anchor="end" fill="var(--muted)">1.5</text>
+<text x="46.0" y="208.0" text-anchor="middle" fill="var(--muted)">0</text>
+<text x="134.5" y="208.0" text-anchor="middle" fill="var(--muted)">0.5</text>
+<text x="223.0" y="208.0" text-anchor="middle" fill="var(--muted)">1</text>
+<text x="311.5" y="208.0" text-anchor="middle" fill="var(--muted)">1.5</text>
+<text x="400.0" y="208.0" text-anchor="middle" fill="var(--muted)">2</text>
+<text x="223.0" y="228.0" text-anchor="middle" fill="var(--muted)"><tspan font-style='italic'>a</tspan></text>
+<path d="M46.0 105.0L400.0 105.0" stroke="var(--muted)" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M46.0 105.0L54.9 103.5L66.4 101.6L77.9 99.6L89.4 97.7L100.9 95.7L112.4 93.8L123.9 91.9L135.4 90.0L146.9 88.0L158.4 86.1L169.9 84.2L181.4 82.3L192.9 80.4L204.4 78.5L215.9 76.7L227.4 74.8L238.9 72.9L250.4 71.0L261.9 69.1L273.4 67.3L285.0 65.4L296.5 63.5L308.0 61.7L319.5 59.8L331.0 58.0L342.5 56.2L354.0 54.3L365.5 52.5L377.0 50.6L388.5 48.8L400.0 47.0" fill="none" stroke="var(--fg)" stroke-width="2"/>
+<path d="M46.0 105.0L400.0 44.9" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M46.0 105.0L54.9 106.5L66.4 108.5L77.9 110.4L89.4 112.4L100.9 114.4L112.4 116.3L123.9 118.3L135.4 120.3L146.9 122.3L158.4 124.3L169.9 126.3L181.4 128.3L192.9 130.3L204.4 132.4L215.9 134.4L227.4 136.4L238.9 138.4L250.4 140.5L261.9 142.5L273.4 144.6L285.0 146.6L296.5 148.7L308.0 150.8L319.5 152.8L331.0 154.9L342.5 157.0L354.0 159.1L365.5 161.2L377.0 163.3L388.5 165.4L400.0 167.5" fill="none" stroke="var(--accent)" stroke-width="2"/>
+<path d="M46.0 105.0L400.0 165.1" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="276.1" y="43.8" text-anchor="middle" font-weight="600" fill="var(--fg)">fermiones</text>
+<text x="258.4" y="162.8" text-anchor="middle" font-weight="600" fill="var(--accent)">bosones</text>
+<text x="364.6" y="98.2" text-anchor="middle" font-weight="600" fill="var(--muted)">clásico</text>
+</svg>
