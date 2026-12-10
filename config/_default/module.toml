@@ -26,9 +26,5 @@ target = "static/fonts/jost"
 files = ["jost-latin*.woff2"]
 
 [[mounts]]
-source = "node_modules/mermaid"
-target = "assets/js/vendor/mermaid"
-
-[[mounts]]
 source = "node_modules/pdfjs-dist"
 target = "assets/js/vendor/pdfjs"

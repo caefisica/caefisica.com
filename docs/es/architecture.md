@@ -107,12 +107,12 @@ reproducción, con un botón por enlace.
   `.ts` de `assets/js/` con `js.Build` (esbuild) a través de `site/script.html`.
   El paquete base reúne la navegación (`assets/js/navigation.ts`), instant.page
   según `params.toml`, y clipboard solo si el contenido tiene un `<pre>`;
-  highlight.js, Mermaid y `math.ts` (la copia de fórmulas y el foco del teclado
-  en las que se desplazan) se cargan solo donde se usan, y el reproductor de
-  video (`player.ts`) solo en las páginas de `/videos/` y en las charlas de
-  YouTube o Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El
-  buscador (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas
-  las páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
+  highlight.js y `math.ts` (la copia de fórmulas y el foco del teclado en las
+  que se desplazan) se cargan solo donde se usan, y el reproductor de video
+  (`player.ts`) solo en las páginas de `/videos/` y en las charlas de YouTube o
+  Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El buscador
+  (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas las
+  páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). El paquete
   base y el buscador se piden después de `load` y del primer pintado
   (`site/load-after.html`).
@@ -124,10 +124,10 @@ reproducción, con un botón por enlace.
   solo cuando un visor se abre y dibuja una página a la vez en un `<canvas>`. Si
   el PDF no carga, el visor muestra el error y deja el enlace «Abrir en otra
   pestaña».
-- `module.toml` monta `mermaid` y `pdfjs-dist` desde `node_modules` en
-  `assets/js/vendor/`, y las fuentes de Jost (solo `.woff2`) en
-  `static/fonts/jost/`. `assets/js/vendor/` no se edita. Las `@font-face` de
-  Jost están en `site.css`, y `site/head/fonts.html` precarga la Jost recta.
+- `module.toml` monta `pdfjs-dist` desde `node_modules` en `assets/js/vendor/`,
+  y las fuentes de Jost (solo `.woff2`) en `static/fonts/jost/`.
+  `assets/js/vendor/` no se edita. Las `@font-face` de Jost están en `site.css`,
+  y `site/head/fonts.html` precarga la Jost recta.
 
 **Las fórmulas.** Hugo no puede ejecutar Typst, así que
 [`scripts/math.ts`](../../scripts/math.ts) corre antes. Busca cada fórmula LaTeX

@@ -19,7 +19,6 @@ Campos del front matter que usan las plantillas:
 | `description`  | Resumen para buscadores y redes sociales.                          |
 | `contributors` | Slugs de personas. Ver [personas](contenido.md#personas).          |
 | `math`         | Con `true`, dibuja las fórmulas LaTeX.                             |
-| `mermaid`      | Con `true`, carga Mermaid para el shortcode `mermaid`.             |
 | `weight`       | Orden de la página; Hugo ordena de menor a mayor.                  |
 | `draft`        | Con `true`, la página no se publica. `bun run dev` la muestra.     |
 

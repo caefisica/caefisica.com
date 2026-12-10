@@ -18,9 +18,6 @@
 {{- if .Store.Get "math" -}}
 	{{- partial "site/script.html" (dict "src" "js/math.ts") -}}
 {{- end -}}
-{{- if .Params.mermaid -}}
-	{{- partial "site/script.html" (dict "src" "js/mermaid.ts") -}}
-{{- end -}}
 {{- if .Store.Get "pdf" -}}
 	{{- $lib := resources.Get "js/vendor/pdfjs/build/pdf.min.mjs" | fingerprint -}}
 	{{- $worker := resources.Get "js/vendor/pdfjs/build/pdf.worker.min.mjs" | fingerprint -}}

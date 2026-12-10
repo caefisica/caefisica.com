@@ -134,20 +134,6 @@ follow the light or dark theme. In the file, use the site's variables:
 | `alt`     | Alternative text: describes what the chart shows.  |
 | `caption` | Plain-text caption.                                |
 
-## `mermaid`
-
-A [Mermaid](https://mermaid.js.org) diagram. The page must have `mermaid: true`
-in its front matter; without it the build fails.
-
-```text
-{{< mermaid class="text-center" >}}
-graph LR
-A[Física Matemática III] --> B[Ecuaciones de la Física Matemática]
-{{< /mermaid >}}
-```
-
-`class` adds CSS classes to the container.
-
 ## `transcripcion`
 
 A machine transcription of handwritten notes, shown chunk by chunk. Use it in a
