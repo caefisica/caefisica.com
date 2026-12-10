@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" font-size="13" fill="var(--muted)">
+<path d="M130 110H290" stroke="var(--accent)" stroke-width="3"/><text x="118.0" y="115.0" text-anchor="end" font-weight="600" fill="var(--fg)">0</text><text x="302.0" y="115.0" text-anchor="start" fill="var(--fg)">E = 0</text>
+<path d="M130 24H290" stroke="var(--accent)" stroke-width="3"/><text x="118.0" y="29.0" text-anchor="end" font-weight="600" fill="var(--fg)">1</text><text x="302.0" y="29.0" text-anchor="start" fill="var(--fg)">E = ε</text>
+<path d="M205.0 67.0L205.0 29.0" stroke="var(--muted)" stroke-width="1.2"/><path d="M205.0 24.0L201.3 32.2L208.7 32.2Z" fill="var(--muted)"/><path d="M205.0 67.0L205.0 105.0" stroke="var(--muted)" stroke-width="1.2"/><path d="M205.0 110.0L208.7 101.8L201.3 101.8Z" fill="var(--muted)"/><text x="215.0" y="72.0" text-anchor="start" font-weight="600" fill="var(--fg)">ε</text>
+</svg>

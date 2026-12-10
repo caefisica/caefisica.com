@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 206" font-size="13" fill="var(--muted)">
+<text x="119.0" y="22.0" text-anchor="middle" font-weight="600" fill="var(--fg)">k<tspan dy='4' font-size='10'>B</tspan><tspan dy='-4'>T = ħω/2</tspan></text>
+<path d="M34 180.0H206" stroke="var(--muted)"/>
+<text x="26.0" y="184.0" text-anchor="end" fill="var(--muted)">0</text>
+<path d="M34 110.0H206" stroke="var(--line)"/>
+<text x="26.0" y="114.0" text-anchor="end" fill="var(--muted)">0.5</text>
+<path d="M34 40.0H206" stroke="var(--line)"/>
+<text x="26.0" y="44.0" text-anchor="end" fill="var(--muted)">1</text>
+<rect x="40.0" y="58.9" width="15" height="121.1" fill="var(--accent)"/><text x="47.5" y="198.0" text-anchor="middle" fill="var(--muted)">0</text>
+<rect x="60.5" y="163.6" width="15" height="16.4" fill="var(--accent)"/><text x="68.0" y="198.0" text-anchor="middle" fill="var(--muted)">1</text>
+<rect x="81.0" y="177.8" width="15" height="2.2" fill="var(--accent)"/><text x="88.5" y="198.0" text-anchor="middle" fill="var(--muted)">2</text>
+<rect x="101.5" y="179.7" width="15" height="0.3" fill="var(--accent)"/><text x="109.0" y="198.0" text-anchor="middle" fill="var(--muted)">3</text>
+<rect x="122.0" y="180.0" width="15" height="0.0" fill="var(--accent)"/><text x="129.5" y="198.0" text-anchor="middle" fill="var(--muted)">4</text>
+<rect x="142.5" y="180.0" width="15" height="0.0" fill="var(--accent)"/><text x="150.0" y="198.0" text-anchor="middle" fill="var(--muted)">5</text>
+<rect x="163.0" y="180.0" width="15" height="0.0" fill="var(--accent)"/><text x="170.5" y="198.0" text-anchor="middle" fill="var(--muted)">6</text>
+<rect x="183.5" y="180.0" width="15" height="0.0" fill="var(--accent)"/><text x="191.0" y="198.0" text-anchor="middle" fill="var(--muted)">7</text>
+<text x="321.0" y="22.0" text-anchor="middle" font-weight="600" fill="var(--fg)">k<tspan dy='4' font-size='10'>B</tspan><tspan dy='-4'>T = 2ħω</tspan></text>
+<path d="M236 180.0H408" stroke="var(--muted)"/>
+<path d="M236 110.0H408" stroke="var(--line)"/>
+<path d="M236 40.0H408" stroke="var(--line)"/>
+<rect x="242.0" y="124.9" width="15" height="55.1" fill="var(--accent)"/><text x="249.5" y="198.0" text-anchor="middle" fill="var(--muted)">0</text>
+<rect x="262.5" y="146.6" width="15" height="33.4" fill="var(--accent)"/><text x="270.0" y="198.0" text-anchor="middle" fill="var(--muted)">1</text>
+<rect x="283.0" y="159.7" width="15" height="20.3" fill="var(--accent)"/><text x="290.5" y="198.0" text-anchor="middle" fill="var(--muted)">2</text>
+<rect x="303.5" y="167.7" width="15" height="12.3" fill="var(--accent)"/><text x="311.0" y="198.0" text-anchor="middle" fill="var(--muted)">3</text>
+<rect x="324.0" y="172.5" width="15" height="7.5" fill="var(--accent)"/><text x="331.5" y="198.0" text-anchor="middle" fill="var(--muted)">4</text>
+<rect x="344.5" y="175.5" width="15" height="4.5" fill="var(--accent)"/><text x="352.0" y="198.0" text-anchor="middle" fill="var(--muted)">5</text>
+<rect x="365.0" y="177.3" width="15" height="2.7" fill="var(--accent)"/><text x="372.5" y="198.0" text-anchor="middle" fill="var(--muted)">6</text>
+<rect x="385.5" y="178.3" width="15" height="1.7" fill="var(--accent)"/><text x="393.0" y="198.0" text-anchor="middle" fill="var(--muted)">7</text>
+</svg>
