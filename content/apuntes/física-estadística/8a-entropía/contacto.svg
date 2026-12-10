@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 262" font-size="13" fill="var(--muted)">
+<text x="10.0" y="18.0" text-anchor="start" font-weight="600" fill="var(--fg)">Antes de t = 0</text>
+<rect x="10" y="30" width="160" height="106" rx="8" fill="var(--accent)" fill-opacity="0.25" stroke="var(--accent)" stroke-width="2"/>
+<text x="90.0" y="54.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Baño a T<tspan dy='4' font-size='10'>A</tspan></text>
+<rect x="45.0" y="76.0" width="90" height="44" rx="6" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="90.0" y="103.0" text-anchor="middle" font-weight="600" fill="var(--fg)">H<tspan dy='4' font-size='10'>A</tspan></text>
+<rect x="250" y="30" width="160" height="106" rx="8" fill="var(--accent)" fill-opacity="0.1" stroke="var(--accent)" stroke-width="2"/>
+<text x="330.0" y="54.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Baño a T<tspan dy='4' font-size='10'>B</tspan></text>
+<rect x="285.0" y="76.0" width="90" height="44" rx="6" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="330.0" y="103.0" text-anchor="middle" font-weight="600" fill="var(--fg)">H<tspan dy='4' font-size='10'>B</tspan></text>
+<text x="10.0" y="172.0" text-anchor="start" font-weight="600" fill="var(--fg)">Desde t = 0</text>
+<rect x="120.0" y="186.0" width="90" height="44" rx="6" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="165.0" y="213.0" text-anchor="middle" font-weight="600" fill="var(--fg)">H<tspan dy='4' font-size='10'>A</tspan></text>
+<rect x="210.0" y="186.0" width="90" height="44" rx="6" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="255.0" y="213.0" text-anchor="middle" font-weight="600" fill="var(--fg)">H<tspan dy='4' font-size='10'>B</tspan></text>
+<path d="M165.0 246.0L250.0 246.0" stroke="var(--accent)" stroke-width="2.5"/><path d="M255.0 246.0L246.8 242.3L246.8 249.7Z" fill="var(--accent)"/>
+<text x="267.0" y="251.0" text-anchor="start" font-weight="600" fill="var(--accent)">Q</text>
+</svg>

@@ -30,6 +30,7 @@ São Paulo. Estos capítulos ya están en español:
 7. [Formalismo de Gibbs para sistemas
    cuánticos]({{< relref "7-sistemas-cuánticos" >}})
 8. [Las leyes de la termodinámica]({{< relref "8-leyes-de-la-termodinámica" >}})
+   - Complemento: [Entropía y flujo de calor]({{< relref "8a-entropía" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).

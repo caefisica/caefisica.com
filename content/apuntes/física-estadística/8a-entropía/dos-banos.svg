@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" font-size="13" fill="var(--muted)">
+<rect x="10" y="10" width="160" height="120" rx="8" fill="var(--accent)" fill-opacity="0.1" stroke="var(--accent)" stroke-width="2"/>
+<rect x="250" y="10" width="160" height="120" rx="8" fill="var(--accent)" fill-opacity="0.25" stroke="var(--accent)" stroke-width="2"/>
+<text x="90.0" y="34.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Baño a T</text>
+<text x="330.0" y="34.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Baño a T + ΔT</text>
+<rect x="45.0" y="60.0" width="90" height="44" rx="6" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="90.0" y="87.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Sistema</text>
+<rect x="285.0" y="60.0" width="90" height="44" rx="6" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="330.0" y="87.0" text-anchor="middle" font-weight="600" fill="var(--fg)">Sistema</text>
+<path d="M140.0 82.0L275.0 82.0" stroke="var(--fg)" stroke-width="2"/><path d="M280.0 82.0L271.8 78.3L271.8 85.7Z" fill="var(--fg)"/>
+</svg>
