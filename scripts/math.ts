@@ -26,6 +26,10 @@ const TRANSCRIPT = /\/p\d+-c\d+\.md$/;
 const BAR =
   /(\\(?:left|right|middle|[bB]igg?[lrm]?)\s*(?:\||\\vert)|\\\||\\begin\{array\}\s*\{[^}]*\})|\||\\vert(?![a-zA-Z])/g;
 
+// The extra space of a row end such as \\[2pt]. MiTeX prints it as text, and
+// math.css already spaces the rows.
+const ROW_GAP = /\\\\\s*\[\s*-?[\d.]+\s*(?:pt|em|ex|mm|cm)\s*\]/g;
+
 // MiTeX writes some commands with layout elements, which Typst leaves out of
 // MathML. The scope gives those commands a form that MathML has. math.css draws
 // the boxed, overline and underline rows. Typst splits the words of a \text at
@@ -115,6 +119,7 @@ async function findFormulas(): Promise<Map<string, Source>> {
 const toMitex = (tex: string) =>
   tex
     .replace(TAG, "")
+    .replace(ROW_GAP, "\\\\ ")
     .replace(BAR, (_, other?: string) => other ?? "\\mathord{|}")
     .trim();
 
