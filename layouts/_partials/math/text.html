@@ -1,10 +1,18 @@
-{{- /* Prints plain text with its LaTeX formulas drawn. Everything else is escaped, and a formula that Typst could not read shows its source. Params: page, text. The pattern repeats the one in scripts/math.ts. */ -}}
+{{- /* Prints text with its LaTeX formulas drawn. Any HTML in it is escaped, and a formula that Typst could not read shows its source. Params: page; text; markdown, true to read the text as Markdown instead of plain text. The pattern repeats the one in scripts/math.ts. */ -}}
 {{- $pattern := `(?s)\$\$(.+?)\$\$|\\\[(.+?)\\\]|\$([^$]+?)\$|\\\((.+?)\\\)` -}}
 {{- $formulas := findRESubmatch $pattern .text -}}
-{{- /* The text keeps its line breaks, and a block formula already starts and ends a line. */ -}}
-{{- $text := replaceRE `(?s)\s*(\$\$.+?\$\$|\\\[.+?\\\])\s*` "$1" .text -}}
-{{- range $i, $piece := split (replaceRE $pattern "\x00" $text) "\x00" -}}
-	{{- $piece -}}
+{{- /* A private-use character stands for each formula: goldmark leaves it alone. */ -}}
+{{- $mark := printf "%c" 0xE000 -}}
+{{- $text := "" -}}
+{{- if .markdown -}}
+	{{- $text = .page.RenderString (dict "display" "block") (htmlEscape (replaceRE $pattern $mark .text)) -}}
+{{- else -}}
+	{{- /* Plain text keeps its line breaks, and a block formula already starts and ends a line. */ -}}
+	{{- $text = replaceRE `(?s)\s*(\$\$.+?\$\$|\\\[.+?\\\])\s*` "$1" .text -}}
+	{{- $text = htmlEscape (replaceRE $pattern $mark $text) -}}
+{{- end -}}
+{{- range $i, $piece := split $text $mark -}}
+	{{- safeHTML $piece -}}
 	{{- with index $formulas $i -}}
 		{{- $block := or (index . 1) (index . 2) -}}
 		{{- $tex := or $block (index . 3) (index . 4) -}}

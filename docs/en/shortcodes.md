@@ -160,8 +160,14 @@ not edit them by hand. Each file's front matter gives `status` (`machine`,
 {{< transcripcion >}}
 ```
 
-The shortcode shows a draft notice and, per chunk, its page, its status and a
-link that opens that chunk on the review site. A `blurry` chunk shows no text.
-The text is not processed as Markdown: only its formulas are drawn, and one that
-Typst cannot read shows its LaTeX. With no chunk files the page says the
+A chunk without a review shows its page, its status and a link that opens it on
+the review site. Its text is not processed as Markdown: only its formulas are
+drawn. A `blurry` chunk shows no text.
+
+The text of a `checked` chunk is Markdown without HTML. The `checked` chunks of
+a page that follow each other read as one text, under the page number and the
+reviewers.
+
+A formula that Typst cannot read shows its LaTeX. The notice at the top says
+draft until every chunk is `checked`. With no chunk files the page says the
 transcription is not published yet.

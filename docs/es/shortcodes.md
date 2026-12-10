@@ -162,8 +162,14 @@ matter de cada archivo da `status` (`machine`, `disputed`, `blurry` o
 {{< transcripcion >}}
 ```
 
-El shortcode muestra un aviso de borrador y, por fragmento, su página, su estado
-y un enlace que abre ese fragmento en el sitio de revisión. Un fragmento
-`blurry` no muestra texto. El texto no se procesa como Markdown: solo se dibujan
-sus fórmulas, y una que Typst no puede leer muestra su LaTeX. Sin archivos de
+Un fragmento sin revisar muestra su página, su estado y un enlace que lo abre en
+el sitio de revisión. Su texto no se procesa como Markdown: solo se dibujan sus
+fórmulas. Un fragmento `blurry` no muestra texto.
+
+El texto de un fragmento `checked` es Markdown sin HTML. Los fragmentos
+`checked` seguidos de una misma página se leen como un solo texto, bajo el
+número de página y los revisores.
+
+Una fórmula que Typst no puede leer muestra su LaTeX. El aviso del inicio dice
+borrador hasta que todos los fragmentos estén `checked`. Sin archivos de
 fragmentos, la página dice que la transcripción aún no está publicada.
