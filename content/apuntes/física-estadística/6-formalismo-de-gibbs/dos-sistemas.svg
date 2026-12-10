@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 172" font-size="13" fill="var(--muted)">
+<rect x="30" y="10" width="360" height="150" rx="8" fill="var(--accent)" fill-opacity="0.1" stroke="var(--accent)" stroke-width="2"/>
+<text x="46.0" y="34.0" text-anchor="start" fill="var(--fg)">Baño térmico a temperatura T</text>
+<ellipse cx="130" cy="98" rx="50" ry="30" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="130.0" y="103.0" text-anchor="middle" font-weight="600" font-size="15" fill="var(--fg)">y₁</text>
+<ellipse cx="290" cy="98" rx="50" ry="30" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="290.0" y="103.0" text-anchor="middle" font-weight="600" font-size="15" fill="var(--fg)">y₂</text>
+</svg>

@@ -26,6 +26,7 @@ São Paulo. Estos capítulos ya están en español:
 4. [Distribuciones
    multivariadas]({{< relref "4-distribuciones-multivariadas" >}})
 5. [Cadenas de Markov]({{< relref "5-cadenas-de-markov" >}})
+6. [Formalismo de Gibbs]({{< relref "6-formalismo-de-gibbs" >}})
 
 La transcripción de todos los capítulos, en inglés, está en [Notas de
 Landi]({{< relref "landi" >}}).

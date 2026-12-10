@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" font-size="13" fill="var(--muted)">
+<path d="M40.0 125.0L380.0 125.0" stroke="var(--muted)" stroke-width="1.2"/><path d="M385.0 125.0L376.8 121.3L376.8 128.7Z" fill="var(--muted)"/>
+<path d="M210.0 240.0L210.0 17.0" stroke="var(--muted)" stroke-width="1.2"/><path d="M210.0 12.0L206.3 20.2L213.7 20.2Z" fill="var(--muted)"/>
+<text x="392.0" y="129.0" text-anchor="start" fill="var(--fg)">x</text>
+<text x="220.0" y="18.0" text-anchor="start" fill="var(--fg)">p</text>
+<ellipse cx="210" cy="125" rx="68.0" ry="44.0" fill="none" stroke="var(--accent)" stroke-width="2"/>
+<ellipse cx="210" cy="125" rx="108.8" ry="70.4" fill="none" stroke="var(--accent)" stroke-width="2"/>
+<ellipse cx="210" cy="125" rx="149.6" ry="96.8" fill="none" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="253.7" cy="91.3" r="5" fill="var(--fg)"/><text x="239.7" y="101.3" text-anchor="middle" font-weight="600" font-size="15" fill="var(--fg)">y</text>
+<circle cx="324.6" cy="62.8" r="5" fill="var(--fg)"/><text x="338.6" y="56.8" text-anchor="middle" font-weight="600" font-size="15" fill="var(--fg)">y′</text>
+</svg>
