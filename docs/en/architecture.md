@@ -104,13 +104,14 @@ button per link.
 - [`site/scripts.html`](../../layouts/_partials/site/scripts.html) compiles the
   `.ts` files of `assets/js/` with `js.Build` (esbuild) through
   `site/script.html`. The base bundle gathers the navigation
-  (`assets/js/navigation.ts`), instant.page according to `params.toml`, and
-  clipboard only if the content has a `<pre>`; highlight.js and `math.ts`
-  (copying formulas, and keyboard focus on those that scroll) load only where
-  they are used, and the video player (`player.ts`) only on the pages of
-  `/videos/` and on YouTube or Facebook talks, and the mp4 one (`video.ts`) only
-  on Educast ones. The search (`assets/js/search.ts`, over the Pagefind API)
-  loads on every page, with its Ctrl/⌘ K and `/` shortcuts; its dialog is in
+  (`assets/js/navigation.ts`), keyboard focus on scrolling tables and formulas
+  (`scroll-focus.ts`), instant.page according to `params.toml`, and clipboard
+  only if the content has a `<pre>`; highlight.js and `math.ts` (copying
+  formulas) load only where they are used, and the video player (`player.ts`)
+  only on the pages of `/videos/` and on YouTube or Facebook talks, and the mp4
+  one (`video.ts`) only on Educast ones. The search (`assets/js/search.ts`, over
+  the Pagefind API) loads on every page, with its Ctrl/⌘ K and `/` shortcuts;
+  its dialog is in
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). The base
   bundle and the search are requested after `load` and the first paint
   (`site/load-after.html`).
