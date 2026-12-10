@@ -145,7 +145,9 @@ async function compile(formulas: [string, Source][]): Promise<void> {
     const failed = line === undefined ? undefined : pending[line];
     if (!failed) throw new Error(error);
     const [key, { file, tex }] = failed;
-    console.warn(`${file}: ${error.split("\n", 1)[0]}\n  ${tex}`);
+    // Typst can write download progress before the error.
+    const reason = error.match(/^error:.*$/m)?.[0] ?? error.trim();
+    console.warn(`${file}: ${reason}\n  ${tex}`);
     broken.add(key);
     pending = pending.filter(([other]) => other !== key);
   }

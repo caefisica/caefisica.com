@@ -53,7 +53,7 @@
     white-space: normal;
   }
 
-  /* A formula wider than the column scrolls on its own, beside its number. The padding holds the ink that reaches past the box. */
+  /* A formula wider than the column scrolls on its own, beside its number. The padding holds the ink that reaches past the box. The block formula centres itself: Safari places a box of max-content width off centre. The nowrap stops Firefox from breaking a long formula instead of scrolling it. */
   .math-scroll {
     flex: 1;
     min-width: 0;
@@ -61,8 +61,8 @@
     overflow: auto hidden;
 
     & > math {
-      width: max-content;
-      margin-inline: auto;
+      min-width: max-content;
+      white-space: nowrap;
     }
   }
 

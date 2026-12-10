@@ -89,12 +89,17 @@ function keepSize(node: Node): void {
   }
 }
 
+// WebKit does not know every accent as one, such as the arrow of \vec, and puts
+// the space of an operator on both sides of it.
 function widenAccents(node: Node): void {
   if (typeof node === "string") return;
   node.children.forEach(widenAccents);
   const mark = node.children[1];
   if (node.tag !== "mover" || !isElement(mark, "mo")) return;
   mark.children = [SPACING_ACCENTS[text(mark)] ?? text(mark)];
+  if (node.attributes.includes('accent="true"')) {
+    mark.attributes += ' lspace="0em" rspace="0em"';
+  }
 }
 
 // Typst writes some primes beside their letter: k ′, or k and then ′ with the
