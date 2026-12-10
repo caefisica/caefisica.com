@@ -23,7 +23,7 @@
 				{{- end }}
 				{{- if ne $status "checked" }} · <a href="https://review.rising.sh/?chunk={{ printf "%s/%s" $source $id | urlquery }}">Revisar este fragmento</a>{{ end }}
 			</p>
-			{{- with strings.TrimSpace .RawContent }}<div class="transcript-text">{{ . }}</div>{{ end }}
+			{{- with strings.TrimSpace .RawContent }}<div class="transcript-text">{{ partial "math/text.html" (dict "page" $.Page "text" .) }}</div>{{ end }}
 		</section>
 	{{ end }}
 {{- end }}

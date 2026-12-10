@@ -4,9 +4,10 @@
 
 The site is published at `https://web.caefisica.workers.dev/`, the `web` Worker
 of the `caefisica` Cloudflare account. It serves the `public/` folder that
-`bun run build` generates: `hugo`, then `pagefind`. The host comes from
-`baseURL` in [`config/_default/config.toml`](../../config/_default/config.toml);
-change it only there.
+`bun run build` generates (see [architecture](architecture.md)). The host comes
+from `baseURL` in
+[`config/_default/config.toml`](../../config/_default/config.toml); change it
+only there.
 
 ## Cloudflare
 

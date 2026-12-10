@@ -127,8 +127,13 @@ El contenido es Markdown procesado por goldmark. Está activado el HTML sin
 escapar (`unsafe = true`) y los identificadores de títulos al estilo de GitHub
 (`markup.toml`). Para insertar tablas, imágenes, PDF y avisos usa los
 [shortcodes](shortcodes.md). Para fórmulas, agrega `math: true` al front matter
-y escribe LaTeX con KaTeX: `$...$` o `\(...\)` dentro del texto, `$$...$$` o
-`\[...\]` en un bloque. Goldmark no toca lo que va entre esos delimitadores, así
-que escribe `\\` y `_` sin escapar. `bun run fix` sí puede confundir una fórmula
-con Markdown: escribe `\ast` para el asterisco y no empieces una línea de la
-fórmula con `+` o `-`.
+y escribe LaTeX: `$...$` o `\(...\)` dentro del texto, `$$...$$` o `\[...\]` en
+un bloque. Goldmark no toca lo que va entre esos delimitadores, así que escribe
+`\\` y `_` sin escapar. `bun run fix` sí puede confundir una fórmula con
+Markdown: escribe `\ast` para el asterisco y no empieces una línea de la fórmula
+con `+` o `-`.
+
+Typst dibuja las fórmulas al compilar el sitio. Si no puede leer una, la
+compilación falla y nombra el archivo y la fórmula. Las ecuaciones no se numeran
+solas: escribe `\tag{3}` dentro de un bloque para darle el número 3 y
+`$\eqref{3}$` en el texto para enlazarlo.

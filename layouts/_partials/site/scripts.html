@@ -15,11 +15,8 @@
 {{- if and site.Params.options.highLight $hasCode -}}
 	{{- partial "site/script.html" (dict "src" "js/highlight.ts") -}}
 {{- end -}}
-{{- if .Params.math -}}
-	{{- range slice "katex.js" "contrib/auto-render.js" -}}
-		{{- partial "site/script-tag.html" (dict "res" (resources.Get (print "js/vendor/katex/dist/" .)) "attr" "defer") -}}
-	{{- end -}}
-	{{- partial "site/script.html" (dict "src" "js/katex.ts") -}}
+{{- if .Store.Get "glyphs" -}}
+	{{- partial "site/script.html" (dict "src" "js/math.ts") -}}
 {{- end -}}
 {{- if .Params.mermaid -}}
 	{{- partial "site/script.html" (dict "src" "js/mermaid.ts") -}}

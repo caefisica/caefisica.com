@@ -35,7 +35,8 @@
 				<pubDate>{{ .Date.Format $rfc822 | safeHTML }}</pubDate>
 				{{- with $author }}<author>{{ . }}</author>{{ end }}
 				<guid>{{ .Permalink }}</guid>
-				<description>{{ .Summary | html }}</description>
+				{{- /* A formula's drawing needs the glyphs of its page, so a summary with formulas gives way to the description. */}}
+				<description>{{ cond (in (string .Summary) `class="math`) .Description .Summary | html }}</description>
 			</item>
 		{{- end }}
 	</channel>

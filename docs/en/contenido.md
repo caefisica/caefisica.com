@@ -126,8 +126,13 @@ site build (`bun run build`) does not publish them.
 Content is Markdown processed by goldmark. Unescaped HTML is on
 (`unsafe = true`), and so are GitHub-style heading ids (`markup.toml`). To
 insert tables, images, PDFs and notices, use the [shortcodes](shortcodes.md).
-For formulas, add `math: true` to the front matter and write LaTeX for KaTeX:
-`$...$` or `\(...\)` inside text, `$$...$$` or `\[...\]` for a block. Goldmark
-leaves what is between those delimiters alone, so write `\\` and `_` without
-escaping them. `bun run fix` can still read a formula as Markdown: write `\ast`
-for an asterisk, and do not start a line of a formula with `+` or `-`.
+For formulas, add `math: true` to the front matter and write LaTeX: `$...$` or
+`\(...\)` inside text, `$$...$$` or `\[...\]` for a block. Goldmark leaves what
+is between those delimiters alone, so write `\\` and `_` without escaping them.
+`bun run fix` can still read a formula as Markdown: write `\ast` for an
+asterisk, and do not start a line of a formula with `+` or `-`.
+
+Typst draws the formulas when the site is built. If it cannot read one, the
+build fails and names the file and the formula. Equations are not numbered
+automatically: write `\tag{3}` inside a block to give it the number 3, and
+`$\eqref{3}$` in the text to link to it.

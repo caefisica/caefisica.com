@@ -81,7 +81,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
   \begin{align}
     \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left( \frac{\partial U}{\partial V}\right)_T dV+pdV \\
     \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV
-    \label{ecuación 8}
+    \tag{1}
   \end{align}
   $$
 
@@ -90,13 +90,12 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-    C=\dfrac{dQ}{dT}
-    \label{ecuación 9}
+    C=\dfrac{\delta Q}{dT}
+    \tag{2}
   \end{align}
   $$
 
-  Y para el volumen constante reemplazamos $\eqref{ecuación 8}$ en
-  $\eqref{ecuación 9}$:
+  Y para el volumen constante reemplazamos $\eqref{1}$ en $\eqref{2}$:
 
   $$
   \begin{align}
@@ -130,7 +129,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-      C_v=\left( \frac{\partial U}{\partial T} \right)_V dT
+      C_v=\left( \frac{\partial U}{\partial T} \right)_V
   \end{align}
   $$
 
@@ -153,7 +152,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
   \begin{align}
     \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left( \frac{\partial U}{\partial V}\right)_T dV+pdV \\
     \delta Q&=\left(\frac{\partial U}{\partial T}\right)_V dT+\left[\left( \frac{\partial U}{\partial V}\right)_T+p\right]dV
-    \label{ec36}
+    \tag{3}
   \end{align}
   $$
 
@@ -162,11 +161,11 @@ Si $p=\text{cte}$: $C_p=[C]_p$
   $$
   \begin{align}
       C_p=\left[ \dfrac{\delta Q}{dT}\right]_p
-      \label{ec37}
+      \tag{4}
   \end{align}
   $$
 
-  Reemplazamos $\eqref{ec36}$ en $\eqref{ec37}$:
+  Reemplazamos $\eqref{3}$ en $\eqref{4}$:
 
   $$
   \begin{align}
@@ -179,8 +178,8 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-      C_p&=C_v\left[ \left[\left(\frac{\partial U}{\partial V}\right)_T+p\right]\dfrac{dV}{dT}\right]_p
-      \label{ec40}
+      C_p&=C_v+\left[ \left[\left(\frac{\partial U}{\partial V}\right)_T+p\right]\dfrac{dV}{dT}\right]_p
+      \tag{5}
   \end{align}
   $$
 
@@ -196,7 +195,7 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-    dV=\left(\frac{\partial V}{\partial T}\right)_p+\left(\frac{\partial V}{\partial p}\right)_T dp
+    dV=\left(\frac{\partial V}{\partial T}\right)_p dT+\left(\frac{\partial V}{\partial p}\right)_T dp
   \end{align}
   $$
 
@@ -204,16 +203,16 @@ Si $p=\text{cte}$: $C_p=[C]_p$
 
   $$
   \begin{align}
-      dV=\left( \frac{\partial V}{\partial T}\right)_p
-      \label{ec43}
+      dV=\left( \frac{\partial V}{\partial T}\right)_p dT
+      \tag{6}
   \end{align}
   $$
 
-  Reemplazamos $\eqref{ec40}$ en $\eqref{ec43}$:
+  Reemplazamos $\eqref{6}$ en $\eqref{5}$:
 
   $$
   \begin{align}
-      C_p=C_v+\left[ \left[\left(\frac{\partial U}{\partial V}\right)_T+p\right]\dfrac{\partial V}{dT}\right]_p
+      C_p=C_v+\left[\left(\frac{\partial U}{\partial V}\right)_T+p\right]\left(\frac{\partial V}{\partial T}\right)_p
   \end{align}
   $$
 
@@ -227,8 +226,8 @@ $$
 \end{align}
 $$
 
-donde $d \varepsilon= \mu dN$ (sistema monocomponente)\footnote{$\mu$ es
-conocido como el potencial quimico.}, $d \varepsilon \approx dN$.
+donde $d \varepsilon= \mu dN$ (sistema monocomponente), $d \varepsilon \approx
+dN$. A $\mu$ se le conoce como el potencial químico.
 
 De forma general tenemos:
 

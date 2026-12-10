@@ -95,8 +95,7 @@ button per link.
     page paints, so the stylesheet that blocks its first paint is small. A rule
     the home page does not use goes in `docs.css`.
 
-  Both are linked fingerprinted. KaTeX has its own stylesheet, linked only with
-  `math: true`.
+  Both are linked fingerprinted.
 
 - [`site/head/scripts.html`](../../layouts/_partials/site/head/scripts.html)
   inlines `assets/js/color-mode.ts` to apply the theme before first paint.
@@ -104,12 +103,12 @@ button per link.
   `.ts` files of `assets/js/` with `js.Build` (esbuild) through
   `site/script.html`. The base bundle gathers the navigation
   (`assets/js/navigation.ts`), instant.page according to `params.toml`, and
-  clipboard only if the content has a `<pre>`; highlight.js, KaTeX and Mermaid
-  load only where they are used, and the video player (`player.ts`) only on the
-  pages of `/videos/` and on YouTube or Facebook talks, and the mp4 one
-  (`video.ts`) only on Educast ones. The search (`assets/js/search.ts`, over the
-  Pagefind API) loads on every page, with its Ctrl/⌘ K and `/` shortcuts; its
-  dialog is in
+  clipboard only if the content has a `<pre>`; highlight.js, Mermaid and
+  `math.ts` (keyboard focus on formulas that scroll) load only where they are
+  used, and the video player (`player.ts`) only on the pages of `/videos/` and
+  on YouTube or Facebook talks, and the mp4 one (`video.ts`) only on Educast
+  ones. The search (`assets/js/search.ts`, over the Pagefind API) loads on every
+  page, with its Ctrl/⌘ K and `/` shortcuts; its dialog is in
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). The base
   bundle and the search are requested after `load` and the first paint
   (`site/load-after.html`).
@@ -121,16 +120,43 @@ button per link.
   pdf.js only when a viewer opens and draws one page at a time on a `<canvas>`.
   If the PDF does not load, the viewer shows the error and leaves the "Abrir en
   otra pestaña" link.
-- `module.toml` mounts `mermaid`, `katex` and `pdfjs-dist` from `node_modules`
-  in `assets/js/vendor/`, and the Jost and KaTeX fonts (`.woff2` only) in
-  `static/fonts/`. `assets/js/vendor/` is not edited. The Jost `@font-face`
+- `module.toml` mounts `mermaid` and `pdfjs-dist` from `node_modules` in
+  `assets/js/vendor/`, and the Jost fonts (`.woff2` only) in
+  `static/fonts/jost/`. `assets/js/vendor/` is not edited. The Jost `@font-face`
   rules are in `site.css`, and `site/head/fonts.html` preloads the upright Jost.
 
-**The build.** `bun run build` runs `hugo --gc --minify` and
-`pagefind --site public`. Hugo writes the pages, `_headers`, `_redirects` and
-`sitemap.xml` to `public/`; Pagefind indexes `data-pagefind-body` and writes
-`public/pagefind/`. The menu, the breadcrumbs, the footer and the pagination
-carry `data-pagefind-ignore="all"`, so results show only the page's text.
+**The formulas.** Hugo cannot run Typst, so
+[`scripts/math.ts`](../../scripts/math.ts) runs first. It finds every LaTeX
+formula in `content/`, translates it with the
+[MiTeX](https://typst.app/universe/package/mitex) package and draws it as SVG
+with Typst. The result is `assets/math.json`, which git ignores: the drawings,
+under a key made from the formula's type and text, and the outline of each
+glyph.
+
+- [`_markup/render-passthrough.html`](../../layouts/_markup/render-passthrough.html)
+  receives from goldmark the formulas of a page with `math: true`, and
+  `math/formula.html` places the drawing of each one. In transcriptions,
+  `math/text.html` finds them in the text. Its pattern and the key are repeated
+  in `scripts/math.ts`: change them together.
+- The formulas of a page share their glyphs, which `math/glyphs.html` writes
+  once in `baseof.html`. The browser loads no math fonts and no script that
+  draws. A drawing does not work outside its page, so the RSS feed uses a page's
+  `description` when its summary has formulas.
+- The LaTeX text goes in `aria-label`. The text of a formula cannot be selected
+  or searched.
+- A formula that Typst cannot read stops the build. In a transcription its
+  source is shown instead, because that text is still under review.
+- Typst's HTML output is experimental. When you raise the Typst version in
+  `mise.toml` or the MiTeX version in `scripts/math.ts`, look at a page with
+  formulas.
+
+**The build.** `bun run build` runs `scripts/math.ts`, `hugo --gc --minify` and
+`pagefind --site public`. `bun run dev` keeps `scripts/math.ts` watching
+`content/` beside the Hugo server. Hugo writes the pages, `_headers`,
+`_redirects` and `sitemap.xml` to `public/`; Pagefind indexes
+`data-pagefind-body` and writes `public/pagefind/`. The menu, the breadcrumbs,
+the footer and the pagination carry `data-pagefind-ignore="all"`, so results
+show only the page's text.
 
 **The server.** [`wrangler.toml`](../../wrangler.toml) defines the Worker `web`:
 `assets.directory = "./public"` serves it and missing routes return `404.html`
@@ -141,19 +167,19 @@ carry `data-pagefind-ignore="all"`, so results show only the page's text.
 
 ## Code map
 
-| Path            | Responsibility                                                                                                                                                                                                                                                           |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `content/`      | Markdown pages, resource YAML and PDFs. See [content](contenido.md).                                                                                                                                                                                                     |
-| `layouts/`      | Hugo Go templates, shortcodes and partials.                                                                                                                                                                                                                              |
-| `assets/`       | CSS, TypeScript, fonts and icons that Hugo compiles.                                                                                                                                                                                                                     |
-| `static/`       | Files copied as they are: favicons, images, fonts.                                                                                                                                                                                                                       |
-| `data/`         | JSON and YAML read with `hugo.Data`: CSP headers, months, home page and members.                                                                                                                                                                                         |
-| `config/`       | Hugo configuration per environment.                                                                                                                                                                                                                                      |
-| `archetypes/`   | Templates for `hugo new`.                                                                                                                                                                                                                                                |
-| `scripts/`      | `openalex.ts` and `playlists.ts` write `data/researchers/` and `data/playlists/`; `landmask.ts`, `assets/maps/land.bin`; `csp.ts` checks the built pages against the CSP; `views.ts` checks that `docs.css` shows every view radio; `searches.ts` prints the search log. |
-| `worker/`       | The Worker script: `/api/search` writes the search log. See [deployment](despliegue.md).                                                                                                                                                                                 |
-| `.github/`      | Workflows, issue templates and `CONTRIBUTING.md`.                                                                                                                                                                                                                        |
-| `wrangler.toml` | Deployment. See [deployment](despliegue.md).                                                                                                                                                                                                                             |
+| Path            | Responsibility                                                                                                                                                                                                                                                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `content/`      | Markdown pages, resource YAML and PDFs. See [content](contenido.md).                                                                                                                                                                                                                                                           |
+| `layouts/`      | Hugo Go templates, shortcodes and partials.                                                                                                                                                                                                                                                                                    |
+| `assets/`       | CSS, TypeScript, fonts and icons that Hugo compiles.                                                                                                                                                                                                                                                                           |
+| `static/`       | Files copied as they are: favicons, images, fonts.                                                                                                                                                                                                                                                                             |
+| `data/`         | JSON and YAML read with `hugo.Data`: CSP headers, months, home page and members.                                                                                                                                                                                                                                               |
+| `config/`       | Hugo configuration per environment.                                                                                                                                                                                                                                                                                            |
+| `archetypes/`   | Templates for `hugo new`.                                                                                                                                                                                                                                                                                                      |
+| `scripts/`      | `openalex.ts` and `playlists.ts` write `data/researchers/` and `data/playlists/`; `landmask.ts`, `assets/maps/land.bin`; `math.ts` draws the formulas into `assets/math.json`; `csp.ts` checks the built pages against the CSP; `views.ts` checks that `docs.css` shows every view radio; `searches.ts` prints the search log. |
+| `worker/`       | The Worker script: `/api/search` writes the search log. See [deployment](despliegue.md).                                                                                                                                                                                                                                       |
+| `.github/`      | Workflows, issue templates and `CONTRIBUTING.md`.                                                                                                                                                                                                                                                                              |
+| `wrangler.toml` | Deployment. See [deployment](despliegue.md).                                                                                                                                                                                                                                                                                   |
 
 ## Configuration
 
@@ -167,7 +193,7 @@ carry `data-pagefind-ignore="all"`, so results show only the page's text.
   `layouts/index.headers`. The CSP comes from `data/fixes/headers.yml`.
 - `layouts/sitemap.xml` generates `/sitemap.xml`. A page with
   `sitemap_exclude: true` in its front matter is left out.
-- `params.toml` turns on the site's features in `options` (KaTeX, dark mode,
+- `params.toml` turns on the site's features in `options` (dark mode,
   highlighting).
 - Markdown images (`_markup/render-image.html`) and those of the `img` shortcode
   go through [`media/picture.html`](../../layouts/_partials/media/picture.html),

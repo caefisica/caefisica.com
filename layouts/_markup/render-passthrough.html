@@ -1,0 +1,20 @@
+{{- /* A formula of a page with math: true. On any other page the dollar signs are text. */ -}}
+{{- if not .Page.Params.math -}}
+	{{- $mark := cond (eq .Type "block") "$$" "$" -}}
+	{{- print $mark .Inner $mark | safeHTML -}}
+{{- else -}}
+	{{- with index (findRESubmatch `^\s*\\eqref\{(.+)\}\s*$` .Inner) 0 -}}
+		{{- $number := index . 1 -}}
+		<a href="#ec-{{ $number }}">({{ $number }})</a>
+	{{- else -}}
+		{{- $html := partial "math/formula.html" (dict "page" .Page "type" .Type "tex" .Inner "anchor" true) -}}
+		{{- if $html -}}
+			{{- $html -}}
+		{{- else if hugo.IsServer -}}
+			{{- /* The server can read the page before scripts/math.ts has drawn a new formula. */ -}}
+			<code>{{ .Inner }}</code>
+		{{- else -}}
+			{{- errorf "Typst could not draw the formula at %s: %s" .Position .Inner -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}

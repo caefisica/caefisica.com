@@ -36,7 +36,7 @@ Campos del front matter que usan las plantillas:
 | `contributors`  | Slugs de personas. Ver [personas](contenido.md#personas).                                   |
 | `working`       | Con `true`, muestra el aviso «Estamos trabajando en este curso».                            |
 | `organization`  | Id de una organización en `/organizaciones/`; la guía la enlaza y esa página lista la guía. |
-| `math`          | Con `true`, carga KaTeX para las fórmulas.                                                  |
+| `math`          | Con `true`, dibuja las fórmulas LaTeX.                                                      |
 | `mermaid`       | Con `true`, carga Mermaid para el shortcode `mermaid`.                                      |
 | `weight`        | Orden de la página; Hugo ordena de menor a mayor.                                           |
 | `draft`         | Con `true`, la página no se publica. `bun run dev` la muestra.                              |

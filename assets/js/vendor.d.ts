@@ -7,5 +7,3 @@ declare module "@params" {
   const params: Record<string, string>;
   export default params;
 }
-
-declare const renderMathInElement: typeof import("katex/contrib/auto-render").default;

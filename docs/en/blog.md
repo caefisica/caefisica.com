@@ -18,7 +18,7 @@ Front matter fields the templates use:
 | `lead`         | Text under the title and on the card in `/blog/`.               |
 | `description`  | Summary for search engines and social networks.                 |
 | `contributors` | Slugs of people. See [people](contenido.md#people).             |
-| `math`         | With `true`, loads KaTeX for formulas.                          |
+| `math`         | With `true`, draws the LaTeX formulas.                          |
 | `mermaid`      | With `true`, loads Mermaid for the `mermaid` shortcode.         |
 | `weight`       | Page order; Hugo sorts from lowest to highest.                  |
 | `draft`        | With `true`, the page is not published. `bun run dev` shows it. |

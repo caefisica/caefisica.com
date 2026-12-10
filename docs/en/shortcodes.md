@@ -162,6 +162,6 @@ not edit them by hand. Each file's front matter gives `status` (`machine`,
 
 The shortcode shows a draft notice and, per chunk, its page, its status and a
 link that opens that chunk on the review site. A `blurry` chunk shows no text.
-The text is printed raw so that LaTeX reaches KaTeX unchanged, so the section
-needs `math: true`. With no chunk files the page says the transcription is not
-published yet.
+The text is not processed as Markdown: only its formulas are drawn, and one that
+Typst cannot read shows its LaTeX. With no chunk files the page says the
+transcription is not published yet.

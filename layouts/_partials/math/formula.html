@@ -1,0 +1,22 @@
+{{- /* Returns the HTML of one LaTeX formula, or an empty string when Typst could not read it. Params: page, the page that shows it; type, "block" or "inline"; tex; anchor, true to let \eqref link to the formula. The key repeats the one in scripts/math.ts. */ -}}
+{{- $file := resources.Get "math.json" -}}
+{{- if not $file }}{{ errorf "assets/math.json is missing: run bun run math" }}{{ end -}}
+{{- $math := $file | transform.Unmarshal -}}
+{{- $tex := strings.TrimSpace (replaceRE `\s+` " " .tex) -}}
+{{- $html := "" -}}
+{{- with index $math.formulas (sha1 (printf "%s %s" .type $tex)) -}}
+	{{- range .glyphs }}{{ $.page.Store.SetInMap "glyphs" . (index $math.glyphs .) }}{{ end -}}
+	{{- $id := "" -}}
+	{{- $number := "" -}}
+	{{- with .tag -}}
+		{{- $number = printf `<span class="math-number">(%s)</span>` (htmlEscape .) -}}
+		{{- if $.anchor }}{{ $id = printf ` id="ec-%s"` (htmlEscape .) }}{{ end -}}
+	{{- end -}}
+	{{- if eq $.type "block" -}}
+		{{- $html = printf `<span class="math-block"%s><span class="math-scroll">%s</span>%s</span>` $id .svg $number -}}
+	{{- else -}}
+		{{- /* The word joiner (U+2060) keeps the punctuation after a formula on the same line. */ -}}
+		{{- $html = printf "%s%s\u2060" .svg $number -}}
+	{{- end -}}
+{{- end -}}
+{{- return safeHTML $html -}}
