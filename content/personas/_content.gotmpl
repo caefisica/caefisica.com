@@ -13,13 +13,13 @@ The photo is static/images/personas/<slug>.webp or .jpg when it exists; data/pho
 {{- end -}}
 {{- range $people -}}
 	{{- if os.FileExists (printf "content/personas/%s/index.md" .slug) }}{{ continue }}{{ end -}}
-	{{- $params := dict "slug" .slug "description" .description -}}
+	{{- $params := dict "slug" .slug -}}
 	{{- $slug := .slug -}}
 	{{- range slice "webp" "jpg" -}}
 		{{- $photo := printf "images/personas/%s.%s" $slug . -}}
 		{{- if os.FileExists (path.Join "static" $photo) }}{{ $params = merge $params (dict "images" (slice (printf "/%s" $photo))) }}{{ break }}{{ end -}}
 	{{- end -}}
-	{{- $page := dict "path" .slug "title" .name "params" $params "content" (dict "mediaType" "text/markdown" "value" "") -}}
+	{{- $page := dict "path" .slug "title" .name "description" .description "params" $params "content" (dict "mediaType" "text/markdown" "value" "") -}}
 	{{- with .lastmod }}{{ $page = merge $page (dict "dates" (dict "lastmod" .)) }}{{ end -}}
 	{{- with .aka }}{{ $page = merge $page (dict "aliases" (apply . "printf" "/personas/%s/" ".")) }}{{ end -}}
 	{{- $.AddPage $page -}}

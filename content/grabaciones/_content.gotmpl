@@ -8,7 +8,8 @@
 			"path" $s.id
 			"title" $s.name
 			"layout" "series"
-			"params" (dict "series" $s.id "description" (printf "%s: %s, desde %s." $s.name (partial "grabaciones/count.html" $s) $s.first))
+			"description" (printf "%s: %s, desde %s." $s.name (partial "grabaciones/count.html" $s) $s.first)
+			"params" (dict "series" $s.id)
 			"dates" (dict "lastmod" $fetched)
 		) -}}
 	{{- end -}}
@@ -22,7 +23,8 @@
 	{{- $.AddPage (dict
 		"path" (cond (ne $series.organiser nil) (printf "%s/%s" $r.series (lower $r.id)) (lower $r.id))
 		"title" $r.title
-		"params" (dict "recording" $r.id "description" (printf "%s. %s." $r.title $about))
+		"description" (printf "%s. %s." $r.title $about)
+		"params" (dict "recording" $r.id)
 		"dates" (dict "date" (time.AsTime (or $r.date (printf "%s-01" $r.month))) "lastmod" $fetched)
 	) -}}
 {{- end -}}

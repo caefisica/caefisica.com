@@ -8,7 +8,8 @@ One page per group in data/groups.json, at its id. docs/en/grupos.md says where 
 	{{- $.AddPage (dict
 		"path" .id
 		"title" .name
-		"params" (dict "group" .id "description" (printf "Integrantes, líneas, proyectos y publicaciones del grupo %s." $named))
+		"description" (printf "Integrantes, líneas, proyectos y publicaciones del grupo %s." $named)
+		"params" (dict "group" .id)
 		"dates" (dict "lastmod" (time.AsTime (index $data.fetched "vrip")))
 		"content" (dict "mediaType" "text/markdown" "value" "")
 	) -}}
