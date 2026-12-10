@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 124" font-size="13" fill="var(--muted)">
+<path d="M30 92H392" stroke="var(--muted)"/>
+<path d="M40.0 92v6" stroke="var(--muted)"/>
+<text x="40.0" y="114.0" text-anchor="middle" fill="var(--muted)">0.0001</text>
+<path d="M125.0 92v6" stroke="var(--muted)"/>
+<text x="125.0" y="114.0" text-anchor="middle" fill="var(--muted)">0.001</text>
+<path d="M210.0 92v6" stroke="var(--muted)"/>
+<text x="210.0" y="114.0" text-anchor="middle" fill="var(--muted)">0.01</text>
+<path d="M295.0 92v6" stroke="var(--muted)"/>
+<text x="295.0" y="114.0" text-anchor="middle" fill="var(--muted)">0.1</text>
+<path d="M380.0 92v6" stroke="var(--muted)"/>
+<text x="380.0" y="114.0" text-anchor="middle" fill="var(--muted)">1 eV</text>
+<path d="M245.3 30V92" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="245.3" y="20.0" text-anchor="middle" font-weight="600" fill="var(--accent)">energía térmica a 300 K</text>
+<circle cx="70.7" cy="92" r="6" fill="var(--fg)"/>
+<text x="70.7" y="72.0" text-anchor="middle" font-weight="600" fill="var(--fg)">rotación</text>
+<circle cx="320.6" cy="92" r="6" fill="var(--fg)"/>
+<text x="320.6" y="72.0" text-anchor="middle" font-weight="600" fill="var(--fg)">vibración</text>
+<circle cx="380.0" cy="92" r="6" fill="var(--fg)"/>
+<text x="380.0" y="52.0" text-anchor="middle" font-weight="600" fill="var(--fg)">electrones</text>
+<path d="M380.0 58V84" stroke="var(--muted)"/>
+</svg>
