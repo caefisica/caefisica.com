@@ -82,13 +82,15 @@ reproducción, con un botón por enlace.
 **Los estilos y los scripts.**
 
 - [`site/head/styles.html`](../../layouts/_partials/site/head/styles.html)
-  compila una hoja con `css.TailwindCSS` (Tailwind v4). Las reglas viven en dos
+  compila una hoja con `css.TailwindCSS` (Tailwind v4). Las reglas viven en tres
   archivos: [`assets/css/site.css`](../../assets/css/site.css) (tokens, base y
-  componentes que usa toda página) y
+  componentes que usa toda página),
   [`assets/css/docs.css`](../../assets/css/docs.css) (tablas, código, Markdown,
-  menús de la documentación y paginación). Dos entradas los importan:
+  menús de la documentación y paginación) y
+  [`assets/css/math.css`](../../assets/css/math.css) (las fórmulas y sus
+  fuentes). Dos entradas los importan:
   - [`assets/css/app.css`](../../assets/css/app.css), para toda página salvo la
-    portada, importa los dos. Hugo genera `hugo_stats.json`
+    portada, importa los tres. Hugo genera `hugo_stats.json`
     (`build.buildStats.enable`) y `app.css` lo lee con `@source`: solo se emiten
     las utilidades que usan las plantillas.
   - [`assets/css/home.css`](../../assets/css/home.css), para la portada, importa
@@ -105,12 +107,12 @@ reproducción, con un botón por enlace.
   `.ts` de `assets/js/` con `js.Build` (esbuild) a través de `site/script.html`.
   El paquete base reúne la navegación (`assets/js/navigation.ts`), instant.page
   según `params.toml`, y clipboard solo si el contenido tiene un `<pre>`;
-  highlight.js, Mermaid y `math.ts` (el foco del teclado en las fórmulas que se
-  desplazan) se cargan solo donde se usan, y el reproductor de video
-  (`player.ts`) solo en las páginas de `/videos/` y en las charlas de YouTube o
-  Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El buscador
-  (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas las
-  páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
+  highlight.js, Mermaid y `math.ts` (la copia de fórmulas y el foco del teclado
+  en las que se desplazan) se cargan solo donde se usan, y el reproductor de
+  video (`player.ts`) solo en las páginas de `/videos/` y en las charlas de
+  YouTube o Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El
+  buscador (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas
+  las páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). El paquete
   base y el buscador se piden después de `load` y del primer pintado
   (`site/load-after.html`).
@@ -130,21 +132,31 @@ reproducción, con un botón por enlace.
 **Las fórmulas.** Hugo no puede ejecutar Typst, así que
 [`scripts/math.ts`](../../scripts/math.ts) corre antes. Busca cada fórmula LaTeX
 de `content/`, la traduce con el paquete
-[MiTeX](https://typst.app/universe/package/mitex) y la dibuja como SVG con
-Typst. El resultado es `assets/math.json`, que git ignora: los dibujos, con una
-clave que sale del tipo y el texto de la fórmula, y el contorno de cada glifo.
+[MiTeX](https://typst.app/universe/package/mitex) y la exporta como MathML con
+Typst. Después, [`scripts/mathml.ts`](../../scripts/mathml.ts) corrige lo que
+los navegadores dibujan distinto de Typst. El resultado es `assets/math.json`,
+que git ignora: el MathML de cada fórmula, con una clave que sale de su tipo y
+su texto.
 
 - [`_markup/render-passthrough.html`](../../layouts/_markup/render-passthrough.html)
   recibe de goldmark las fórmulas de una página con `math: true`, y
-  `math/formula.html` pone el dibujo de cada una. En las transcripciones,
+  `math/formula.html` pone el MathML de cada una. En las transcripciones,
   `math/text.html` las busca en el texto. Su patrón y la clave se repiten en
   `scripts/math.ts`: cámbialos juntos.
-- Las fórmulas de una página comparten los glifos, que `math/glyphs.html`
-  escribe una vez en `baseof.html`. El navegador no carga fuentes matemáticas ni
-  un script que dibuje. Como un dibujo no sirve fuera de su página, el RSS usa
-  la `description` de una página cuando su resumen tiene fórmulas.
-- El texto LaTeX va en `aria-label`. El texto de una fórmula no se puede
-  seleccionar ni buscar.
+- El navegador dibuja las fórmulas sin ningún script. Su texto se puede
+  seleccionar y un lector de pantalla lee el MathML. El LaTeX va en `data-tex`:
+  `assets/js/math.ts` lo pone en el texto copiado.
+- Las fuentes de `static/fonts/math/` son partes de New Computer Modern Math que
+  [`scripts/math-font.py`](../../scripts/math-font.py) corta según el
+  `unicode-range` de cada regla de `math.css`. Una página carga solo las partes
+  que usa. Un carácter fuera de los rangos se ve en otra fuente: agrégalo a un
+  rango y vuelve a ejecutar el script.
+- Ningún navegador parte una línea dentro de `<math>`, así que
+  `scripts/mathml.ts` divide en varias una fórmula larga dentro del texto. Una
+  fórmula en bloque más ancha que la columna se desplaza.
+- El buscador del sitio omite las fórmulas, porque sus letras seguidas no son
+  palabras. Los lectores de feeds quitan el MathML, así que el RSS usa la
+  `description` de una página cuando su resumen tiene fórmulas.
 - Una fórmula que Typst no puede leer detiene la compilación. En una
   transcripción se muestra su código fuente, porque ese texto todavía está en
   revisión.
@@ -168,19 +180,19 @@ Detalles: [despliegue](despliegue.md).
 
 ## Mapa del código
 
-| Ruta            | Responsabilidad                                                                                                                                                                                                                                                                                                                                 |
-| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `content/`      | Páginas en Markdown, YAML de recursos y PDF. Ver [contenido](contenido.md).                                                                                                                                                                                                                                                                     |
-| `layouts/`      | Plantillas Go de Hugo, shortcodes y parciales.                                                                                                                                                                                                                                                                                                  |
-| `assets/`       | CSS, TypeScript, fuentes e iconos que Hugo compila.                                                                                                                                                                                                                                                                                             |
-| `static/`       | Archivos que se copian tal cual: favicons, imágenes, fuentes.                                                                                                                                                                                                                                                                                   |
-| `data/`         | JSON y YAML leídos con `hugo.Data`: cabeceras CSP, meses, portada y miembros.                                                                                                                                                                                                                                                                   |
-| `config/`       | Configuración de Hugo por entorno.                                                                                                                                                                                                                                                                                                              |
-| `archetypes/`   | Moldes de `hugo new`.                                                                                                                                                                                                                                                                                                                           |
-| `scripts/`      | `openalex.ts` y `playlists.ts` escriben `data/researchers/` y `data/playlists/`; `landmask.ts`, `assets/maps/land.bin`; `math.ts` dibuja las fórmulas en `assets/math.json`; `csp.ts` revisa las páginas generadas contra la CSP; `views.ts` revisa que `docs.css` muestre cada radio de vista; `searches.ts` imprime el registro de búsquedas. |
-| `worker/`       | El script del Worker: `/api/search` escribe el registro de búsquedas. Ver [despliegue](despliegue.md).                                                                                                                                                                                                                                          |
-| `.github/`      | Flujos de trabajo, plantillas de incidencias y `CONTRIBUTING.md`.                                                                                                                                                                                                                                                                               |
-| `wrangler.toml` | Despliegue. Ver [despliegue](despliegue.md).                                                                                                                                                                                                                                                                                                    |
+| Ruta            | Responsabilidad                                                                                                                                                                                                                                                                                                                                                                                |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `content/`      | Páginas en Markdown, YAML de recursos y PDF. Ver [contenido](contenido.md).                                                                                                                                                                                                                                                                                                                    |
+| `layouts/`      | Plantillas Go de Hugo, shortcodes y parciales.                                                                                                                                                                                                                                                                                                                                                 |
+| `assets/`       | CSS, TypeScript, fuentes e iconos que Hugo compila.                                                                                                                                                                                                                                                                                                                                            |
+| `static/`       | Archivos que se copian tal cual: favicons, imágenes, fuentes.                                                                                                                                                                                                                                                                                                                                  |
+| `data/`         | JSON y YAML leídos con `hugo.Data`: cabeceras CSP, meses, portada y miembros.                                                                                                                                                                                                                                                                                                                  |
+| `config/`       | Configuración de Hugo por entorno.                                                                                                                                                                                                                                                                                                                                                             |
+| `archetypes/`   | Moldes de `hugo new`.                                                                                                                                                                                                                                                                                                                                                                          |
+| `scripts/`      | `openalex.ts` y `playlists.ts` escriben `data/researchers/` y `data/playlists/`; `landmask.ts`, `assets/maps/land.bin`; `math.ts` y `mathml.ts` escriben las fórmulas en `assets/math.json`, y `math-font.py`, sus fuentes; `csp.ts` revisa las páginas generadas contra la CSP; `views.ts` revisa que `docs.css` muestre cada radio de vista; `searches.ts` imprime el registro de búsquedas. |
+| `worker/`       | El script del Worker: `/api/search` escribe el registro de búsquedas. Ver [despliegue](despliegue.md).                                                                                                                                                                                                                                                                                         |
+| `.github/`      | Flujos de trabajo, plantillas de incidencias y `CONTRIBUTING.md`.                                                                                                                                                                                                                                                                                                                              |
+| `wrangler.toml` | Despliegue. Ver [despliegue](despliegue.md).                                                                                                                                                                                                                                                                                                                                                   |
 
 ## Configuración
 

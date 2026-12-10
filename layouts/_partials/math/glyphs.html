@@ -1,4 +1,0 @@
-{{- /* The glyph outlines that the formulas of the page refer to. Params: the page, after its content renders. */ -}}
-{{- with .Store.Get "glyphs" -}}
-	<svg style="display:none" aria-hidden="true">{{ range . }}{{ safeHTML . }}{{ end }}</svg>
-{{- end -}}

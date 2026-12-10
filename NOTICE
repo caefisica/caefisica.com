@@ -5,5 +5,10 @@ Este proyecto se publicó antes bajo la licencia MIT. Esa licencia permite
 redistribuir el trabajo anterior bajo Apache 2.0, con su aviso de copyright.
 Desde este cambio, el proyecto completo se distribuye bajo Apache 2.0.
 
+Las fuentes de static/fonts/math son una versión reducida y renombrada de
+New Computer Modern Math, (C) 2019-2026 Antonis Tsolomitis. Conservan su
+licencia, la GUST Font License:
+https://www.gust.org.pl/projects/e-foundry/licenses/GUST-FONT-LICENSE.txt
+
 Los apuntes de terceros que enlazamos o resumimos conservan la licencia de su
 autor. Esta licencia no los cubre.

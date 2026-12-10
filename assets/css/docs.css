@@ -127,46 +127,6 @@
     font-style: italic;
   }
 
-  /* Typst draws a formula in em units, so the font size scales it. Ink may reach past the box. */
-  .math {
-    display: inline-block;
-    max-width: 100%;
-    overflow: visible;
-    font-size: 1.125em;
-    fill: currentColor;
-  }
-
-  .math-inline {
-    white-space: nowrap;
-  }
-
-  /* Spans, because a block formula can sit inside a paragraph. */
-  .math-block {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    margin-block: 1rem;
-    white-space: normal;
-  }
-
-  /* A formula wider than the column scrolls on its own, beside its number. The padding holds the ink that reaches past the box. */
-  .math-scroll {
-    flex: 1;
-    min-width: 0;
-    padding: 0.25rem 0.125rem;
-    overflow: auto hidden;
-
-    & > .math {
-      display: block;
-      max-width: none;
-      margin-inline: auto;
-    }
-  }
-
-  .math-number {
-    flex: none;
-  }
-
   .chart-figure {
     max-width: 32rem;
     margin: 1.5rem auto;

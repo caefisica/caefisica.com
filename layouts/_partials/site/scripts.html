@@ -15,7 +15,7 @@
 {{- if and site.Params.options.highLight $hasCode -}}
 	{{- partial "site/script.html" (dict "src" "js/highlight.ts") -}}
 {{- end -}}
-{{- if .Store.Get "glyphs" -}}
+{{- if .Store.Get "math" -}}
 	{{- partial "site/script.html" (dict "src" "js/math.ts") -}}
 {{- end -}}
 {{- if .Params.mermaid -}}

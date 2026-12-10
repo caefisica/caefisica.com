@@ -1,0 +1,173 @@
+/* Formulas: the MathML that scripts/math.ts writes, in New Computer Modern Math. app.css imports this file. */
+
+/* scripts/math-font.py builds each file from the unicode-range of its rule. The first file has the space, which makes it the one that gives the browser the sizes of fractions and scripts. The others load only for a page that uses their characters: bold letters, then script, blackboard and Fraktur letters and the rare symbols. */
+@font-face {
+  font-family: "caefisica Math";
+  font-display: swap;
+  src: url("/fonts/math/regular.woff2") format("woff2");
+  unicode-range:
+    U+0020-007E, U+00A0-00FF, U+02D9-02DC, U+0300-030C, U+0370-03FF,
+    U+2010-2060, U+20D7, U+210E-210F, U+2113, U+2190-2194, U+21D2, U+21D4,
+    U+2200-222E, U+2234-223C, U+2243-226B, U+2282-2287, U+22C0-22F1,
+    U+2308-230B, U+239B-23B5, U+23DC-23DF, U+27E8-27E9, U+27F6, U+27F9-27FA,
+    U+FE00, U+1D434-1D467, U+1D6E2-1D71B;
+}
+
+@font-face {
+  font-family: "caefisica Math";
+  font-display: swap;
+  src: url("/fonts/math/bold.woff2") format("woff2");
+  unicode-range:
+    U+1D400-1D433, U+1D468-1D49B, U+1D6A8-1D6E1, U+1D71C-1D755, U+1D7CE-1D7D7;
+}
+
+@font-face {
+  font-family: "caefisica Math";
+  font-display: swap;
+  src: url("/fonts/math/symbols.woff2") format("woff2");
+  unicode-range:
+    U+2100-210D, U+2110-2112, U+2114-214F, U+2195-21D1, U+21D3, U+21D5-21FF,
+    U+222F-2233, U+223D-2242, U+226C-2281, U+2288-22BF, U+22F2-22FF,
+    U+27E6-27E7, U+27EA-27F5, U+27F7-27F8, U+27FB-27FF, U+1D49C-1D6A7,
+    U+1D7D8-1D7FF;
+}
+
+@layer components {
+  math {
+    font-family: "caefisica Math", math;
+    font-size: 1.125em;
+    font-weight: 400;
+  }
+
+  /* The nowrap keeps a formula and the punctuation after it on one line. A long formula has a <wbr> where its line can break. */
+  .math-inline {
+    white-space: nowrap;
+  }
+
+  /* Spans, because a block formula can sit inside a paragraph. */
+  .math-block {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-block: 1rem;
+    white-space: normal;
+  }
+
+  /* A formula wider than the column scrolls on its own, beside its number. The padding holds the ink that reaches past the box. */
+  .math-scroll {
+    flex: 1;
+    min-width: 0;
+    padding: 0.25rem 0.125rem;
+    overflow: auto hidden;
+
+    & > math {
+      width: max-content;
+      margin-inline: auto;
+    }
+  }
+
+  .math-number {
+    flex: none;
+  }
+
+  /* MathML has no element for these three. */
+  math .boxed {
+    padding: 0.4em 0.5em;
+    border: 1px solid;
+  }
+
+  math .overline {
+    padding-top: 0.12em;
+    border-top: 0.05em solid;
+  }
+
+  math .underline {
+    padding-bottom: 0.12em;
+    border-bottom: 0.05em solid;
+  }
+
+  /* A subscript sits close to the foot of a slanted letter such as P. */
+  math .tuck > :nth-child(2) {
+    margin-left: -0.18em;
+  }
+
+  /* The browser's own padding, which Tailwind's reset removes. */
+  mtd {
+    padding: 0.5ex 0.4em;
+  }
+
+  /* The rest is the style sheet that Typst writes in the head of its own pages: the alignment, spacing and size of tables, fractions and accents. */
+  mtable.right-align mtd,
+  mtable mtd.right-align,
+  mtable.left-align mtd.right-align,
+  mtable.aligned mtd:nth-child(odd) {
+    justify-items: end;
+    text-align: right;
+  }
+
+  mtable.cases mtd,
+  mtable.left-align mtd,
+  mtable mtd.left-align,
+  mtable.aligned mtd:nth-child(even),
+  math:not([display]) > mtable.multiline-equation mtd {
+    justify-items: start;
+    text-align: left;
+  }
+
+  mtable.cases mtd,
+  mtable.aligned mtd,
+  mtable mtd.flushed,
+  mtable mtd.left-flush {
+    padding-left: 0;
+  }
+
+  mtable.cases mtd,
+  mtable.aligned mtd,
+  mtable mtd.flushed,
+  mtable mtd.right-flush {
+    padding-right: 0;
+  }
+
+  /* LaTeX's space between a case and its condition. */
+  mtable.cases mtd:not(:first-child) {
+    padding-left: 1em;
+  }
+
+  mtable {
+    math-style: inherit;
+  }
+
+  mtd {
+    math-depth: auto-add;
+    math-style: compact;
+    math-shift: compact;
+  }
+
+  mtable.multiline-equation mtd {
+    padding: 0;
+    math-depth: inherit;
+    math-style: inherit;
+    math-shift: inherit;
+  }
+
+  math > mtable.multiline-equation mtr:not(:last-child) mtd {
+    padding-bottom: 0.5em;
+  }
+
+  mfrac {
+    margin-inline: 0.1em;
+    padding-inline: 0;
+  }
+
+  munder > :nth-child(2),
+  munderover > :nth-child(2) {
+    math-shift: compact;
+  }
+
+  munder[accentunder="true" i] > :not(:first-child),
+  mover[accent="true" i] > :not(:first-child) {
+    math-depth: inherit;
+    math-style: inherit;
+    math-shift: inherit;
+  }
+}
