@@ -1,5 +1,5 @@
-// Renders every LaTeX formula in content/ to MathML with Typst and writes
-// assets/math.json, which layouts/_partials/math/formula.html reads. With
+// Renders every LaTeX formula in content/ and in publication titles to MathML
+// with Typst and writes assets/math.json, which layouts/_partials/math/formula.html reads. With
 // --watch it keeps running and renders the formulas that a change adds. The
 // pipeline is documented in docs/en/architecture.md.
 import { watch } from "node:fs";
@@ -10,6 +10,9 @@ import { adapt } from "./mathml";
 
 const CONTENT = "content";
 const OUTPUT = "assets/math.json";
+// The data files whose "title" fields layouts/_partials/research/title.html
+// prints.
+const TITLES = ["physicists.json", "groups.json", "researchers/*.json"];
 
 // layouts/_partials/math/text.html finds formulas with the same pattern.
 const FORMULA = /\$\$(.+?)\$\$|\\\[(.+?)\\\]|\$([^$]+?)\$|\\\((.+?)\\\)/gs;
@@ -67,6 +70,35 @@ type Rendered = { html: string; tag?: string };
 const rendered = new Map<string, Rendered>();
 const broken = new Set<string>();
 
+const source = (match: RegExpMatchArray) =>
+  match[1] ?? match[2] ?? match[3] ?? match[4]!;
+const collapse = (tex: string) => tex.replace(/\s+/g, " ").trim();
+
+function add(formulas: Map<string, Source>, formula: Source): void {
+  const key = new Bun.CryptoHasher("sha1")
+    .update(`${formula.type} ${formula.tex}`)
+    .digest("hex");
+  if (!formulas.has(key)) formulas.set(key, formula);
+}
+
+async function findTitleFormulas(formulas: Map<string, Source>): Promise<void> {
+  const files: string[] = [];
+  for (const pattern of TITLES) {
+    for await (const file of new Glob(pattern).scan("data")) {
+      files.push(join("data", file));
+    }
+  }
+  for (const file of files.sort()) {
+    JSON.parse(await Bun.file(file).text(), (key, value) => {
+      if (key !== "title" || typeof value !== "string") return value;
+      for (const match of value.replace(/\$\$/g, () => "$").matchAll(FORMULA)) {
+        add(formulas, { type: "inline", tex: collapse(source(match)), file });
+      }
+      return value;
+    });
+  }
+}
+
 async function findFormulas(): Promise<Map<string, Source>> {
   const formulas = new Map<string, Source>();
   const files = await Array.fromAsync(new Glob("**/*.md").scan(CONTENT));
@@ -78,10 +110,8 @@ async function findFormulas(): Promise<Map<string, Source>> {
       const block = match[1] ?? match[2];
       const lineStart = text.lastIndexOf("\n", match.index) + 1;
       const quoted = /^\s*>/.test(text.slice(lineStart, match.index));
-      const source = block ?? match[3] ?? match[4]!;
-      const tex = (quoted ? source.replace(/\n\s*> ?/g, "\n") : source)
-        .replace(/\s+/g, " ")
-        .trim();
+      const raw = source(match);
+      const tex = collapse(quoted ? raw.replace(/\n\s*> ?/g, "\n") : raw);
       const split = block?.match(MARKDOWN_LINE);
       if (split && !TRANSCRIPT.test(file)) {
         console.error(
@@ -97,10 +127,7 @@ async function findFormulas(): Promise<Map<string, Source>> {
       const tag = tex.match(TAG);
       if (tag) tags.add(tag[1]!);
       const type = block === undefined ? "inline" : "block";
-      const key = new Bun.CryptoHasher("sha1")
-        .update(`${type} ${tex}`)
-        .digest("hex");
-      if (!formulas.has(key)) formulas.set(key, { type, tex, file });
+      add(formulas, { type, tex, file });
     }
     for (const reference of references) {
       if (tags.has(reference)) continue;
@@ -110,6 +137,7 @@ async function findFormulas(): Promise<Map<string, Source>> {
       process.exitCode = 1;
     }
   }
+  await findTitleFormulas(formulas);
   return formulas;
 }
 

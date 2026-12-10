@@ -130,18 +130,19 @@ button per link.
 
 **The formulas.** Hugo cannot run Typst, so
 [`scripts/math.ts`](../../scripts/math.ts) runs first. It finds every LaTeX
-formula in `content/`, translates it with the
-[MiTeX](https://typst.app/universe/package/mitex) package and exports it as
-MathML with Typst. [`scripts/mathml.ts`](../../scripts/mathml.ts) then corrects
-what browsers draw differently from Typst. The result is `assets/math.json`,
-which git ignores: the MathML of each formula, under a key made from its type
-and text.
+formula in `content/` and in the publication titles of `data/`, translates it
+with the [MiTeX](https://typst.app/universe/package/mitex) package and exports
+it as MathML with Typst. [`scripts/mathml.ts`](../../scripts/mathml.ts) then
+corrects what browsers draw differently from Typst. The result is
+`assets/math.json`, which git ignores: the MathML of each formula, under a key
+made from its type and text.
 
 - [`_markup/render-passthrough.html`](../../layouts/_markup/render-passthrough.html)
   receives from goldmark the formulas of a page with `math: true`, and
   `math/formula.html` places the MathML of each one. In transcriptions,
   `math/text.html` finds them in the text. Its pattern and the key are repeated
-  in `scripts/math.ts`: change them together.
+  in `scripts/math.ts`: change them together. `research/title.html` draws the
+  formulas of a publication title the same way.
 - The browser draws the formulas, without a script. Their text can be selected,
   and a screen reader reads the MathML. The LaTeX goes in `data-tex`:
   `assets/js/math.ts` puts it in the copied text.
@@ -158,8 +159,9 @@ and text.
 - The site search leaves formulas out, because their letters in a row are not
   words. Feed readers remove MathML, so the RSS feed uses a page's `description`
   when its summary has formulas.
-- A formula that Typst cannot read stops the build. In a transcription its
-  source is shown instead, because that text is still under review.
+- A formula that Typst cannot read stops the build. In a transcription or a
+  publication title its source is shown instead: the first is still under
+  review, and the second comes from the publisher.
 - Typst's HTML output is experimental. When you raise the Typst version in
   `mise.toml` or the MiTeX version in `scripts/math.ts`, look at a page with
   formulas.
