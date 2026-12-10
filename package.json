@@ -37,20 +37,20 @@
     "clean": "shx rm -rf public resources node_modules"
   },
   "dependencies": {
-    "@fontsource-variable/jost": "^5.3.0"
+    "@fontsource-variable/jost": "^5.3.1"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
-    "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.11",
     "clipboard": "^2.0.11",
     "highlight.js": "^11.12.0",
     "instant.page": "^5.2.0",
     "katex": "^0.19.1",
-    "markdownlint-cli2": "^0.24.1",
-    "mermaid": "^12.3.0",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "markdownlint-cli2": "^0.24.2",
+    "mermaid": "^12.4.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "pagefind": "1.6.0",
     "pdfjs-dist": "^6.5.438",
     "shx": "^0.4.0",
