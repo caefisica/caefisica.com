@@ -8,7 +8,8 @@ One page per place in data/physicists.json, at its id: who studied or worked the
 	{{- $.AddPage (dict
 		"path" .id
 		"title" .name
-		"params" (dict "place" .id "description" (printf "%s, según sus fichas públicas." $about))
+		"description" (printf "%s, según sus fichas públicas." $about)
+		"params" (dict "place" .id)
 		"dates" (dict "lastmod" (time.AsTime $data.fetched))
 		"content" (dict "mediaType" "text/markdown" "value" "")
 	) -}}
