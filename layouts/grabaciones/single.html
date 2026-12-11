@@ -11,7 +11,8 @@ One talk of data/recordings.json, found by .Params.recording. A YouTube video, a
 	{{ partial "article/breadcrumbs.html" . }}
 	<h1>{{ .Title }}</h1>
 	{{- if eq $r.host "YouTube" }}
-		{{- $id := strings.TrimPrefix "yt-" $r.id }}
+		{{- /* The video that plays is the url's: a talk can be listed under its original upload and play a copy. */ -}}
+		{{- $id := replaceRE `^.*[?&]v=` "" $r.url }}
 		{{- /* A video whose uploader forbids embedding stays a link to YouTube. */ -}}
 		{{- $embed := ne $r.embed false }}
 		{{- if $embed }}{{ .Store.Set "player" true }}{{ end }}
