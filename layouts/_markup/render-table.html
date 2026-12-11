@@ -8,7 +8,9 @@
 			{{- range .THead }}
 				<tr>
 					{{- range . }}
-						<th{{ with .Alignment }}{{ printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}{{ end }}>{{ .Text }}</th>
+						{{- /* An empty corner cell is no header. */}}
+						{{- $cell := cond (eq .Text "") "td" "th" }}
+						{{ printf "<%s" $cell | safeHTML }}{{ with .Alignment }}{{ printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}{{ end }}>{{ .Text }}{{ printf "</%s>" $cell | safeHTML }}
 					{{- end }}
 				</tr>
 			{{- end }}
