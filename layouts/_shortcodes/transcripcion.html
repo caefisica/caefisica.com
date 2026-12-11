@@ -1,4 +1,4 @@
-{{- /* A transcription of handwritten notes. Reviewed chunks that follow each other read as one text. A chunk without a review shows its status and a link to review it. Place it in a page bundle whose files pXX-cYY.md are written by review.rising.sh. Params: none. */ -}}
+{{- /* A transcription of handwritten notes, which are in English. Reviewed chunks that follow each other read as one text. A chunk without a review shows its status and a link to review it. Place it in a page bundle whose files pXX-cYY.md are written by review.rising.sh. Params: none. */ -}}
 {{- $source := .Page.File.ContentBaseName -}}
 {{- $blocks := slice -}}
 {{- $pending := false -}}
@@ -36,6 +36,6 @@
 				{{- end }} · <a href="https://review.rising.sh/?chunk={{ printf "%s/%s" $source .id | urlquery }}">Revisar este fragmento</a>
 			</p>
 		{{- end }}
-		{{- with .text }}<div class="transcript-text">{{ partial "math/text.html" (dict "page" $.Page "text" . "markdown" $checked) }}</div>{{ end }}
+		{{- with .text }}<div class="transcript-text" lang="en">{{ partial "math/text.html" (dict "page" $.Page "text" . "markdown" $checked) }}</div>{{ end }}
 	</section>
 {{ end }}
