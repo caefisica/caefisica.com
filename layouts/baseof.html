@@ -6,7 +6,7 @@
 		<a class="skip-link" href="#main">Saltar al contenido</a>
 		{{ partial "site/header.html" . }}
 		{{- /* The home page lays out full-width bands, so it brings its own containers. Search indexes every page but the home page and the 404. */}}
-		<main id="main" class="flex-1{{ if not .IsHome }} mx-auto w-full max-w-page px-gutter{{ end }}"{{ if not (in (slice "home" "404") .Kind) }} data-pagefind-body{{ end }}>
+		<main id="main" class="flex-1{{ if not .IsHome }} mx-auto w-full max-w-page px-gutter{{ end }}"{{ if not (in (slice "home" "404") .Kind) }} {{ block "search" . }}data-pagefind-body{{ end }}{{ end }}>
 			{{- /* The trail a search result shows above its title. */}}
 			{{- $trail := slice }}
 			{{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ $trail = $trail | append .LinkTitle }}{{ end }}{{ end }}

@@ -132,12 +132,12 @@ reproducción, con un botón por enlace.
 
 **Las fórmulas.** Hugo no puede ejecutar Typst, así que
 [`scripts/math.ts`](../../scripts/math.ts) corre antes. Busca cada fórmula LaTeX
-de `content/` y de los títulos de publicaciones de `data/`, la traduce con el
-paquete [MiTeX](https://typst.app/universe/package/mitex) y la exporta como
-MathML con Typst. Después, [`scripts/mathml.ts`](../../scripts/mathml.ts)
-corrige lo que los navegadores dibujan distinto de Typst. El resultado es
-`assets/math.json`, que git ignora: el MathML de cada fórmula, con una clave que
-sale de su tipo y su texto.
+de `content/`, de `transcripts/` y de los títulos de publicaciones de `data/`,
+la traduce con el paquete [MiTeX](https://typst.app/universe/package/mitex) y la
+exporta como MathML con Typst. Después,
+[`scripts/mathml.ts`](../../scripts/mathml.ts) corrige lo que los navegadores
+dibujan distinto de Typst. El resultado es `assets/math.json`, que git ignora:
+el MathML de cada fórmula, con una clave que sale de su tipo y su texto.
 
 - [`_markup/render-passthrough.html`](../../layouts/_markup/render-passthrough.html)
   recibe de goldmark las fórmulas de una página con `math: true`, y
@@ -170,11 +170,12 @@ sale de su tipo y su texto.
 
 **La compilación.** `bun run build` ejecuta `scripts/math.ts`,
 `hugo --gc --minify` y `pagefind --site public`. `bun run dev` deja
-`scripts/math.ts` vigilando `content/` junto al servidor de Hugo. Hugo escribe
-las páginas, `_headers`, `_redirects` y `sitemap.xml` en `public/`; Pagefind
-indexa `data-pagefind-body` y escribe `public/pagefind/`. El menú, las migas de
-pan, el pie y la paginación llevan `data-pagefind-ignore="all"`, así los
-resultados muestran solo el texto de la página.
+`scripts/math.ts` vigilando `content/` y `transcripts/` junto al servidor de
+Hugo. Hugo escribe las páginas, `_headers`, `_redirects` y `sitemap.xml` en
+`public/`; Pagefind indexa `data-pagefind-body` y escribe `public/pagefind/`. El
+menú, las migas de pan, el pie y la paginación llevan
+`data-pagefind-ignore="all"`, así los resultados muestran solo el texto de la
+página.
 
 **El servidor.** [`wrangler.toml`](../../wrangler.toml) define el Worker `web`:
 `assets.directory = "./public"` lo sirve y las rutas inexistentes devuelven
@@ -188,6 +189,7 @@ Detalles: [despliegue](despliegue.md).
 | Ruta            | Responsabilidad                                                                                                                                                                                                                                                                                                                                                                                |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `content/`      | Páginas en Markdown, YAML de recursos y PDF. Ver [contenido](contenido.md).                                                                                                                                                                                                                                                                                                                    |
+| `transcripts/`  | Los originales que adaptan los capítulos, escritos por el bot de revisión. Ver [contenido](contenido.md#capítulos-con-original).                                                                                                                                                                                                                                                               |
 | `layouts/`      | Plantillas Go de Hugo, shortcodes y parciales.                                                                                                                                                                                                                                                                                                                                                 |
 | `assets/`       | CSS, TypeScript, fuentes e iconos que Hugo compila.                                                                                                                                                                                                                                                                                                                                            |
 | `static/`       | Archivos que se copian tal cual: favicons, imágenes, fuentes.                                                                                                                                                                                                                                                                                                                                  |

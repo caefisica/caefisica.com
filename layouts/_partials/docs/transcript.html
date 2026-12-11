@@ -1,0 +1,48 @@
+{{- /*
+The original of a chapter: handwritten notes, in English, transcribed in the files transcripts/<source>/pXX-cYY.md that review.rising.sh writes. Reviewed chunks that follow each other read as one text. A chunk without a review shows its status and a link to review it. Context: a page with `source`.
+*/ -}}
+{{- $page := . -}}
+{{- $source := $page.Params.source -}}
+{{- $blocks := slice -}}
+{{- $pending := false -}}
+{{- range sort (resources.Match (printf "transcripts/%s/p*.md" $source)) "Name" -}}
+	{{- $parts := index (findRESubmatch `(?s)\A---\n(.*?)\n---\n(.*)\z` .Content) 0 -}}
+	{{- $meta := transform.Unmarshal (index $parts 1) -}}
+	{{- $checked := eq $meta.status "checked" -}}
+	{{- if not $checked }}{{ $pending = true }}{{ end -}}
+	{{- $block := dict "id" (strings.TrimSuffix ".md" (path.Base .Name)) "status" $meta.status "page" $meta.page "text" (strings.TrimSpace (index $parts 2)) -}}
+	{{- $previous := dict -}}
+	{{- range last 1 $blocks }}{{ $previous = . }}{{ end -}}
+	{{- if and $checked (eq $previous.status "checked") -}}
+		{{- $block = merge $previous (dict "text" (printf "%s\n\n%s" $previous.text $block.text)) -}}
+		{{- $blocks = first (sub (len $blocks) 1) $blocks -}}
+	{{- end -}}
+	{{- $blocks = $blocks | append (slice $block) -}}
+{{- end -}}
+{{- if not $blocks }}{{ errorf "%s: transcripts/%s has no chunks" $page.File.Path $source }}{{ end -}}
+{{- if $pending }}
+	<aside class="callout">
+		<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "edit" }}</span>
+		<div>
+			<p class="callout-title">Borrador de transcripción</p>
+			<p>La transcripción de estos apuntes manuscritos es automática y puede tener errores. Los fragmentos sin revisar están marcados. <a href="https://review.rising.sh/">Ayúdanos a revisarlos</a>; no necesitas saber de git.</p>
+		</div>
+	</aside>
+{{- end }}
+<div class="markdown">
+	{{- range $blocks }}
+		{{- $checked := eq .status "checked" }}
+		<section class="transcript-chunk" id="{{ .id }}" data-status="{{ .status }}">
+			{{- if not $checked }}
+				<p class="text-muted">
+					Página {{ .page }} ·
+					{{- if eq .status "blurry" }} Pendiente de revisión: el escaneo es poco legible
+					{{- else if eq .status "disputed" }} Sin revisar: dos lecturas automáticas discrepan
+					{{- else }} Sin revisar: transcripción automática
+					{{- end }} · <a href="https://review.rising.sh/?chunk={{ printf "%s/%s" $source .id | urlquery }}">Revisar este fragmento</a>
+				</p>
+			{{- end }}
+			{{- with .text }}<div class="transcript-text" lang="en">{{ partial "math/text.html" (dict "page" $page "text" . "markdown" $checked) }}</div>{{ end }}
+		</section>
+	{{- end }}
+</div>

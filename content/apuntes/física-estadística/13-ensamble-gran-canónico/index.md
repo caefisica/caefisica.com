@@ -13,16 +13,9 @@ draft: false
 weight: 130
 toc: true
 types: ["física"]
+source: landi-13
+aliases: ["/apuntes/física-estadística/landi/landi-13"]
 ---
-
-Este capítulo es una adaptación al español del capítulo 13 de
-[Undergraduate Statistical Mechanics](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html),
-las notas de Gabriel Landi (Universidade de São Paulo). Se publica con su
-permiso bajo la licencia
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). La adaptación la hizo
-un bot a partir del original. Las ecuaciones conservan los números del original
-para que puedas compararlas. También está disponible la [transcripción en
-inglés]({{< relref "/apuntes/física-estadística/landi/landi-13" >}}).
 
 En el [capítulo 9]({{< relref "/apuntes/física-estadística/9-gas-ideal" >}})
 dividimos la función de partición entre $N!$ porque las partículas son

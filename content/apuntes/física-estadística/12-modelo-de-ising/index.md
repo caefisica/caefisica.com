@@ -13,17 +13,9 @@ draft: false
 weight: 120
 toc: true
 types: ["física"]
+source: landi-12
+aliases: ["/apuntes/física-estadística/landi/landi-12"]
 ---
-
-Este capítulo es una adaptación al español del capítulo 12 de
-[Undergraduate Statistical Mechanics](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html),
-las notas de Gabriel Landi (Universidade de São Paulo). Se publica con su
-permiso bajo la licencia
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). La adaptación la hizo
-un bot a partir del original. Las ecuaciones conservan los números del original,
-que en este capítulo empiezan con 3, para que puedas compararlas. También está
-disponible la [transcripción en
-inglés]({{< relref "/apuntes/física-estadística/landi/landi-12" >}}).
 
 En los capítulos anteriores las partículas casi no se hablaban entre sí. Aquí
 cada espín influye en sus vecinos, y de esa influencia sale algo nuevo: una

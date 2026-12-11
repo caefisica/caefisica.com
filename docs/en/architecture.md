@@ -130,12 +130,13 @@ button per link.
 
 **The formulas.** Hugo cannot run Typst, so
 [`scripts/math.ts`](../../scripts/math.ts) runs first. It finds every LaTeX
-formula in `content/` and in the publication titles of `data/`, translates it
-with the [MiTeX](https://typst.app/universe/package/mitex) package and exports
-it as MathML with Typst. [`scripts/mathml.ts`](../../scripts/mathml.ts) then
-corrects what browsers draw differently from Typst. The result is
-`assets/math.json`, which git ignores: the MathML of each formula, under a key
-made from its type and text.
+formula in `content/`, in `transcripts/` and in the publication titles of
+`data/`, translates it with the
+[MiTeX](https://typst.app/universe/package/mitex) package and exports it as
+MathML with Typst. [`scripts/mathml.ts`](../../scripts/mathml.ts) then corrects
+what browsers draw differently from Typst. The result is `assets/math.json`,
+which git ignores: the MathML of each formula, under a key made from its type
+and text.
 
 - [`_markup/render-passthrough.html`](../../layouts/_markup/render-passthrough.html)
   receives from goldmark the formulas of a page with `math: true`, and
@@ -168,8 +169,8 @@ made from its type and text.
 
 **The build.** `bun run build` runs `scripts/math.ts`, `hugo --gc --minify` and
 `pagefind --site public`. `bun run dev` keeps `scripts/math.ts` watching
-`content/` beside the Hugo server. Hugo writes the pages, `_headers`,
-`_redirects` and `sitemap.xml` to `public/`; Pagefind indexes
+`content/` and `transcripts/` beside the Hugo server. Hugo writes the pages,
+`_headers`, `_redirects` and `sitemap.xml` to `public/`; Pagefind indexes
 `data-pagefind-body` and writes `public/pagefind/`. The menu, the breadcrumbs,
 the footer and the pagination carry `data-pagefind-ignore="all"`, so results
 show only the page's text.
@@ -186,6 +187,7 @@ show only the page's text.
 | Path            | Responsibility                                                                                                                                                                                                                                                                                                                                                               |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `content/`      | Markdown pages, resource YAML and PDFs. See [content](contenido.md).                                                                                                                                                                                                                                                                                                         |
+| `transcripts/`  | The originals that chapters adapt, written by the review bot. See [content](contenido.md#chapters-with-an-original).                                                                                                                                                                                                                                                         |
 | `layouts/`      | Hugo Go templates, shortcodes and partials.                                                                                                                                                                                                                                                                                                                                  |
 | `assets/`       | CSS, TypeScript, fonts and icons that Hugo compiles.                                                                                                                                                                                                                                                                                                                         |
 | `static/`       | Files copied as they are: favicons, images, fonts.                                                                                                                                                                                                                                                                                                                           |

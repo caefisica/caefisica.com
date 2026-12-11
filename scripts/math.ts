@@ -1,5 +1,5 @@
-// Renders every LaTeX formula in content/ and in publication titles to MathML
-// with Typst and writes assets/math.json, which layouts/_partials/math/formula.html reads. With
+// Renders every LaTeX formula in content/, transcripts/ and publication titles
+// to MathML with Typst and writes assets/math.json, which layouts/_partials/math/formula.html reads. With
 // --watch it keeps running and renders the formulas that a change adds. The
 // pipeline is documented in docs/en/architecture.md.
 import { watch } from "node:fs";
@@ -8,7 +8,8 @@ import { join } from "node:path";
 import { $, Glob } from "bun";
 import { adapt } from "./mathml";
 
-const CONTENT = "content";
+// The Markdown that pages print.
+const SOURCES = ["content", "transcripts"];
 const OUTPUT = "assets/math.json";
 // The data files whose "title" fields layouts/_partials/research/title.html
 // prints.
@@ -23,7 +24,7 @@ const TAG = /\\tag\{([^}]*)\}/;
 const MARKDOWN_LINE =
   /\n[ \t]*(?:(?:[-+*]|1[.)]|#{1,6})[ \t].*|=+[ \t]*(?=\n)|(?=\n))/;
 // math/text.html takes the formulas out of a transcript before goldmark.
-const TRANSCRIPT = /\/p\d+-c\d+\.md$/;
+const TRANSCRIPT = /^transcripts\//;
 // A bar on its own, or else one of the places where a bar has another meaning:
 // a sized delimiter, a double bar or the columns of an array.
 const BAR =
@@ -101,9 +102,14 @@ async function findTitleFormulas(formulas: Map<string, Source>): Promise<void> {
 
 async function findFormulas(): Promise<Map<string, Source>> {
   const formulas = new Map<string, Source>();
-  const files = await Array.fromAsync(new Glob("**/*.md").scan(CONTENT));
+  const files: string[] = [];
+  for (const dir of SOURCES) {
+    for await (const file of new Glob("**/*.md").scan(dir)) {
+      files.push(join(dir, file));
+    }
+  }
   for (const file of files.sort()) {
-    const text = await Bun.file(join(CONTENT, file)).text();
+    const text = await Bun.file(file).text();
     const tags = new Set<string>();
     const references = new Set<string>();
     for (const match of text.matchAll(FORMULA)) {
@@ -221,11 +227,13 @@ if (process.argv.includes("--watch")) {
   process.exitCode = 0;
   let last = Promise.resolve();
   let timer: Timer | undefined;
-  watch(CONTENT, { recursive: true }, (_, file) => {
-    if (!file?.endsWith(".md")) return;
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      last = last.then(render).catch((error) => console.error(error));
-    }, 50);
-  });
+  for (const dir of SOURCES) {
+    watch(dir, { recursive: true }, (_, file) => {
+      if (!file?.endsWith(".md")) return;
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        last = last.then(render).catch((error) => console.error(error));
+      }, 50);
+    });
+  }
 }

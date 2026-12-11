@@ -13,16 +13,9 @@ draft: false
 weight: 140
 toc: true
 types: ["física"]
+source: landi-14
+aliases: ["/apuntes/física-estadística/landi/landi-14"]
 ---
-
-Este capítulo es una adaptación al español del capítulo 14 de
-[Undergraduate Statistical Mechanics](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html),
-las notas de Gabriel Landi (Universidade de São Paulo). Se publica con su
-permiso bajo la licencia
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). La adaptación la hizo
-un bot a partir del original. Las ecuaciones conservan los números del original
-para que puedas compararlas. También está disponible la [transcripción en
-inglés]({{< relref "/apuntes/física-estadística/landi/landi-14" >}}).
 
 En el [capítulo
 13]({{< relref "/apuntes/física-estadística/13-ensamble-gran-canónico" >}})

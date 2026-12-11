@@ -6,7 +6,6 @@
 	{{- if and .IsSection (not .Params.semester) }}{{ $groups = $groups | append . }}{{ else }}{{ $direct = $direct | append . }}{{ end -}}
 {{- end -}}
 {{- with $direct }}{{ partial "docs/section-group.html" (dict "pages" .) }}{{ end -}}
-{{- /* A subsection with `cards: false` is reached from its parent's text and the sidebar, such as a translation's source. */ -}}
-{{- range where $groups "Params.cards" "!=" false -}}
+{{- range $groups -}}
 	{{ partial "docs/section-group.html" (dict "title" .Title "link" .RelPermalink "pages" (partial "docs/children.html" .)) }}
 {{- end -}}

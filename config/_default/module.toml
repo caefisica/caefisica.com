@@ -11,6 +11,11 @@ target = "assets"
 source = "static"
 target = "static"
 
+# The originals that chapters adapt; layouts/_partials/docs/transcript.html.
+[[mounts]]
+source = "transcripts"
+target = "assets/transcripts"
+
 [[mounts]]
 source = "layouts"
 target = "layouts"

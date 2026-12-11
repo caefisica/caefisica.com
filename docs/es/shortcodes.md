@@ -134,29 +134,3 @@ colores sigan el tema claro u oscuro. En el archivo usa las variables del sitio:
 | `src`     | Nombre del archivo. Si no existe, la compilación falla. |
 | `alt`     | Texto alternativo: describe lo que muestra el gráfico.  |
 | `caption` | Pie del gráfico, en texto simple.                       |
-
-## `transcripcion`
-
-Transcripción automática de apuntes manuscritos, mostrada fragmento por
-fragmento. Úsalo en un paquete de página (`content/…/landi-01/index.md`). El
-paquete contiene archivos `pXX-cYY.md` que escribe el bot de revisión de
-[review.rising.sh](https://review.rising.sh); no los edites a mano. El front
-matter de cada archivo da `status` (`machine`, `disputed`, `blurry` o
-`checked`), `page` y `reviewers`.
-
-```text
-{{< transcripcion >}}
-```
-
-Un fragmento sin revisar muestra su página, su estado y un enlace que lo abre en
-el sitio de revisión. Su texto no se procesa como Markdown: solo se dibujan sus
-fórmulas. Un fragmento `blurry` no muestra texto.
-
-El texto de un fragmento `checked` es Markdown sin HTML. Los fragmentos
-`checked` seguidos se leen como un solo texto, sin números de página ni
-revisores.
-
-Una fórmula que Typst no puede leer muestra su LaTeX. Un aviso al inicio dice
-borrador hasta que todos los fragmentos estén `checked`; entonces la página ya
-no muestra aviso. Sin archivos de fragmentos, la página dice que la
-transcripción aún no está publicada.

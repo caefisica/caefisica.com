@@ -121,6 +121,25 @@ The `blog`, `pregrado` and `default` archetypes create the page with
 `draft: true`; `offering`, with `draft: false`. `bun run dev` shows drafts; the
 site build (`bun run build`) does not publish them.
 
+## Chapters with an original
+
+A chapter that adapts another text has two views on one page: the chapter, and
+the original at `/original/` plus its address. Do not create a page for the
+original.
+
+1. Put the original in `transcripts/<source>/`, split into files `pXX-cYY.md`.
+2. Add `source: <source>` to the chapter's front matter.
+3. In the course's `_index.md`, cascade `outputs: ["html", "original"]` and the
+   `originalCredit` line that heads each original.
+4. State the author and the licence once, in the course's text.
+
+The review bot at [review.rising.sh](https://review.rising.sh) writes the files;
+do not edit them by hand. Each one's front matter gives `status` (`machine`,
+`disputed`, `blurry` or `checked`) and `page`. The text of a `checked` file is
+Markdown without HTML, and the `checked` files that follow each other read as
+one text. Any other file shows its page, its status and a link to the review
+site, with only its formulas processed; a `blurry` one shows no text.
+
 ## Text format
 
 Content is Markdown processed by goldmark. Unescaped HTML is on
