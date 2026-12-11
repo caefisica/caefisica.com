@@ -48,8 +48,9 @@ $\lambda$ se llama **parámetro de trabajo**. Esta es la definición microscópi
 
 $$
 \begin{aligned}
-\text{trabajo} \;=\; &\text{un agente externo cambia} \\
-&\text{el hamiltoniano del sistema}
+\text{trabajo} \;=\; &\text{un agente externo} \\
+&\text{cambia el hamiltoniano} \\
+&\text{del sistema}
 \end{aligned} \tag{1}
 $$
 
