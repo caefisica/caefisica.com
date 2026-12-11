@@ -1732,7 +1732,7 @@
   "closes": "",
   "place": "",
   "unit": "",
-  "degrees": "uclear e imágenes diagnósticas, principalmente equipos híbridos y mejoramiento del equipamiento existente. Disponer de recursos humanos formados y actualizados (médicos referentes, médicos nucleares, físicos médicos, radiofarmacéuticos hospitalarios, radiólogos, tecnólogos y enfermeras), en el uso y aprovechamiento de te cnologías complejas. Para este objetivo hay un primer desglose horizontal con",
+  "degrees": "uclear e imágenes diagnósticas, principalmente equipos híbridos y mejoramiento del equipamiento existente. Disponer de recursos humanos formados y actualizados (médicos referentes, médicos nucleares, físicos médicos, radiofarmacéuticos hospitalarios, radiólogos, tecnólogos y enfermeras), en el uso y aprovechamiento de tecnologías complejas. Para este objetivo hay un primer desglose horizontal con",
   "physics": true,
   "fields": [
    "Física médica"
@@ -1929,7 +1929,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 6200.0,
   "vacancies": null,
   "state": "",
   "url": "https://cdn.www.gob.pe/uploads/document/file/4908797/4.BASES%20CPM%20N%C2%B0017-P5-IPEN-PPR-PROD.pdf"
@@ -1949,7 +1949,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 6500.0,
   "vacancies": null,
   "state": "",
   "url": "https://cdn.www.gob.pe/uploads/document/file/4908796/3.BASES%20CPM%20N%C2%B0016-P6-IPEN-INCI-INDE.pdf"
@@ -2178,7 +2178,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 6500.0,
   "vacancies": null,
   "state": "",
   "url": "https://cdn.www.gob.pe/uploads/document/file/4908795/2.BASES%20CPM%20N%C2%B0015-P6-IPEN-DTEC-INDE.pdf"
@@ -2198,7 +2198,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 6500.0,
   "vacancies": null,
   "state": "",
   "url": "https://cdn.www.gob.pe/uploads/document/file/4908794/1.BASES%20CPMS%20N%C2%B0014-P6-IPEN-DTEC-INDE.pdf"
