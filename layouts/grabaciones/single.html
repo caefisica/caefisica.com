@@ -12,13 +12,15 @@ One talk of data/recordings.json, found by .Params.recording. A YouTube video, a
 	<h1>{{ .Title }}</h1>
 	{{- if eq $r.host "YouTube" }}
 		{{- $id := strings.TrimPrefix "yt-" $r.id }}
-		{{- .Store.Set "player" true }}
+		{{- /* A video whose uploader forbids embedding stays a link to YouTube. */ -}}
+		{{- $embed := ne $r.embed false }}
+		{{- if $embed }}{{ .Store.Set "player" true }}{{ end }}
 		<div class="player talk-player" data-host="youtube">
-			<a class="player-start" href="{{ $r.url }}" data-video="{{ $id }}">
+			<a class="player-start" href="{{ $r.url }}"{{ if $embed }} data-video="{{ $id }}"{{ end }}>
 				<img src="https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg" alt="" width="480" height="360"/>
 				<span class="player-label">
-					{{ partial "ui/icon.html" (dict "name" "play" "size" 20) }}
-					<span>Ver{{ with $r.minutes }} · {{ . }} min{{ end }}</span>
+					{{ partial "ui/icon.html" (dict "name" (cond $embed "play" "external") "size" 20) }}
+					<span>{{ cond $embed "Ver" "Ver en YouTube" }}{{ with $r.minutes }} · {{ . }} min{{ end }}</span>
 				</span>
 			</a>
 		</div>
