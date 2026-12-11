@@ -2,17 +2,6 @@
   "fetched": "2026-12-11",
   "series": [
     {
-      "id": "lafmat",
-      "name": "Seminario de la Red LAFMAT",
-      "organiser": "Red LAFMAT de investigadores en materiales",
-      "one": "charla",
-      "unit": "charlas",
-      "talks": 267,
-      "videos": 266,
-      "first": "2020",
-      "last": "2026"
-    },
-    {
       "id": "coloquio",
       "name": "Coloquio de Física de la PUCP",
       "organiser": "Sección Física de la PUCP",
@@ -21,6 +10,17 @@
       "talks": 279,
       "videos": 261,
       "first": "2011",
+      "last": "2026"
+    },
+    {
+      "id": "lafmat",
+      "name": "Seminario de la Red LAFMAT",
+      "organiser": "Red LAFMAT de investigadores en materiales",
+      "one": "charla",
+      "unit": "charlas",
+      "talks": 234,
+      "videos": 233,
+      "first": "2020",
       "last": "2026"
     },
     {
@@ -1180,22 +1180,6 @@
       "month": "2026-06"
     },
     {
-      "id": "yt-oSDoIdO8Y-A",
-      "series": "lafmat",
-      "date": "2026-06-07",
-      "minutes": 58,
-      "url": "https://www.youtube.com/watch?v=oSDoIdO8Y-A",
-      "host": "YouTube",
-      "title": "Pressure dependent nonrelativistic spin splitting in FeSb2 altermagnet",
-      "speakers": [
-        {
-          "name": "Dibya Prakash Rai",
-          "affiliation": "Mizoram University, India"
-        }
-      ],
-      "month": "2026-06"
-    },
-    {
       "id": "tps-2026-06-02",
       "series": "tps",
       "title": "Compact stars in f(R,T,L_m) gravity",
@@ -1554,22 +1538,6 @@
       "month": "2026-04"
     },
     {
-      "id": "yt-38x8e4QN8k4",
-      "series": "lafmat",
-      "date": "2026-04-12",
-      "minutes": 91,
-      "url": "https://www.youtube.com/watch?v=38x8e4QN8k4",
-      "host": "YouTube",
-      "title": "De la Ciencia Básica a la Aplicación: Diseño de Dispositivos Magnéticos para la Industria Aeroespacial",
-      "speakers": [
-        {
-          "name": "Eduardo Saavedra Díaz",
-          "affiliation": "Universidad de Santiago de Chile, Chile"
-        }
-      ],
-      "month": "2026-04"
-    },
-    {
       "id": "yt-0M2AyJo_TXw",
       "series": "lafmat",
       "date": "2026-04-11",
@@ -1601,22 +1569,6 @@
           "slug": "alexander-antonio-trigoso-sulca"
         }
       ]
-    },
-    {
-      "id": "yt-UwlnkAH9csI",
-      "series": "lafmat",
-      "date": "2026-04-05",
-      "minutes": 59,
-      "url": "https://www.youtube.com/watch?v=UwlnkAH9csI",
-      "host": "YouTube",
-      "title": "Estudio de la estabilidad de un par de skyrmion en un material antiferromagnético sintético",
-      "speakers": [
-        {
-          "name": "Juan Carlos Pina Velasquez",
-          "affiliation": "Universidade Federal de Pernambuco (UFPE), Brazil"
-        }
-      ],
-      "month": "2026-04"
     },
     {
       "id": "yt-0OJhSWgw8_0",
@@ -1796,22 +1748,6 @@
       "month": "2026-03"
     },
     {
-      "id": "yt-EFdnVxPHhbg",
-      "series": "lafmat",
-      "date": "2026-03-02",
-      "minutes": 113,
-      "url": "https://www.youtube.com/watch?v=EFdnVxPHhbg",
-      "host": "YouTube",
-      "title": "Óxido de cobalto para la oxidación de amoniaco",
-      "speakers": [
-        {
-          "name": "Bryan Lozano",
-          "affiliation": "Universidad de Santiago de Chile, Chile"
-        }
-      ],
-      "month": "2026-03"
-    },
-    {
       "id": "fb-photo-853207614410139",
       "series": "cftunt",
       "title": "Introducción a la Relatividad Especial",
@@ -1860,200 +1796,6 @@
       "month": "2026-02"
     },
     {
-      "id": "yt-4OiMI6HAk_U",
-      "series": "lafmat",
-      "date": "2026-02-24",
-      "minutes": 92,
-      "url": "https://www.youtube.com/watch?v=4OiMI6HAk_U",
-      "host": "YouTube",
-      "title": "From Structure Prediction to Combatting Heavy Metal Pollution",
-      "speakers": [
-        {
-          "name": "Neil L. Allan",
-          "affiliation": "University of Bristol, UK"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-3vwlnljb3qA",
-      "series": "lafmat",
-      "date": "2026-02-24",
-      "minutes": 110,
-      "url": "https://www.youtube.com/watch?v=3vwlnljb3qA",
-      "host": "YouTube",
-      "title": "Aplicaciones de la espectroscopia óptica en El Salvador",
-      "speakers": [
-        {
-          "name": "Carlos Rudamas",
-          "affiliation": "Universidad de El Salvador, El Salvador"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-8dUm3vQ2_98",
-      "series": "lafmat",
-      "date": "2026-02-24",
-      "minutes": 87,
-      "url": "https://www.youtube.com/watch?v=8dUm3vQ2_98",
-      "host": "YouTube",
-      "title": "Difusión en sistemas altamente porosos-Simulacion con caminantes aleatorios",
-      "speakers": [
-        {
-          "name": "Juan Primera Ferrer",
-          "affiliation": "Universidad Técnica de Manabí, Ecuador"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-0VRZSgVVLj0",
-      "series": "lafmat",
-      "date": "2026-02-24",
-      "minutes": 79,
-      "url": "https://www.youtube.com/watch?v=0VRZSgVVLj0",
-      "host": "YouTube",
-      "title": "Rational Design of Materials for Lithium and Post-Lithium Batteries via First Principles",
-      "speakers": [
-        {
-          "name": "Tomás Rojas",
-          "affiliation": "Universidad de Costa Rica (UCR), Costa Rica"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-y9ZoBiGVrlY",
-      "series": "lafmat",
-      "date": "2026-02-24",
-      "minutes": 102,
-      "url": "https://www.youtube.com/watch?v=y9ZoBiGVrlY",
-      "host": "YouTube",
-      "title": "The Inverse Faraday Effect as a Mechanism for Optical Control of Quantum States in Superconducting Rings",
-      "speakers": [
-        {
-          "name": "Mihail D Croitoru",
-          "affiliation": "University of Bordeaux, France"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-6zadeEVxVlo",
-      "series": "lafmat",
-      "date": "2026-02-24",
-      "minutes": 105,
-      "url": "https://www.youtube.com/watch?v=6zadeEVxVlo",
-      "host": "YouTube",
-      "title": "Acoplamiento entre fenómenos de transición de espín y rompimiento de simetría: ruta para la estabilización de propiedades ferroicas",
-      "speakers": [
-        {
-          "name": "Ricardo-Guillermo Torres Ramirez",
-          "affiliation": "University of Rennes, France"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-lVqJ7P6VxtY",
-      "series": "lafmat",
-      "date": "2026-02-23",
-      "minutes": 45,
-      "url": "https://www.youtube.com/watch?v=lVqJ7P6VxtY",
-      "host": "YouTube",
-      "title": "Quasi-static driving of Non-equilibriun steady states",
-      "speakers": [
-        {
-          "name": "Weyner E. Ccuiro Montalvo",
-          "affiliation": "Scuola Internazionale Superiore di Studi Avanzati, Trieste, Italia"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt--pJxS12JCKM",
-      "series": "lafmat",
-      "date": "2026-02-23",
-      "minutes": 97,
-      "url": "https://www.youtube.com/watch?v=-pJxS12JCKM",
-      "host": "YouTube",
-      "title": "Green synthesis of YBCO superconductor and metal oxide nanoparticles",
-      "speakers": [
-        {
-          "name": "Boya Palajonnala Narasaiah",
-          "affiliation": "Facultad de Ciencias Físicas, Universidad Nacional Mayor de San Marcos, Perú"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-62N0Wx3asrQ",
-      "series": "lafmat",
-      "date": "2026-02-23",
-      "minutes": 96,
-      "url": "https://www.youtube.com/watch?v=62N0Wx3asrQ",
-      "host": "YouTube",
-      "title": "Estructura electrónica y transición de fase semiconductora a ferromagnética del FeAs con red blenda de cinc",
-      "speakers": [
-        {
-          "name": "Cesar Cabrera Arista",
-          "affiliation": "Universidad Nacional del Callao, Perú",
-          "slug": "cesar-cabrera-arista"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-5zdhxR0gBAc",
-      "series": "lafmat",
-      "date": "2026-02-23",
-      "minutes": 48,
-      "url": "https://www.youtube.com/watch?v=5zdhxR0gBAc",
-      "host": "YouTube",
-      "title": "Technological Alloying Impact on Formation of Phase Composition of Al-Fe-Si-X Alloys",
-      "speakers": [
-        {
-          "name": "Violetta Andreyachshenko",
-          "affiliation": "Abylkas Saginov Karaganda Technical University, Kazakhstan"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-uJKyocxccHA",
-      "series": "lafmat",
-      "date": "2026-02-23",
-      "minutes": 88,
-      "url": "https://www.youtube.com/watch?v=uJKyocxccHA",
-      "host": "YouTube",
-      "title": "Interplay between charge orders and superconductivity in intermetallic compounds",
-      "speakers": [
-        {
-          "name": "Daniel Reyes Lopez",
-          "affiliation": "Instituto Militar de Ingeniería (IME), Rio de Janeiro, Brasil",
-          "slug": "daniel-lorenzo-reyes-lopez"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-nYn82itLIC8",
-      "series": "lafmat",
-      "date": "2026-02-22",
-      "minutes": 73,
-      "url": "https://www.youtube.com/watch?v=nYn82itLIC8",
-      "host": "YouTube",
-      "title": "Nanomagnetismo: diseñando imanes pequeños para futuras aplicaciones",
-      "speakers": [
-        {
-          "name": "Juan Escrig Murúa",
-          "affiliation": "Universidad de Santiago de Chile (USACH), Chile"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
       "id": "yt-yi8TPg3OakA",
       "series": "lafmat",
       "date": "2026-02-21",
@@ -2065,22 +1807,6 @@
         {
           "name": "Neil L. Allan",
           "affiliation": "University of Bristol, UK"
-        }
-      ],
-      "month": "2026-02"
-    },
-    {
-      "id": "yt-zDWciOeTJAE",
-      "series": "lafmat",
-      "date": "2026-02-21",
-      "minutes": 83,
-      "url": "https://www.youtube.com/watch?v=zDWciOeTJAE",
-      "host": "YouTube",
-      "title": "Quantum Materials at the Frontier of Ultrafast Science and Microelectronics Innovation",
-      "speakers": [
-        {
-          "name": "Etienne Janod",
-          "affiliation": "Nantes Université, Institut des Matériaux de Nantes Jean Rouxel (IMN), France"
         }
       ],
       "month": "2026-02"
@@ -2241,9 +1967,8 @@
       "series": "lafmat",
       "date": "2025-12-21",
       "minutes": 45,
-      "url": "https://www.youtube.com/watch?v=eVwC1bT888I",
+      "url": "https://www.youtube.com/watch?v=lVqJ7P6VxtY",
       "host": "YouTube",
-      "embed": false,
       "title": "Quasi-static driving of Non-equilibriun steady states",
       "speakers": [
         {
@@ -2258,9 +1983,8 @@
       "series": "lafmat",
       "date": "2025-12-14",
       "minutes": 97,
-      "url": "https://www.youtube.com/watch?v=7g3rlIPDqdk",
+      "url": "https://www.youtube.com/watch?v=-pJxS12JCKM",
       "host": "YouTube",
-      "embed": false,
       "title": "Green synthesis of YBCO superconductor and metal oxide nanoparticles",
       "speakers": [
         {
@@ -2275,9 +1999,8 @@
       "series": "lafmat",
       "date": "2025-12-07",
       "minutes": 48,
-      "url": "https://www.youtube.com/watch?v=O6oxLNJ-eko",
+      "url": "https://www.youtube.com/watch?v=5zdhxR0gBAc",
       "host": "YouTube",
-      "embed": false,
       "title": "Technological Alloying Impact on Formation of Phase Composition of Al-Fe-Si-X Alloys",
       "speakers": [
         {
@@ -2292,9 +2015,8 @@
       "series": "lafmat",
       "date": "2025-11-30",
       "minutes": 96,
-      "url": "https://www.youtube.com/watch?v=9AAvYPb45U8",
+      "url": "https://www.youtube.com/watch?v=62N0Wx3asrQ",
       "host": "YouTube",
-      "embed": false,
       "title": "Estructura electrónica y transición de fase semiconductora a ferromagnética del FeAs con red blenda de cinc",
       "speakers": [
         {
@@ -2341,9 +2063,8 @@
       "series": "lafmat",
       "date": "2025-11-23",
       "minutes": 88,
-      "url": "https://www.youtube.com/watch?v=LBd_nucNZ5s",
+      "url": "https://www.youtube.com/watch?v=uJKyocxccHA",
       "host": "YouTube",
-      "embed": false,
       "title": "Interplay between charge orders and superconductivity in intermetallic compounds",
       "speakers": [
         {
@@ -2374,9 +2095,8 @@
       "series": "lafmat",
       "date": "2025-11-16",
       "minutes": 73,
-      "url": "https://www.youtube.com/watch?v=OKeqL1bPQAU",
+      "url": "https://www.youtube.com/watch?v=nYn82itLIC8",
       "host": "YouTube",
-      "embed": false,
       "title": "Nanomagnetismo: diseñando imanes pequeños para futuras aplicaciones",
       "speakers": [
         {
@@ -2421,9 +2141,8 @@
       "series": "lafmat",
       "date": "2025-11-09",
       "minutes": 83,
-      "url": "https://www.youtube.com/watch?v=8PRbuT-81Xk",
+      "url": "https://www.youtube.com/watch?v=zDWciOeTJAE",
       "host": "YouTube",
-      "embed": false,
       "title": "Quantum Materials at the Frontier of Ultrafast Science and Microelectronics Innovation",
       "speakers": [
         {
@@ -2480,9 +2199,9 @@
       "month": "2025-10"
     },
     {
-      "id": "yt-1NMrPR1pgCY",
+      "id": "yt-U6LJLyLiWY0",
       "series": "lafmat",
-      "date": "2025-10-27",
+      "date": "2025-10-26",
       "minutes": 81,
       "url": "https://www.youtube.com/watch?v=1NMrPR1pgCY",
       "host": "YouTube",
@@ -2492,136 +2211,6 @@
           "name": "Marlon Valerio Cuadros",
           "affiliation": "Universidade Estadual de Maringá, Brasil",
           "slug": "marlon-ivan-valerio-cuadros"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-U6LJLyLiWY0",
-      "series": "lafmat",
-      "date": "2025-10-26",
-      "minutes": 81,
-      "url": "https://www.youtube.com/watch?v=U6LJLyLiWY0",
-      "host": "YouTube",
-      "embed": false,
-      "title": "Structural, magnetic and photocatalytic properties of Ni1-xFexO nanoparticles synthesized by a freeze-drying process",
-      "speakers": [
-        {
-          "name": "Marlon Valerio Cuadros",
-          "affiliation": "Universidade Estadual de Maringá, Brasil",
-          "slug": "marlon-ivan-valerio-cuadros"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-OtvXDnPigww",
-      "series": "lafmat",
-      "date": "2025-10-26",
-      "minutes": 93,
-      "url": "https://www.youtube.com/watch?v=OtvXDnPigww",
-      "host": "YouTube",
-      "title": "Introducción al Smoothed Particle Magnetohidrodynamics",
-      "speakers": [
-        {
-          "name": "Federico Andres Stasyszyn",
-          "affiliation": "Universidad Nacional de Córdoba, CONICET, Argentina"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-ixdUSuG04H8",
-      "series": "lafmat",
-      "date": "2025-10-26",
-      "minutes": 74,
-      "url": "https://www.youtube.com/watch?v=ixdUSuG04H8",
-      "host": "YouTube",
-      "title": "Curvature Effects on Magnetic Domain Wall Properties in Bent Nanowires",
-      "speakers": [
-        {
-          "name": "Vagson L. de Carvalho Santos",
-          "affiliation": "Universidade Federal de Viçosa, Brasil"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-hqZ4EuSj35c",
-      "series": "lafmat",
-      "date": "2025-10-26",
-      "minutes": 70,
-      "url": "https://www.youtube.com/watch?v=hqZ4EuSj35c",
-      "host": "YouTube",
-      "title": "Más allá de la simetría translacional: Aislantes topológicos fuertemente trastornos y amorfos",
-      "speakers": [
-        {
-          "name": "Caio Henrique Lewenkopf",
-          "affiliation": "Universidad Federal de Río de Janeiro, Brasil"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-KQHwzCiWElg",
-      "series": "lafmat",
-      "date": "2025-10-26",
-      "minutes": 85,
-      "url": "https://www.youtube.com/watch?v=KQHwzCiWElg",
-      "host": "YouTube",
-      "title": "Explicación del crecimiento de cúmulos metálicos protegidos mediante tetraedros y octaedros",
-      "speakers": [
-        {
-          "name": "Alfredo Tlahuice Flores",
-          "affiliation": "Universidad Autónoma de Nuevo León, San Nicolás de los Garza, Nuevo León, México"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-qwMM6z6Zdj8",
-      "series": "lafmat",
-      "date": "2025-10-26",
-      "minutes": 95,
-      "url": "https://www.youtube.com/watch?v=qwMM6z6Zdj8",
-      "host": "YouTube",
-      "title": "Síntesis de zeolitas a partir de materias primas de bajo costo",
-      "speakers": [
-        {
-          "name": "Edgar V. Cárdenas-Tapia",
-          "affiliation": "Universidad Mayor de San Andrés, La Paz, Bolivia"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-j5FzJiHFr_c",
-      "series": "lafmat",
-      "date": "2025-10-25",
-      "minutes": 98,
-      "url": "https://www.youtube.com/watch?v=j5FzJiHFr_c",
-      "host": "YouTube",
-      "title": "Magnetic Refrigeration: from fundamental phase transition kinetics to harnessing the rotational magnetocaloric effect",
-      "speakers": [
-        {
-          "name": "João Filipe Horta Belo",
-          "affiliation": "Universidade do Porto, Portugal"
-        }
-      ],
-      "month": "2025-10"
-    },
-    {
-      "id": "yt-K3Ce3k-9Jcs",
-      "series": "lafmat",
-      "date": "2025-10-25",
-      "minutes": 64,
-      "url": "https://www.youtube.com/watch?v=K3Ce3k-9Jcs",
-      "host": "YouTube",
-      "title": "Multiband materials with a quasi-1D band as robust high temperature superconductors",
-      "speakers": [
-        {
-          "name": "Tiago Saraiva",
-          "affiliation": "Moscow Institute of Electronics and Mathematics - HSE, Rusia"
         }
       ],
       "month": "2025-10"
@@ -2691,9 +2280,8 @@
       "series": "lafmat",
       "date": "2025-10-19",
       "minutes": 93,
-      "url": "https://www.youtube.com/watch?v=blc2IpYOqmE",
+      "url": "https://www.youtube.com/watch?v=OtvXDnPigww",
       "host": "YouTube",
-      "embed": false,
       "title": "Introducción al Smoothed Particle Magnetohidrodynamics",
       "speakers": [
         {
@@ -2739,9 +2327,8 @@
       "series": "lafmat",
       "date": "2025-10-12",
       "minutes": 74,
-      "url": "https://www.youtube.com/watch?v=uvbOqj1A2po",
+      "url": "https://www.youtube.com/watch?v=ixdUSuG04H8",
       "host": "YouTube",
-      "embed": false,
       "title": "Curvature Effects on Magnetic Domain Wall Properties in Bent Nanowires",
       "speakers": [
         {
@@ -2756,9 +2343,8 @@
       "series": "lafmat",
       "date": "2025-10-05",
       "minutes": 70,
-      "url": "https://www.youtube.com/watch?v=W2gJGE2-WGY",
+      "url": "https://www.youtube.com/watch?v=hqZ4EuSj35c",
       "host": "YouTube",
-      "embed": false,
       "title": "Más allá de la simetría translacional: Aislantes topológicos fuertemente trastornos y amorfos",
       "speakers": [
         {
@@ -2789,9 +2375,8 @@
       "series": "lafmat",
       "date": "2025-09-28",
       "minutes": 95,
-      "url": "https://www.youtube.com/watch?v=FcdJXNZG7bg",
+      "url": "https://www.youtube.com/watch?v=qwMM6z6Zdj8",
       "host": "YouTube",
-      "embed": false,
       "title": "Síntesis de zeolitas a partir de materias primas de bajo costo",
       "speakers": [
         {
@@ -2806,9 +2391,8 @@
       "series": "lafmat",
       "date": "2025-09-21",
       "minutes": 98,
-      "url": "https://www.youtube.com/watch?v=eqa4Fh0YJQ4",
+      "url": "https://www.youtube.com/watch?v=j5FzJiHFr_c",
       "host": "YouTube",
-      "embed": false,
       "title": "Magnetic Refrigeration: from fundamental phase transition kinetics to harnessing the rotational magnetocaloric effect",
       "speakers": [
         {
@@ -2823,9 +2407,8 @@
       "series": "lafmat",
       "date": "2025-09-14",
       "minutes": 85,
-      "url": "https://www.youtube.com/watch?v=eJbyJiooBfE",
+      "url": "https://www.youtube.com/watch?v=KQHwzCiWElg",
       "host": "YouTube",
-      "embed": false,
       "title": "Explicación del crecimiento de cúmulos metálicos protegidos mediante tetraedros y octaedros",
       "speakers": [
         {
@@ -2840,9 +2423,8 @@
       "series": "lafmat",
       "date": "2025-09-07",
       "minutes": 64,
-      "url": "https://www.youtube.com/watch?v=2ogJwDy6rrw",
+      "url": "https://www.youtube.com/watch?v=K3Ce3k-9Jcs",
       "host": "YouTube",
-      "embed": false,
       "title": "Multiband materials with a quasi-1D band as robust high temperature superconductors",
       "speakers": [
         {
@@ -2850,121 +2432,6 @@
           "affiliation": "Moscow Institute of Electronics and Mathematics - HSE, Rusia"
         }
       ],
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-x5uTXnHypNM",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 113,
-      "url": "https://www.youtube.com/watch?v=x5uTXnHypNM",
-      "host": "YouTube",
-      "title": "When the lattice distorts and the electrons resist: topological Peierls instabilities and their relevance for PtBi2",
-      "speakers": [
-        {
-          "name": "Jorge Facio",
-          "affiliation": "Centro Atómico Bariloche, Instituto Balseiro, Argentina"
-        }
-      ],
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-I3z03QuE3_Y",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 94,
-      "url": "https://www.youtube.com/watch?v=I3z03QuE3_Y",
-      "host": "YouTube",
-      "title": "¿Cómo se determina el carácter \"nano\" de los Nanomateriales por Difracción de Rayos X de Polvos?",
-      "speakers": [
-        {
-          "name": "José Miguel Delgado Q",
-          "affiliation": "Facultad de Ciencias, Universidad de Los Andes, Mérida 5101, Venezuela"
-        }
-      ],
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-8zxIBzE5zNU",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 105,
-      "url": "https://www.youtube.com/watch?v=8zxIBzE5zNU",
-      "host": "YouTube",
-      "title": "Síntesis por combustión en solución de óxidos cerámicos",
-      "speakers": [
-        {
-          "name": "Alex Lopera",
-          "affiliation": "Universidad Nacional de Colombia, Medellín, Colombia"
-        }
-      ],
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-I7Pj_je0Qh0",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 88,
-      "url": "https://www.youtube.com/watch?v=I7Pj_je0Qh0",
-      "host": "YouTube",
-      "title": "Propiedades estructurales, electrónicas, magnéticas y topológicas de la familia de materiales magnéticos M(Bi1-xSbx)2Te4",
-      "speakers": [
-        {
-          "name": "Diego Andrés León",
-          "affiliation": "Universidad Nacional de Colombia"
-        }
-      ],
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-ufAWC8qqscQ",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 92,
-      "url": "https://www.youtube.com/watch?v=ufAWC8qqscQ",
-      "host": "YouTube",
-      "title": "Ressonâncias de elétrons itinerantes e localizados: Estudos por EPR em compostos metálicos e semicondutores diluídos",
-      "speakers": [
-        {
-          "name": "Michael Cabrera Baez",
-          "affiliation": "Universidade Federal de Pernambuco, Brasil"
-        }
-      ],
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-umXfgc_pMdc",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 62,
-      "url": "https://www.youtube.com/watch?v=umXfgc_pMdc",
-      "host": "YouTube",
-      "title": "Magnetoelectric Coupling of Terbium Tantalate (TbTaO₄)",
-      "speakers": [
-        {
-          "name": "Kunduz Turekhanova",
-          "affiliation": "Al-Farabi Kazakh National University, Kazajistán"
-        }
-      ],
-      "invitation": "https://www.facebook.com/photo/?fbid=1174655961345246&set=a.463310019146514",
-      "month": "2025-09"
-    },
-    {
-      "id": "yt-QSLhc0mXbNg",
-      "series": "lafmat",
-      "date": "2025-09-01",
-      "minutes": 76,
-      "url": "https://www.youtube.com/watch?v=QSLhc0mXbNg",
-      "host": "YouTube",
-      "title": "Estudio teórico-experimental de hidroxiapatita obtenida de fuentes naturales",
-      "speakers": [
-        {
-          "name": "José Alberto Castañeda",
-          "affiliation": "Facultad de Ciencias Físicas, Universidad Nacional Mayor de San Marcos, Perú",
-          "slug": "jose-alberto-castaneda-via"
-        }
-      ],
-      "invitation": "https://www.facebook.com/photo/?fbid=1169797038497805&set=a.463310019146514",
       "month": "2025-09"
     },
     {
@@ -2982,24 +2449,6 @@
           "affiliation": "Centro Atómico Bariloche, Instituto Balseiro, Argentina"
         }
       ],
-      "month": "2025-08"
-    },
-    {
-      "id": "yt-fe6fl2qBchM",
-      "series": "lafmat",
-      "date": "2025-08-31",
-      "minutes": 69,
-      "url": "https://www.youtube.com/watch?v=fe6fl2qBchM",
-      "host": "YouTube",
-      "title": "Simulación cuántica y metrología cuántica con átomos de estroncio en cavidades ópticas",
-      "speakers": [
-        {
-          "name": "Diego Barberena",
-          "affiliation": "Cavendish Laboratory, Department of Physics, University of Cambridge, UK",
-          "slug": "diego-eduardo-barberena-helfer"
-        }
-      ],
-      "invitation": "https://www.facebook.com/photo/?fbid=1164851532325689&set=a.463310019146514",
       "month": "2025-08"
     },
     {
@@ -3024,9 +2473,8 @@
       "series": "lafmat",
       "date": "2025-08-17",
       "minutes": 105,
-      "url": "https://www.youtube.com/watch?v=BpNaloDaNBE",
+      "url": "https://www.youtube.com/watch?v=8zxIBzE5zNU",
       "host": "YouTube",
-      "embed": false,
       "title": "Síntesis por combustión en solución de óxidos cerámicos",
       "speakers": [
         {
@@ -3041,9 +2489,8 @@
       "series": "lafmat",
       "date": "2025-08-10",
       "minutes": 88,
-      "url": "https://www.youtube.com/watch?v=K-mQs1oJGrI",
+      "url": "https://www.youtube.com/watch?v=I7Pj_je0Qh0",
       "host": "YouTube",
-      "embed": false,
       "title": "Propiedades estructurales, electrónicas, magnéticas y topológicas de la familia de materiales magnéticos M(Bi1-xSbx)2Te4",
       "speakers": [
         {
@@ -3058,9 +2505,8 @@
       "series": "lafmat",
       "date": "2025-08-03",
       "minutes": 92,
-      "url": "https://www.youtube.com/watch?v=GfXyF3bIyOE",
+      "url": "https://www.youtube.com/watch?v=ufAWC8qqscQ",
       "host": "YouTube",
-      "embed": false,
       "title": "Ressonâncias de elétrons itinerantes e localizados: Estudos por EPR em compostos metálicos e semicondutores diluídos",
       "speakers": [
         {
@@ -3075,9 +2521,8 @@
       "series": "lafmat",
       "date": "2025-07-27",
       "minutes": 62,
-      "url": "https://www.youtube.com/watch?v=fxtOlyTEQe0",
+      "url": "https://www.youtube.com/watch?v=umXfgc_pMdc",
       "host": "YouTube",
-      "embed": false,
       "title": "Magnetoelectric Coupling of Terbium Tantalate (TbTaO₄)",
       "speakers": [
         {
@@ -3093,9 +2538,8 @@
       "series": "lafmat",
       "date": "2025-07-20",
       "minutes": 76,
-      "url": "https://www.youtube.com/watch?v=3liurVFgSns",
+      "url": "https://www.youtube.com/watch?v=QSLhc0mXbNg",
       "host": "YouTube",
-      "embed": false,
       "title": "Estudio teórico-experimental de hidroxiapatita obtenida de fuentes naturales",
       "speakers": [
         {
@@ -3112,9 +2556,8 @@
       "series": "lafmat",
       "date": "2025-07-13",
       "minutes": 69,
-      "url": "https://www.youtube.com/watch?v=n98ARXRVCWw",
+      "url": "https://www.youtube.com/watch?v=fe6fl2qBchM",
       "host": "YouTube",
-      "embed": false,
       "title": "Simulación cuántica y metrología cuántica con átomos de estroncio en cavidades ópticas",
       "speakers": [
         {
