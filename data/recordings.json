@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "series": [
     {
       "id": "lafmat",
@@ -195,8 +195,12 @@
       "minutes": 89,
       "url": "https://www.youtube.com/watch?v=WBG6xbuEq_U",
       "host": "YouTube",
-      "title": "Quasilocal Renormalization and Conserved Charges in Magnetized Spacetimes-Alessandro Huaman",
-      "speakers": [],
+      "title": "Quasilocal Renormalization and Conserved Charges in Magnetized Spacetimes",
+      "speakers": [
+        {
+          "name": "Alessandro Huaman"
+        }
+      ],
       "month": "2026-12"
     },
     {
