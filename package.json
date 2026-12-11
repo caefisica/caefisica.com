@@ -19,7 +19,8 @@
     "deps": "bun install --frozen-lockfile",
     "math": "bun scripts/math.ts",
     "math:watch": "bun scripts/math.ts --watch",
-    "check": "bun run --sequential --no-exit-on-error lint typecheck build csp views",
+    "check": "bun run --sequential --no-exit-on-error lint typecheck test build csp views",
+    "test": "uvx --with pypdf python -I harvest/opportunities/test_common.py",
     "csp": "bun scripts/csp.ts",
     "views": "bun scripts/views.ts",
     "fix": "bun run deps && gotmplfmt -w layouts data && oxfmt . && markdownlint-cli2 --fix '**/*.md' '!node_modules/**'",
@@ -36,6 +37,7 @@
     "playlists": "bun scripts/playlists.ts",
     "searches": "bun scripts/searches.ts",
     "landmask": "bun scripts/landmask.ts",
+    "harvest": "uvx --with pypdf python -I harvest/opportunities/run.py",
     "links": "lychee 'content/**/*.md'",
     "clean": "shx rm -rf public resources node_modules"
   },
