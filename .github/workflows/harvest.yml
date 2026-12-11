@@ -1,0 +1,96 @@
+name: harvest
+
+# Recolecta las convocatorias (docs/es/oportunidades.md) y las publica con un
+# pull request que se fusiona solo cuando pasan las verificaciones.
+on:
+  workflow_dispatch:
+  # Dos horas antes de la publicación diaria de ci.yml.
+  schedule:
+    - cron: "0 10 * * *"
+
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    # run.py stops every source at five hours; the rest is for the checks.
+    timeout-minutes: 350
+    permissions:
+      actions: write
+      contents: write
+      id-token: write
+      pull-requests: write
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+
+      # SENAMHI, ITP and INAIGEM refuse addresses outside Peru. The runner
+      # joins the tailnet as tag:ci-harvest, whose only grant is the HTTP
+      # proxy on a machine in Lima. The credential trusts GitHub's OIDC token
+      # for this repository's master branch, so no secret key exists.
+      - name: Join the tailnet
+        uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          audience: ${{ secrets.TS_AUDIENCE }}
+          tags: tag:ci-harvest
+          ping: 100.118.135.119
+
+      # Fetched pages and bases PDFs, so a day's run downloads only what is new.
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/caefisica/opportunities
+          key: opportunities-${{ github.run_id }}
+          restore-keys: opportunities-
+
+      # A failed source keeps its previous archive; the others still publish,
+      # and the last step fails the run so GitHub sends a mail.
+      - name: Harvest
+        id: harvest
+        continue-on-error: true
+        env:
+          OPP_PROXY: http://100.118.135.119:8888
+        run: bun run harvest
+
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always()
+        with:
+          path: ~/.cache/caefisica/opportunities
+          key: opportunities-${{ github.run_id }}
+
+      - run: bun run check
+
+      # A merge made with this token does not start ci.yml, so the step starts
+      # the deploy itself.
+      - name: Merge the harvest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: harvest/opportunities-${{ github.run_id }}
+        run: |
+          if [ -z "$(git status --porcelain -- harvest/opportunities data/opportunities.json)" ]; then
+            echo "No call changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add -- harvest/opportunities data/opportunities.json
+          git commit -m "oportunidades: harvest the job calls"
+          git push origin "$BRANCH"
+          gh pr create --head "$BRANCH" --title "oportunidades: harvest the job calls" \
+            --body "Daily harvest from run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
+          gh pr merge "$BRANCH" --squash --delete-branch
+          gh workflow run ci.yml --ref master
+
+      - name: Fail on a failed source
+        if: steps.harvest.outcome == 'failure'
+        run: |
+          echo "::error::A source failed; see the Harvest step."
+          exit 1
