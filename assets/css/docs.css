@@ -2500,12 +2500,15 @@
 
   .player-label {
     position: absolute;
-    inset: auto 1rem 1rem;
+    inset: auto auto 0.75rem 0.75rem;
     display: flex;
     align-items: center;
     gap: 0.625rem;
+    padding: 0.25rem 1rem 0.25rem 0.25rem;
+    border-radius: 2rem;
+    /* Thumbnails carry their own lettering, so the label brings its own ground. */
+    background: #000c;
     font-weight: 500;
-    text-shadow: 0 1px 2px #0008;
 
     & svg {
       flex: none;
