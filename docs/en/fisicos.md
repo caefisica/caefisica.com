@@ -107,6 +107,7 @@ area, from the topics of their publications, and the output (`works_count` and
 | `works`     | Their current posts.                                                                                                                                                                                                                                               |
 | `jobs`      | All their posts, for the profile's trajectory.                                                                                                                                                                                                                     |
 | `path`      | Their route: each stop with its institution and what they did there.                                                                                                                                                                                               |
+| `visits`    | Their research stays (`kind` `visit`) and schools (`school`), with institution, title, years and `program` when a programme in `programs` holds it.                                                                                                                |
 | `area`      | The area according to OpenAlex, or null with few indexed publications.                                                                                                                                                                                             |
 | `fields`    | Optional: the fields named in their LinkedIn "About".                                                                                                                                                                                                              |
 | `orcid`     | Their ORCID, or null without one.                                                                                                                                                                                                                                  |
@@ -127,13 +128,22 @@ an entry without a year follows the previous one. Someone who returns to an
 institution passes through it again in the route. A post enters only if its
 institution has a row in `places`: universities, research centres,
 observatories, hospitals and technical state agencies. Companies, schools,
-ministries and banks stay in the profile's trajectory, not in the route. The
-list by institution separates those who work there today ("Trabajan") from those
-who worked there before ("Trabajaron").
+ministries and banks stay in the profile's trajectory, not in the route. A
+research stay at an institution in `places` is a stop too; a school is not,
+since its row names who organised it, not where it met. The list by institution
+separates those who work there today ("Trabajan") from those who worked there
+before ("Trabajaron").
 
-The profile's trajectory sorts the degrees and posts of `studied` and `jobs` by
-their first year and groups consecutive entries at one institution under it. An
-article with `timeline` replaces it with its cited list.
+The profile's trajectory sorts the degrees, posts, stays and schools of
+`studied`, `jobs` and `visits` by their first year and groups consecutive
+entries at one institution under it. An entry with `program` links the
+programme's page. An article with `timeline` replaces it with its cited list.
+
+`programs` lists the schools and stay programmes that at least two people went
+to: `id`, `name`, the organising `place`, `about`, `links` on how to apply, and
+`members`, one per stay or school, with `slug`, `year`, `kind` and `title`.
+`content/programas/_content.gotmpl` creates a page per programme at
+`/programas/<id>/`.
 
 When an institution is chosen, the globe draws the route of each person who
 studied or worked there. A name in that list, or the address

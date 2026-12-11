@@ -117,6 +117,7 @@ tienen ubicación). `people` lista a cada persona con:
 | `works`     | Sus puestos actuales.                                                                                                                                                                                                                                                                 |
 | `jobs`      | Todos sus puestos, para la trayectoria del perfil.                                                                                                                                                                                                                                    |
 | `path`      | Su ruta: cada parada con su institución y lo que hizo ahí.                                                                                                                                                                                                                            |
+| `visits`    | Sus estancias de investigación (`kind` `visit`) y escuelas (`school`), con institución, título, años y `program` cuando las reúne un programa de `programs`.                                                                                                                          |
 | `area`      | El área según OpenAlex, o nulo con pocas publicaciones indexadas.                                                                                                                                                                                                                     |
 | `fields`    | Opcional: los campos que nombra su «Acerca de» de LinkedIn.                                                                                                                                                                                                                           |
 | `orcid`     | Su ORCID, o nulo sin ORCID.                                                                                                                                                                                                                                                           |
@@ -137,13 +138,22 @@ entrada sin año sigue a la anterior. Quien vuelve a una institución vuelve a
 pasar por ella en la ruta. Un puesto entra solo si su institución tiene fila en
 `places`: universidades, centros de investigación, observatorios, hospitales y
 organismos técnicos del Estado. Las empresas, los colegios, los ministerios y
-los bancos quedan en la trayectoria del perfil, no en la ruta. La lista por
+los bancos quedan en la trayectoria del perfil, no en la ruta. Una estancia de
+investigación en una institución de `places` también es parada; una escuela no,
+porque su fila nombra a quien la organizó, no dónde se dictó. La lista por
 institución separa a quienes trabajan ahí hoy («Trabajan») de quienes trabajaron
 antes («Trabajaron»).
 
-La trayectoria del perfil ordena los grados y los puestos de `studied` y `jobs`
-por su primer año y junta bajo una institución las entradas seguidas que pasan
-ahí. Un artículo con `timeline` la reemplaza por su lista citada.
+La trayectoria del perfil ordena los grados, puestos, estancias y escuelas de
+`studied`, `jobs` y `visits` por su primer año y junta bajo una institución las
+entradas seguidas que pasan ahí. Una entrada con `program` enlaza la página del
+programa. Un artículo con `timeline` la reemplaza por su lista citada.
+
+`programs` lista las escuelas y los programas de estancias a los que fueron al
+menos dos personas: `id`, `name`, la institución que organiza (`place`),
+`about`, `links` para postular y `members`, uno por estancia o escuela, con
+`slug`, `year`, `kind` y `title`. `content/programas/_content.gotmpl` crea una
+página por programa en `/programas/<id>/`.
 
 Al elegir una institución, el globo traza la ruta de cada persona que estudió o
 trabajó ahí. Un nombre de esa lista, o la dirección `/fisicos/#ruta-<slug>`,

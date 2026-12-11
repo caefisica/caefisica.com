@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{- $data := hugo.Data.physicists -}}
+{{- $p := index (where $data.programs "id" .Params.program) 0 -}}
+{{- $place := index (where $data.places "id" $p.place) 0 -}}
+{{- $who := slice -}}
+{{- range $p.members }}{{ $who = $who | append .slug }}{{ end -}}
+{{- $n := len ($who | uniq) -}}
+{{- /* A member with no year sorts last. */ -}}
+{{- $members := slice -}}
+{{- range $p.members }}{{ $members = $members | append (merge . (dict "at" (.year | default 0))) }}{{ end -}}
+<article class="story py-page">
+	{{ partial "article/breadcrumbs.html" . }}
+	<h1>{{ .Title }}</h1>
+	<div class="story-rule" aria-hidden="true"></div>
+	<div class="story-body">
+		<div class="story-lead">
+			<p class="story-intro">{{ $p.about }} Fueron {{ $n }} personas del mapa de físicos.</p>
+			<dl class="story-info">
+				{{- with $place }}
+					<div>
+						<dt>Organiza</dt>
+						<dd><a href="{{ (site.GetPage (printf "/organizaciones/%s" .id)).RelPermalink }}">{{ .name }}</a></dd>
+					</div>
+				{{- end }}
+				{{- with $p.links }}
+					<div>
+						<dt>Cómo postular</dt>
+						<dd>
+							{{- range $i, $l := . -}}
+								{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>
+							{{- end -}}
+						</dd>
+					</div>
+				{{- end }}
+			</dl>
+		</div>
+		<h2 id="personas">Quiénes fueron <span class="count">{{ $n }}</span></h2>
+		<ul class="rows">
+			{{- range sort $members "at" "desc" }}
+				{{- $person := index (where $data.people "slug" .slug) 0 }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ (site.GetPage (printf "/personas/%s" .slug)).RelPermalink }}">{{ $person.name }}</a>
+						<p>{{ cond (eq .kind "visit") "Estancia" "Escuela" }}: {{ .title }}</p>
+					</div>
+					{{- with .year }}<span class="row-meta">{{ . }}</span>{{ end }}
+				</li>
+			{{- end }}
+		</ul>
+		<p class="person-note text-muted">
+			Las escuelas y estancias vienen de lo que cada persona anota en CTI Vitae y ORCID. Si fuiste y no apareces, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+		</p>
+		{{ partial "article/page-footer.html" . }}
+	</div>
+</article>
+{{ end }}

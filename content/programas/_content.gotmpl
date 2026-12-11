@@ -1,0 +1,14 @@
+{{- /*
+One page per programme in `programs` of data/physicists.json, at its id: what it offers, how to apply and who from the physicists map went, by year. docs/en/fisicos.md says when a programme enters.
+*/ -}}
+{{- $data := hugo.Data.physicists -}}
+{{- range $data.programs -}}
+	{{- $.AddPage (dict
+		"path" .id
+		"title" .name
+		"description" (printf "Qué es %s, cómo postular y quiénes del Perú fueron." .name)
+		"params" (dict "program" .id)
+		"dates" (dict "lastmod" (time.AsTime $data.fetched))
+		"content" (dict "mediaType" "text/markdown" "value" "")
+	) -}}
+{{- end -}}
