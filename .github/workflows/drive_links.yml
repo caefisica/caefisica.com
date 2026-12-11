@@ -1,0 +1,38 @@
+name: drive links
+
+# A Drive file can turn private or vanish with no change in this repository,
+# so the check runs daily as well as on the files that hold the links.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "content/**"
+      - "config/**"
+      - "data/playlists/**"
+      - scripts/drive.ts
+  push:
+    branches: [master]
+    paths:
+      - "content/**"
+      - "config/**"
+      - "data/playlists/**"
+      - scripts/drive.ts
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  check-drive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+
+      - run: bun run drive

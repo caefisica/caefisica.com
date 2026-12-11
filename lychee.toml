@@ -11,6 +11,10 @@ max_retries = 2
 accept = ["100..=103", "200..=299", "401", "403", "429"]
 
 exclude = [
+  # Accepting 401 above would pass a Drive file that turned private.
+  # scripts/drive.ts checks those links without a login.
+  '^https://drive\.google\.com/',
+
   # Sci-Hub domains are often blocked.
   '^https://sci-hub\.(se|st|ru)/',
 

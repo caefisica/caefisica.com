@@ -39,6 +39,7 @@
     "landmask": "bun scripts/landmask.ts",
     "harvest": "uvx --with pypdf python -I harvest/opportunities/run.py",
     "links": "lychee 'content/**/*.md'",
+    "drive": "bun scripts/drive.ts",
     "clean": "shx rm -rf public resources node_modules"
   },
   "dependencies": {

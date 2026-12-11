@@ -1,0 +1,73 @@
+// Fails when a Drive file or folder the site links stops being public. A
+// visitor has no Google login, so the check sends none and follows no
+// redirect: Drive answers 200 for a public item, 401 (file) or 302 to the
+// login page (folder) for a private one, and 404 for a deleted one. Only 200
+// passes. lychee skips drive.google.com, so this script owns those links.
+import { Glob } from "bun";
+
+const TEXT = ["content/**/*.{md,yaml}", "config/**/*.toml"];
+const PLAYLISTS = "data/playlists/*.json";
+const LINK =
+  /https:\/\/drive\.google\.com\/(?:file\/d|drive\/(?:u\/\d+\/)?folders)\/([\w-]+)/g;
+const CONCURRENCY = 8;
+const ATTEMPTS = 4;
+
+// Drive id → the URL a visitor opens and the first file that links it.
+const links = new Map<string, { url: string; source: string }>();
+
+function add(id: string, url: string, source: string) {
+  if (!links.has(id)) links.set(id, { url, source });
+}
+
+for (const pattern of TEXT) {
+  for await (const file of new Glob(pattern).scan(".")) {
+    const text = await Bun.file(file).text();
+    for (const match of text.matchAll(LINK)) {
+      const id = match[1]!;
+      const url = match[0].includes("/folders/")
+        ? `https://drive.google.com/drive/folders/${id}`
+        : `https://drive.google.com/file/d/${id}/view`;
+      add(id, url, file);
+    }
+  }
+}
+
+// Lessons of a Drive playlist play from layouts/_partials/videos/lesson-url.html.
+for await (const file of new Glob(PLAYLISTS).scan(".")) {
+  const data = await Bun.file(file).json();
+  if (data.host !== "drive") continue;
+  for (const lesson of data.lessons as { id: string }[]) {
+    add(lesson.id, `https://drive.google.com/file/d/${lesson.id}/view`, file);
+  }
+}
+
+async function status(url: string): Promise<number> {
+  for (let attempt = 1; ; attempt++) {
+    const response = await fetch(url, { method: "HEAD", redirect: "manual" });
+    const retry = response.status === 429 || response.status >= 500;
+    if (!retry || attempt === ATTEMPTS) return response.status;
+    await Bun.sleep(2 ** attempt * 1000);
+  }
+}
+
+const queue = [...links.values()];
+const dead: { url: string; source: string; status: number }[] = [];
+await Promise.all(
+  Array.from({ length: CONCURRENCY }, async () => {
+    for (let link = queue.pop(); link; link = queue.pop()) {
+      const code = await status(link.url);
+      if (code !== 200) dead.push({ ...link, status: code });
+    }
+  }),
+);
+
+for (const { status, url, source } of dead.sort((a, b) =>
+  a.source.localeCompare(b.source),
+)) {
+  console.error(`${status} ${url} (${source})`);
+}
+if (dead.length) {
+  console.error(`${dead.length} of ${links.size} Drive links are not public.`);
+  process.exit(1);
+}
+console.log(`All ${links.size} Drive links are public.`);
