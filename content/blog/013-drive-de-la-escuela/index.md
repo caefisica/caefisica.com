@@ -112,7 +112,7 @@ estudiantes. Es por esto que se propuso en la agenda de la siguiente Asamblea
 General de Estudiantes y el 14 de abril de 2024, se aprobó por mayoría que las
 copias de seguridad de los Drives de cada base se organicen bajo una unidad
 compartida del @caefisica
-[[5](https://docs.google.com/document/d/1-atzGr-NYgZjCK32VcURlJOZzVbLM8NEhbZm8265CKE/edit?usp=sharing)].
+[[5](https://drive.google.com/file/d/1eHG8j_tEZijaxafuluQk8AtKTGscm2_To7Ei3mM4lTY/view)].
 
 {{< infobox-alert text="A modo de <em>disclaimer</em>: Además de consejero de facultad, también soy coordinador del Centro de Apoyo al Estudiante de Física. El @caefisica es una organización estudiantil independiente y enfocada en temas académicos" />}}
 

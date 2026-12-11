@@ -51,4 +51,4 @@ clásica, que usarás en mecánica cuántica y física teórica avanzada.
 ## Recursos adicionales
 
 Para consultar exámenes, prácticas y tareas, abre el siguiente enlace:
-[Curso Mecánica Clásica II](https://drive.google.com/drive/u/0/folders/1EEwAXrCBzNqFvXmisFSPyrHzdCoc1ULx)
+[Curso Mecánica Clásica II](https://drive.google.com/drive/folders/1V4Nrn8rTO9YgrK5987mRdNzUi3E7zV6H)
