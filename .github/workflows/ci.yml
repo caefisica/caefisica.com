@@ -5,6 +5,10 @@ on:
   pull_request:
   push:
     branches: [master]
+  # Hugo decide con la fecha del build qué convocatorias siguen abiertas, así
+  # que el sitio se publica de nuevo cada día aunque nada cambie.
+  schedule:
+    - cron: "0 12 * * *"
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
@@ -28,11 +32,33 @@ jobs:
 
       - run: bun run check
 
+  # La recolección corre en una máquina en Perú (docs/es/oportunidades.md); si
+  # se detiene, este job falla y GitHub avisa por correo.
+  harvest-age:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Require a harvest of every source in the last three days
+        run: |
+          limit=$(date -u -d '3 days ago' +%F)
+          stale=$(awk -v limit="$limit" '$2 < limit' harvest/opportunities/harvested.tsv)
+          if [ -n "$stale" ]; then
+            echo "::error::Fuentes sin recolectar desde $limit:"
+            echo "$stale"
+            exit 1
+          fi
+
   deploy:
     needs: check
     if: >-
       github.ref == 'refs/heads/master' && (github.event_name == 'push' ||
-      github.event_name == 'workflow_dispatch')
+      github.event_name == 'workflow_dispatch' || github.event_name ==
+      'schedule')
     runs-on: ubuntu-latest
     concurrency:
       group: deploy

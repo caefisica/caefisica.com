@@ -9,15 +9,29 @@ de años anteriores, porque el calendario sale de ellas.
 
 ## Datos
 
-`data/opportunities.json` no se edita a mano: se genera fuera de este
-repositorio, con un script por fuente que copia su portal y lee las bases en
-PDF. Las fuentes son:
+`data/opportunities.json` no se edita a mano. Lo escribe `bun run harvest`, que
+corre un script por fuente en `harvest/opportunities/`. Cada script copia su
+portal y lee las bases en PDF. Las fuentes son:
 
 - los portales de convocatorias del IGP, el SENAMHI, el INAIGEM y el ITP;
 - las convocatorias en gob.pe del IPEN, el INACAL, el IMARPE, el INGEMMET, el
   INEN y el OSINERGMIN;
 - las bases en PDF de la UNSA y la UNJFSC;
 - los avisos de Bumeran que aceptan una carrera de física.
+
+Cada fuente guarda su archivo en `harvest/opportunities/<fuente>.json`. Una
+corrida agrega lo que el portal lista hoy y conserva lo que ya no lista, marcado
+`retirado`, porque los portales solo muestran las convocatorias recientes. Cada
+PDF de bases se lee una vez y queda en `~/.cache/caefisica/opportunities`, así
+que la primera corrida tarda unas horas y las siguientes, minutos.
+
+Una máquina en el Perú corre la recolección cada mañana y abre un pull request
+con los cambios, que se fusiona cuando pasan los checks. Tiene que estar en el
+Perú: el SENAMHI, el ITP y el INAIGEM rechazan los runners de GitHub.
+`harvested.tsv` anota el último día en que terminó cada fuente. La corrida
+programada de `checks` falla cuando una fuente lleva tres días sin terminar, así
+que un portal que cambió de formato aparece como un job fallido. Para correr una
+sola fuente: `uvx --with pypdf python -I harvest/opportunities/run.py igp`.
 
 Cada convocatoria tiene `id`, `source`, `employer`, `kind`, `number`, `title`,
 `published`, `closes`, `place`, `stipend`, `vacancies` y `url`, que apunta a las
