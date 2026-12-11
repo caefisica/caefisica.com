@@ -1,7 +1,7 @@
 name: harvest
 
-# Recolecta las convocatorias (docs/es/oportunidades.md) y las publica con un
-# pull request que se fusiona solo cuando pasan las verificaciones.
+# Recolecta las convocatorias (docs/es/oportunidades.md) y, si pasan las
+# verificaciones, las publica con un commit firmado en master.
 on:
   workflow_dispatch:
   # Dos horas antes de la publicación diaria de ci.yml.
@@ -24,7 +24,6 @@ jobs:
       actions: write
       contents: write
       id-token: write
-      pull-requests: write
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -67,26 +66,15 @@ jobs:
 
       - run: bun run check
 
-      # A merge made with this token does not start ci.yml, so the step starts
-      # the deploy itself.
-      - name: Merge the harvest
+      # The checks above ran on this tree, so the commit goes straight to
+      # master. A commit made with this token does not start ci.yml, so the
+      # step starts the deploy itself.
+      - name: Publish the harvest
         env:
           GH_TOKEN: ${{ github.token }}
-          BRANCH: harvest/opportunities-${{ github.run_id }}
         run: |
-          if [ -z "$(git status --porcelain -- harvest/opportunities data/opportunities.json)" ]; then
-            echo "No call changed."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$BRANCH"
-          git add -- harvest/opportunities data/opportunities.json
-          git commit -m "oportunidades: harvest the job calls"
-          git push origin "$BRANCH"
-          gh pr create --head "$BRANCH" --title "oportunidades: harvest the job calls" \
-            --body "Daily harvest from run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
-          gh pr merge "$BRANCH" --squash --delete-branch
+          bun scripts/commit.ts "oportunidades: harvest the job calls" \
+            harvest/opportunities data/opportunities.json
           gh workflow run ci.yml --ref master
 
       - name: Fail on a failed source
