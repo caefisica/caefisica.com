@@ -79,23 +79,23 @@
       "last": "2026"
     },
     {
+      "id": "consejo",
+      "name": "Consejo de Facultad",
+      "organiser": "Facultad de Ciencias Físicas",
+      "one": "sesión",
+      "unit": "sesiones",
+      "talks": 5,
+      "videos": 5,
+      "first": "2026",
+      "last": "2026"
+    },
+    {
       "id": "tps",
       "name": "Peruvian Theoretical Physics Seminars",
       "organiser": "Físicos teóricos peruanos de la UNMSM, la UNT, la PUCP y el extranjero",
       "one": "charla",
       "unit": "charlas",
       "talks": 8,
-      "videos": 3,
-      "first": "2026",
-      "last": "2026"
-    },
-    {
-      "id": "consejo",
-      "name": "Consejo de Facultad",
-      "organiser": "Facultad de Ciencias Físicas",
-      "one": "sesión",
-      "unit": "sesiones",
-      "talks": 3,
       "videos": 3,
       "first": "2026",
       "last": "2026"
@@ -157,6 +157,18 @@
     }
   ],
   "recordings": [
+    {
+      "id": "fb-1719739243062338",
+      "date": "2026-12-11",
+      "minutes": 82,
+      "url": "https://drive.google.com/file/d/1X375_eIJFSVAA7-zL3jy_y60z8UZFVIR/preview",
+      "host": "Facebook",
+      "speakers": [],
+      "post": "https://www.facebook.com/FCFUNMSM/videos/1719739243062338/",
+      "series": "consejo",
+      "title": "Sesión del Consejo de Facultad",
+      "month": "2026-12"
+    },
     {
       "id": "yt-43i3dE98qKA",
       "series": "aeft-uni",
@@ -244,6 +256,18 @@
       "host": "YouTube",
       "title": "Teoría de perturbaciones y ecuación de Schwinger-Dyson en el formalismo funcional de la QFT",
       "speakers": [],
+      "month": "2026-11"
+    },
+    {
+      "id": "fb-1768260277587552",
+      "date": "2026-11-18",
+      "minutes": 43,
+      "url": "https://drive.google.com/file/d/1BojzZOauN0cEKhyPayCvVSGM8QdpbUyg/preview",
+      "host": "Facebook",
+      "speakers": [],
+      "post": "https://www.facebook.com/FCFUNMSM/videos/1768260277587552/",
+      "series": "consejo",
+      "title": "Sesión del Consejo de Facultad",
       "month": "2026-11"
     },
     {
