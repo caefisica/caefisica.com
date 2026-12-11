@@ -93,6 +93,14 @@ description = "Quién contrata físicos, qué pide y cuándo convoca"
 suggest = true
 
 [[main]]
+name = "Escuelas y estancias"
+pageRef = "/programas"
+parent = "comunidad"
+weight = 27
+[main.params]
+description = "Escuelas y estancias a las que fueron físicos del Perú"
+
+[[main]]
 name = "Grupos de investigación"
 pageRef = "/grupos"
 parent = "comunidad"

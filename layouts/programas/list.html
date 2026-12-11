@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{- $data := hugo.Data.physicists -}}
+{{- $rows := slice -}}
+{{- range $data.programs -}}
+	{{- $who := slice }}
+	{{- range .members }}{{ $who = $who | append .slug }}{{ end }}
+	{{- $rows = $rows | append (dict "program" . "n" (len ($who | uniq))) -}}
+{{- end -}}
+<div class="py-page">
+	{{ partial "ui/index-head.html" (dict "page" .) }}
+	<section class="section-group band">
+		<h2>Programas <span class="count">{{ len $rows }}</span></h2>
+		<ul class="rows">
+			{{- range sort (sort $rows "program.name") "n" "desc" }}
+				{{- $p := .program }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ (site.GetPage (printf "/programas/%s" $p.id)).RelPermalink }}">{{ $p.name }}</a>
+						<p>{{ $p.about }}</p>
+					</div>
+					<span class="row-meta max-md:hidden">{{ .n }} {{ cond (eq .n 1) "persona" "personas" }}</span>
+				</li>
+			{{- end }}
+		</ul>
+	</section>
+
+	<p class="person-note text-muted">
+		Las personas son las del <a href="{{ (site.GetPage "/fisicos").RelPermalink }}">mapa de físicos</a>, según las escuelas y estancias que anotan en CTI Vitae y ORCID. Un programa entra cuando fueron al menos dos. Si fuiste a uno y no apareces, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+	</p>
+</div>
+{{ end }}
