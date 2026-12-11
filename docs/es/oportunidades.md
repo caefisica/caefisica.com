@@ -25,13 +25,17 @@ corrida agrega lo que el portal lista hoy y conserva lo que ya no lista, marcado
 PDF de bases se lee una vez y queda en `~/.cache/caefisica/opportunities`, así
 que la primera corrida tarda unas horas y las siguientes, minutos.
 
-Una máquina en el Perú corre la recolección cada mañana y abre un pull request
-con los cambios, que se fusiona cuando pasan los checks. Tiene que estar en el
-Perú: el SENAMHI, el ITP y el INAIGEM rechazan los runners de GitHub.
-`harvested.tsv` anota el último día en que terminó cada fuente. La corrida
-programada de `checks` falla cuando una fuente lleva tres días sin terminar, así
-que un portal que cambió de formato aparece como un job fallido. Para correr una
-sola fuente: `uvx --with pypdf python -I harvest/opportunities/run.py igp`.
+El workflow `harvest` corre cada mañana en los runners de GitHub y guarda esa
+caché en la caché de Actions. Pasa los checks sobre el resultado, abre y fusiona
+un pull request y lanza la publicación. El SENAMHI, el ITP y el INAIGEM rechazan
+las direcciones de fuera del Perú, así que esas tres pasan por un proxy HTTP en
+Lima: el runner entra a la tailnet como `tag:ci-harvest`, que solo alcanza ese
+proxy, y `OPP_PROXY` lo nombra. Las fuentes de portales distintos corren en
+paralelo; las de un mismo portal, una tras otra. `harvested.tsv` anota el último
+día en que terminó cada fuente. La corrida programada de `checks` falla cuando
+una fuente lleva tres días sin terminar, así que un portal que cambió de formato
+aparece como un job fallido. Para correr una sola fuente:
+`uvx --with pypdf python -I harvest/opportunities/run.py igp`.
 
 Cada convocatoria tiene `id`, `source`, `employer`, `kind`, `number`, `title`,
 `published`, `closes`, `place`, `stipend`, `vacancies` y `url`, que apunta a las

@@ -11,3 +11,6 @@ assets/math.json
 
 # wrangler dev state
 .wrangler
+
+# python bytecode
+__pycache__

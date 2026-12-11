@@ -32,8 +32,8 @@ jobs:
 
       - run: bun run check
 
-  # La recolección corre en una máquina en Perú (docs/es/oportunidades.md); si
-  # se detiene, este job falla y GitHub avisa por correo.
+  # Si harvest.yml deja de terminar alguna fuente (docs/es/oportunidades.md),
+  # este job falla y GitHub avisa por correo.
   harvest-age:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest

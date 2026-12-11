@@ -24,13 +24,16 @@ adds what the portal lists now and keeps the calls it no longer lists, marked
 and cached under `~/.cache/caefisica/opportunities`, so the first run takes a
 few hours and later ones take minutes.
 
-A machine in Peru runs the harvest every morning and opens a pull request with
-the changes. It merges once the checks pass. The machine has to be in Peru:
-SENAMHI, ITP and INAIGEM refuse GitHub's runners. `harvested.tsv` records the
-last day each source finished. The scheduled run of `checks` fails when a source
-has not finished in three days, so a portal that changed its layout shows up as
-a failed job. Run one source with
-`uvx --with pypdf python -I harvest/opportunities/run.py igp`.
+The `harvest` workflow runs every morning on GitHub's runners and keeps that
+cache in the Actions cache. It runs the checks on the result, then opens and
+merges a pull request and starts the deploy. SENAMHI, ITP and INAIGEM refuse
+addresses outside Peru, so those three go through an HTTP proxy in Lima: the
+runner joins the tailnet as `tag:ci-harvest`, which reaches only that proxy, and
+`OPP_PROXY` names it. Sources on different portals run in parallel; sources on
+one portal run in turn. `harvested.tsv` records the last day each source
+finished. The scheduled run of `checks` fails when a source has not finished in
+three days, so a portal that changed its layout shows up as a failed job. Run
+one source with `uvx --with pypdf python -I harvest/opportunities/run.py igp`.
 
 Each call has `id`, `source`, `employer`, `kind`, `number`, `title`,
 `published`, `closes`, `place`, `stipend`, `vacancies` and `url`, which points
