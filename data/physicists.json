@@ -116628,8 +116628,13 @@
       "name": "Escuela Giambiagi",
       "kind": "school",
       "place": "uba",
-      "about": "La Universidad de Buenos Aires organiza cada invierno una escuela de física de dos semanas, con un tema distinto cada año.",
-      "links": [],
+      "about": "El Departamento de Física de la Universidad de Buenos Aires organiza cada julio una escuela de una semana para estudiantes de doctorado y de los últimos años de la carrera, con un tema distinto cada año.",
+      "links": [
+        {
+          "label": "Escuela Giambiagi 2026",
+          "url": "https://giambiagi2026.df.uba.ar/"
+        }
+      ],
       "members": [
         {
           "slug": "robert-mikhail-guzman-arellano",
@@ -116656,7 +116661,7 @@
       "name": "Escuela Andina de Espectroscopía",
       "kind": "school",
       "place": "pucp",
-      "about": "La PUCP organiza en Lima una escuela de espectroscopía e instrumentación láser para estudiantes de la región andina.",
+      "about": "La PUCP organizó en Lima la escuela SPECTRA, sobre instrumentación y espectroscopía láser. Sus ediciones de 2009 y 2012 son las que anotan los físicos del mapa.",
       "links": [],
       "members": [
         {
