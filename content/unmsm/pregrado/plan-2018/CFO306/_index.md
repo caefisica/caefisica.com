@@ -56,14 +56,14 @@ Aquí encontrarás una lista de documentos relacionados con el lenguaje de
 programación Fortran, que pueden servir como recursos adicionales para aprender
 y practicar:
 
-| Nombre                       | Autor                             | Enlace                                                                                       |
-| ---------------------------- | --------------------------------- | -------------------------------------------------------------------------------------------- |
-| Fortran 90 Tutorial          | C. K. Shene                       | [eng](https://pages.mtu.edu/~shene/COURSES/cs201/NOTES/fortran.html)                         |
-| Computational Physics        | Morten Hjorth-Jensen              | [eng](https://www.uio.no/studier/emner/matnat/fys/FYS4411/v14/lectures2013.pdf)              |
-| Guía de estudio de Fortran95 | Rachael Padman de la U. de Oxford | [eng](https://drive.google.com/file/d/1JQmKvYLoviuUZG4QCmyycvVKu1WYloQ9/view?usp=share_link) |
-| Fortran                      | David Apsley                      | [eng](https://web.pa.msu.edu/people/duxbury/courses/phy201_f06/Fortran90NotesI.pdf)          |
-| Introducción a Fortran       | Miguel Alcubierre                 | [spa](https://drive.google.com/file/d/1Z7hPykoWdDJU1Pz2h1o4lQIRn4hUjc2K/view?usp=drive_link) |
-| Computational Physics        | Martin Siegert                    | [eng](https://drive.google.com/file/d/155RnnWIAPyASs3RBuI_KvQTI3so9_fAI/view?usp=drive_link) |
+| Nombre                       | Autor                             | Enlace                                                                              |
+| ---------------------------- | --------------------------------- | ----------------------------------------------------------------------------------- |
+| Fortran 90 Tutorial          | C. K. Shene                       | [eng](https://pages.mtu.edu/~shene/COURSES/cs201/NOTES/fortran.html)                |
+| Computational Physics        | Morten Hjorth-Jensen              | [eng](https://www.uio.no/studier/emner/matnat/fys/FYS4411/v14/lectures2013.pdf)     |
+| Guía de estudio de Fortran95 | Rachael Padman de la U. de Oxford | eng                                                                                 |
+| Fortran                      | David Apsley                      | [eng](https://web.pa.msu.edu/people/duxbury/courses/phy201_f06/Fortran90NotesI.pdf) |
+| Introducción a Fortran       | Miguel Alcubierre                 | spa                                                                                 |
+| Computational Physics        | Martin Siegert                    | eng                                                                                 |
 
 ## Listas de reproducción
 

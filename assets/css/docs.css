@@ -380,6 +380,17 @@
     }
   }
 
+  .doc-gone {
+    border-style: dashed;
+    color: var(--muted);
+    font-weight: 400;
+
+    &:hover {
+      border-color: var(--edge);
+      color: var(--muted);
+    }
+  }
+
   .doc-chevron {
     transition: rotate 0.25s var(--ease-snap);
   }

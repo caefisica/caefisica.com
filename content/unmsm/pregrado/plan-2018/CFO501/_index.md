@@ -39,7 +39,7 @@ historia de la Óptica
 
 ### Solucionarios
 
-1. [Hecht, Coffey y Dolan](https://drive.google.com/file/d/1UfQB1DE0wIF52QDRDht4JVXn1PNEGrD9/view?usp=sharing).
+1. [Hecht, Coffey y Dolan](https://drive.google.com/file/d/1Aizpho-mNLV011Z4nE2aK6CPKR0o96_Z/view?usp=sharing).
    (2002). _Hecht Optics Solution Manual_(4a ed.). Addison Wesley.
 
 ## Listas de reproducción
