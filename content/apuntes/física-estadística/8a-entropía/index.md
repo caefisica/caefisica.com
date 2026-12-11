@@ -9,6 +9,7 @@ lead:
 date: 2026-12-10T11:00:00-05:00
 draft: false
 weight: 85
+label: "8a"
 toc: true
 types: ["física"]
 ---

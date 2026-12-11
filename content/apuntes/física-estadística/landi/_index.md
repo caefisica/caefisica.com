@@ -1,5 +1,7 @@
 ---
 title: "Física estadística, notas de Gabriel Landi"
+linkTitle: "Notas de Landi (en inglés)"
+cards: false
 description:
   "Las notas manuscritas del curso de física estadística de Gabriel Landi
   (Universidade de São Paulo), con una transcripción automática en inglés."
@@ -14,7 +16,6 @@ images: []
 Las notas son de Gabriel Landi y se publican con su permiso bajo la licencia
 Apache 2.0. El original está en la
 [página del curso](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html).
-Los fragmentos que faltan revisar están marcados.
 
-Los primeros capítulos también están [adaptados al
+Todos los capítulos están también [en
 español]({{< relref "/apuntes/física-estadística" >}}).
