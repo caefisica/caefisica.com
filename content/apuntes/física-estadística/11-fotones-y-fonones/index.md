@@ -310,10 +310,10 @@ $$
 Con $V$ en metros cúbicos y $T$ en kelvin,
 
 $$
-\boxed{N = (2.028 \times 10^7)\, V T^3} \tag{24}
+\boxed{N = (2.029 \times 10^7)\, V T^3} \tag{24}
 $$
 
-A 300 K hay $5.47 \times 10^{14}$ fotones por metro cúbico. A 6000 K hay $4.38
+A 300 K hay $5.48 \times 10^{14}$ fotones por metro cúbico. A 6000 K hay $4.38
 \times 10^{18}$.
 
 La energía media por fotón es
