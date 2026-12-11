@@ -2144,3 +2144,155 @@
     startup y hacer el doctorado"
   url: https://www.youtube.com/watch?v=f1FEOdsYL0o
   video: true
+- person: katherine-andrea-vargas-alva
+  outlet: Radio Uno
+  date: 2022-07-04
+  title:
+    "Ingeniera vulcanóloga Katherine Vargas: por robos, IGP reduce número de
+    estaciones sísmicas en Tacna"
+  url: https://www.youtube.com/watch?v=C3nmoDrkwNs
+  video: true
+- person: katherine-andrea-vargas-alva
+  outlet: Instituto Geofísico del Perú
+  date: 2022-06-02
+  title: "Katherine Vargas, vulcanóloga geodesta del IGP"
+  url: https://www.youtube.com/watch?v=Yqd38eUcnzI
+  video: true
+- person: katherine-andrea-vargas-alva
+  outlet: Instituto Geofísico del Perú
+  date: 2025-02-08
+  title: "Científicas del IGP: Katherine Vargas, nuestra vulcanóloga de corazón"
+  url: https://www.youtube.com/watch?v=5uWYJBmR9Jg
+  video: true
+- person: ismael-saavedra-valdiviezo
+  outlet: Butaca del Fondo
+  date: 2023-11-27
+  title: "Butaca del Fondo entrevista a Ismael Saavedra"
+  url: https://www.youtube.com/watch?v=MhD9IeVZzAw
+  video: true
+- person: klinton-vidal-turpo-huahuasoncco
+  outlet: Doctorado en Física de la UNI
+  date: 2026-04-18
+  title:
+    "Klinton Turpo desarrolla aerogeles de nanofibra de celulosa para el
+    desarrollo del 6G"
+  url: https://www.youtube.com/watch?v=AriFmhYaRuM
+  video: true
+- person: lucia-ximena-coll-saravia
+  outlet: RPP Noticias
+  date: 2024-03-06
+  title:
+    "Lucía Coll: la misoginia que afrontan las mujeres en ciencia y tecnología"
+  url: https://www.youtube.com/watch?v=CN6tEeu9pbw
+  video: true
+- person: lucia-ximena-coll-saravia
+  outlet: PUCP Internacional
+  date: 2023-08-11
+  title: "De intercambio, posgrado: Lucía Coll"
+  url: https://www.youtube.com/watch?v=OcKTs2738fw
+  video: true
+- person: lucia-ximena-coll-saravia
+  outlet: IEEE WIE PUCP
+  date: 2022-02-08
+  title: "Entrevista a Lucía Coll"
+  url: https://www.youtube.com/watch?v=PrkzuYsbwak
+  video: true
+- person: lucia-ximena-coll-saravia
+  outlet: Womstem
+  date: 2024-06-06
+  title: "Lucía Coll: física de partículas y el CERN"
+  url: https://www.youtube.com/watch?v=Lrt_Hnu79h4
+  video: true
+- person: pedro-amao-cutipa
+  outlet: PUCP Internacional
+  date: 2023-08-24
+  title: "De intercambio, posgrado: Pedro Amao"
+  url: https://www.youtube.com/watch?v=R43BhNPzxIk
+  video: true
+- person: sandro-joel-hernandez-goicochea
+  outlet: Intégrate PUCP
+  date: 2020-09-20
+  title:
+    "Entrevista a Sandro Hernández, físico por la PUCP y docente de EE.GG.CC."
+  url: https://www.youtube.com/watch?v=_7VUlqb2MJ4
+  video: true
+- person: vannia-jaqueline-aliaga-nestares
+  outlet: TVPerú Noticias
+  date: 2023-12-05
+  title: "Senamhi alerta aumento de temperatura en la costa peruana"
+  url: https://www.youtube.com/watch?v=Wgt3DldUKAw
+  video: true
+- person: adita-nehemias-quispe-quispe
+  outlet: ATV+ Noticias
+  date: 2026-06-05
+  title: "Entrevista a Adita Quispe, coordinadora del Planetario del IGP"
+  url: https://www.youtube.com/watch?v=DlVI2_bVgAA
+  video: true
+- person: adita-nehemias-quispe-quispe
+  outlet: Instituto Geofísico del Perú
+  date: 2025-02-11
+  title:
+    "Científicas del IGP: Adita Quispe, nuestra física que mira a las estrellas"
+  url: https://www.youtube.com/watch?v=uMAP8lhbWQY
+  video: true
+- person: ivonne-alejandra-lazarte-zerpa
+  outlet: Instituto Geofísico del Perú
+  date: 2022-06-07
+  title: "Ivonne Lazarte, vulcanóloga del IGP"
+  url: https://www.youtube.com/watch?v=PTfCf5weksM
+  video: true
+- person: katerine-elsy-ticse-de-la-torre
+  outlet: Instituto Geofísico del Perú
+  date: 2020-07-17
+  title:
+    "Katerine Ticse, Centro de Investigación Científica y de Educación Superior
+    de Ensenada"
+  url: https://www.youtube.com/watch?v=doX-_Ureg0g
+  video: true
+- person: katia-zegarra-sierra
+  outlet: IEEE WIE PUCP
+  date: 2022-03-01
+  title: "Entrevista a Katia Zegarra y Ana Roncal por el 8M"
+  url: https://www.youtube.com/watch?v=UPGaIIYn2Dw
+  video: true
+- person: nelson-quispe-gutierrez
+  outlet: RPP Noticias
+  date: 2026-11-27
+  title:
+    "Nelson Quispe: «Estas lluvias son recién el inicio de lo que se viene este
+    año»"
+  url: https://www.youtube.com/watch?v=UnsmeFoQdKQ
+  video: true
+- person: nelson-quispe-gutierrez
+  outlet: RPP Noticias
+  date: 2026-12-06
+  title:
+    "¿Te imaginas 150 estadios Nacional llenos de agua? Esa es la magnitud de
+    las lluvias en Piura"
+  url: https://www.youtube.com/watch?v=4AJFDCT9Zlk
+  video: true
+- person: nelson-quispe-gutierrez
+  outlet: RPP Noticias
+  date: 2026-12-07
+  title: "Senamhi alerta sobre altas temperaturas y lluvias que llegarán a Lima"
+  url: https://www.youtube.com/watch?v=gKRTP5Re7z8
+  video: true
+- person: nelson-quispe-gutierrez
+  outlet: RPP Noticias
+  date: 2026-12-09
+  title: "¿Qué cambios en las condiciones meteorológicas se prevén en el país?"
+  url: https://www.youtube.com/watch?v=yF-Pup4_fws
+  video: true
+- person: adolfo-maximo-poma-bernaola
+  outlet: Sociedad Peruana de Bioinformática y Biología Computacional
+  date: 2026-03-02
+  title: "Entrevista al Dr. hab. Adolfo Poma Bernaola"
+  url: https://www.youtube.com/watch?v=uI1Mavhu_N8
+  video: true
+- person: adolfo-maximo-poma-bernaola
+  outlet: RTV San Marcos
+  date: 2026-08-10
+  title:
+    "Sanmarquino presenta método para estudiar el comportamiento del coronavirus"
+  url: https://www.youtube.com/watch?v=cuACsGKHYQU
+  video: true
