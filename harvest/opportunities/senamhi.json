@@ -1,5 +1,222 @@
 [
  {
+  "id": "senamhi-18096",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS 2DA CASV067-2026",
+  "title": "UN (01) OPERADOR DE OBSERVACIONES METEOROL¿¿GICAS O HIDROL¿¿GICAS - ESTACION BATAN",
+  "published": "2026-11-19",
+  "closes": "2026-12-03",
+  "place": "Dirección zonal Lambayeque",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 1389.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18096"
+ },
+ {
+  "id": "senamhi-18095",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 088-2026",
+  "title": "ASISTENTE ADMINISTRATIVO",
+  "published": "2026-11-18",
+  "closes": "2026-12-02",
+  "place": "Dirección zonal Piura",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 3000.0,
+  "vacancies": null,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18095"
+ },
+ {
+  "id": "senamhi-18081",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 087-2026",
+  "title": "UN (01) ASISTENTE ADMINISTRATIVO",
+  "published": "2026-11-10",
+  "closes": "2026-11-25",
+  "place": "Sede central (Lima)",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 3500.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18081"
+ },
+ {
+  "id": "senamhi-18080",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 086-2026",
+  "title": "UN (01) ESPECIALISTA LEGAL",
+  "published": "2026-11-10",
+  "closes": "2026-11-25",
+  "place": "Sede central (Lima)",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 8364.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18080"
+ },
+ {
+  "id": "senamhi-18079",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV085-2026",
+  "title": "UN (01) ASISTENTE EN ADMINISTRACION DE LEGAJOS",
+  "published": "2026-11-10",
+  "closes": "2026-11-25",
+  "place": "Sede central (Lima)",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 2864.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18079"
+ },
+ {
+  "id": "senamhi-18078",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 084-2026",
+  "title": "UN (01) ESPECIALISTA EN CONTRATACIONES II",
+  "published": "2026-11-09",
+  "closes": "2026-11-24",
+  "place": "Sede central (Lima)",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 8364.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18078"
+ },
+ {
+  "id": "senamhi-18077",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 083-2026",
+  "title": "UN (01) ESPECIALISTA EN CONTRATACIONES I",
+  "published": "2026-11-09",
+  "closes": "2026-11-24",
+  "place": "Sede central (Lima)",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 8250.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18077"
+ },
+ {
+  "id": "senamhi-18076",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 082-2026",
+  "title": "UN (01) ASISTENTE HIDROMETEOROLOGICO",
+  "published": "2026-11-09",
+  "closes": "2026-11-24",
+  "place": "Dirección zonal Puno",
+  "unit": "",
+  "degrees": "ón académica, Grado Académico y/o Nivel de Estudios (*) Técnico Superior Egresado en Meteorología o Producción Agropecuaria; o Egresado Universitario en Meteorología o Ciencias Agrarias o Ambiental o Fisica Cursos y/o Estudios de especialización (*) • Curso en mantenimiento de estaciones Meteorológicas, o manejo de estaciones Hidrológicas y/o Procesamiento y/o manejo de información ambiental y/o r",
+  "physics": true,
+  "fields": [
+   "Física"
+  ],
+  "skills": [
+   "Excel",
+   "Meteorología",
+   "Climatología",
+   "Hidrología",
+   "Inglés"
+  ],
+  "stipend": 2364.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18076",
+  "duties": [
+   "Revisar y verificar los datos hidrometeorológicos generados en la red de estaciones ubicados en la Dirección Zonal",
+   "Apoyar en el seguimiento a las adquisiciones de bienes y servicios correspondiente al desarrollo de las actividades de la Dirección Zonal; así como el mantenimiento de la infraestructura y equipos",
+   "Participar en las comisiones de servicio para brindar el mantenimiento preventivo y correctivo a las estaciones meteorológicas e hidrológicos en la Dirección Zonal",
+   "Apoyar en el archivamiento mensual de las planillas climatológicas, hidrológicas, pluviométricas y fenológicas generadas en la red de estaciones para organizar el archivo desconcentrado",
+   "Realizar el control de calidad de las planillas, libretas y datos generados por los observadores hidrológicos y meteorológicos correspondientes a la jurisdicción geográfica de la Dirección Zonal",
+   "Realizar la transcripción de los datos contenidos en las planillas climatológicas, agrometeorológicas e hidrológicas de la Red de Estaciones"
+  ],
+  "knowledge": [
+   "Conocimiento en el manejo de cultivos",
+   "Conocimientos en el procesamiento y manejo de datos ambientales",
+   "Conocimiento en gestión de riesgo de desastres",
+   "Conocimiento en mantenimiento básico de equipos e infraestructura y nociones de adquisición de bienes y servicios"
+  ],
+  "stages": [
+   {
+    "name": "Evaluación curricular",
+    "weight": 30
+   },
+   {
+    "name": "Evaluación de conocimientos",
+    "weight": 30
+   },
+   {
+    "name": "Entrevista personal",
+    "weight": 40
+   }
+  ],
+  "days": 37
+ },
+ {
+  "id": "senamhi-18075",
+  "source": "senamhi",
+  "employer": "SENAMHI",
+  "kind": "CAS",
+  "number": "CAS CASV 081-2026",
+  "title": "UN (01) ANALISTA ELECTRONICO",
+  "published": "2026-11-09",
+  "closes": "2026-11-24",
+  "place": "Dirección zonal Piura",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 5250.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18075"
+ },
+ {
   "id": "senamhi-18062",
   "source": "senamhi",
   "employer": "SENAMHI",
@@ -215,7 +432,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 4364.0,
   "vacancies": 1,
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18056"
@@ -271,13 +488,14 @@
   "closes": "2026-10-27",
   "place": "Dirección zonal Junin",
   "unit": "",
-  "degrees": "REQUISITOS ACADÉMICOS: REQUISITOS MÍNIMOS DETALLE Especialidad y nivel de estudio Egresado(a) universitario(a) en Ingeniería Ambiental, Ingeniería Meteorológica, Ingeniería Geofísica o Física. Conocimientos para las prácticas Conocimientos básicos en meteorología, hidr ología, climatología, agronomía, sistemas de inform ación geográfica, lenguajes de programación. Conocimientos de Ofimática Ofimát",
+  "degrees": "REQUISITOS ACADÉMICOS: REQUISITOS MÍNIMOS DETALLE Especialidad y nivel de estudio Egresado(a) universitario(a) en Ingeniería Ambiental, Ingeniería Meteorológica, Ingeniería Geofísica o Física. Conocimientos para las prácticas Conocimientos básicos en meteorología, hidrología, climatología, agronomía, sistemas de información geográfica, lenguajes de programación. Conocimientos de Ofimática Ofimátic",
   "physics": true,
   "fields": [
    "Física",
    "Geofísica"
   ],
   "skills": [
+   "SIG",
    "Modelamiento numérico",
    "Meteorología",
    "Climatología",
@@ -289,10 +507,10 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18021",
   "duties": [
    "Apoyar en el control de calidad de datos meteorológicos a nivel preliminar",
-   "Apoyar en el análisis de información meteorológ ica, elaborar cuadros comparativos de las salidas de los modelos numéricos del tiempo",
+   "Apoyar en el análisis de información meteorológica, elaborar cuadros comparativos de las salidas de los modelos numéricos del tiempo",
    "Apoyar en la elaboración de pronósticos diarios del tiempo de la jurisdicción de la dirección zonal 11",
-   "Apoyar en la edición de boletin es y a visos hidrológicos, met eorológicos y agrometeorológicos",
-   "Apoyar en la elaboración de notas de prensa y coordinació n con la unidad Funcional Operativa de Comunicaciones para su difusión",
+   "Apoyar en la edición de boletines y avisos hidrológicos, meteorológicos y agrometeorológicos",
+   "Apoyar en la elaboración de notas de prensa y coordinación con la unidad Funcional Operativa de Comunicaciones para su difusión",
    "Apoyar en la difusión en redes sociales de contenidos y/o actividades que se realizan en la dirección zonal 11 – SENAMHI"
   ],
   "knowledge": [],
@@ -379,7 +597,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 3964.0,
   "vacancies": 1,
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18017"
@@ -412,7 +630,7 @@
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=18016",
   "duties": [
-   "Analizar, procesar y actualizar información hidrológi ca para la elaboración de productos y servicios hidrológicos de frecuencia diaria",
+   "Analizar, procesar y actualizar información hidrológica para la elaboración de productos y servicios hidrológicos de frecuencia diaria",
    "Realizar el monitoreo y el pronóstico hidrológico de las cuencas correspondientes a la jurisdicción geográfica",
    "Evaluar las curvas altura-gasto para generar caudales y su reporte correspondiente",
    "Realizar la validación de los modelos hidrológicos de pronóstico diario en las cuencas correspondientes a la jurisdicción geográfica",
@@ -420,7 +638,7 @@
    "Realizar el servicio de pronóstico hidrológico según rol de servicios (horario diurno y nocturno, incluyendo sábados domingos y feriados) para la emisión de los avisos de alerta temprana de inundaciones"
   ],
   "knowledge": [
-   "Conocimiento en modelos hidrológicos, Conocimiento en modelos hidraulicos, Conocimi ento en sistemas de información geográfica, Conocimiento de geodesia y/o topografía Conocimiento y manejo de equipos de aforo de caudal Conocimiento y manejo de drones"
+   "Conocimiento en modelos hidrológicos, Conocimiento en modelos hidraulicos, Conocimiento en sistemas de información geográfica, Conocimiento de geodesia y/o topografía Conocimiento y manejo de equipos de aforo de caudal Conocimiento y manejo de drones"
   ],
   "stages": [
    {
@@ -769,7 +987,7 @@
   "closes": "2026-08-27",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "onales no menor de tres … Formación académica, Grado Académico y/o Nivel de Estudios (*) Bachiller Universitario en Ingeniería Meteorológica o Ingeniería Electrónica o Ingeniería Química o Ingeniería Física o Física Cursos y/o Estudios de especialización (*)  Curso en Metrológica y calibración o Calibración de equipos e instrumentos de temperatura o humedad relativa o presión o Radiación solar. ",
+  "degrees": "ales no menor de tres m … Formación académica, Grado Académico y/o Nivel de Estudios (*) Bachiller Universitario en Ingeniería Meteorológica o Ingeniería Electrónica o Ingeniería Química o Ingeniería Física o Física Cursos y/o Estudios de especialización (*)  Curso en Metrológica y calibración o Calibración de equipos e instrumentos de temperatura o humedad relativa o presión o Radiación solar. ",
   "physics": true,
   "fields": [
    "Física",
@@ -790,7 +1008,7 @@
   "duties": [
    "Realizar la comprobación metrológica en campo de instrumentos de estaciones meteorológicas y calibración del instrumental meteorológico (temperatura, humedad, presión y radiación solar) de la Red Nacional de Observación del SENAMHI",
    "Brindar asistencia técnica a las Direcciones Zonales respecto a la comprobación y/o calibración de los instrumentos meteorológicos para la obtención de datos confiables",
-   "Proponer metodologías, métodos y técnicas de comprobació n y/o calibración de instrumental meteorológico y equipos de laboratorio para la mejora e innovación de la Red Nacional de Observación",
+   "Proponer metodologías, métodos y técnicas de comprobación y/o calibración de instrumental meteorológico y equipos de laboratorio para la mejora e innovación de la Red Nacional de Observación",
    "Elaborar especificaciones técnicas de instrumentos, repuestos, accesorios e insumos requeridos para el laboratorio de calibración de la Red Nacional Observacional SENAMHI",
    "Elaborar propuestas de instructivos para la comprobación y/o calibración de instrumental y equipos meteorológicos, hidrológicos, agrometeorológicos y ambiental atmosférica"
   ],
@@ -2293,7 +2511,7 @@
   "closes": "2026-03-11",
   "place": "Dirección zonal Tacna",
   "unit": "",
-  "degrees": "regirán en base a la normativa vigente.  Las prácticas preprofesionales no menor de tres … Formación académica, Grado Académico y/o Nivel de Estudios (*) Bachiller Universitario en Meteorología y/o Física y/o Meteorología y Gestión de Riesgos Climáticos Cursos y/o Estudios de especialización (*) Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads) y/o SIG (ArcGIS , QGIS) y/o Pronósti",
+  "degrees": "egirán en base a la normativa vigente.  Las prácticas preprofesionales no menor de tres m … Formación académica, Grado Académico y/o Nivel de Estudios (*) Bachiller Universitario en Meteorología y/o Física y/o Meteorología y Gestión de Riesgos Climáticos Cursos y/o Estudios de especialización (*) Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads) y/o SIG (ArcGIS, QGIS) y/o Pronóstic",
   "physics": true,
   "fields": [
    "Física"
@@ -2320,9 +2538,9 @@
   "duties": [
    "Analizar las imágenes satelitales, el resultado de los modelos numéricos y la calidad de la información meteorológica de la red de estaciones de la jurisdicción para la elaboración de los pronósticos del tiempo, productos y servicios",
    "Participar en el briefing meteorológico y la elaboración de los pronósticos diarios del tiempo extendido a tres (3) y cinco (5) días para los distritos priorizados de la jurisdicción geográfica de la DZ7",
-   "Elaborar boletines de pronóstico de rie sgo climático de la zona, reportes meteorológicos diarios, informes técnicos y/o boletines mensuales de monitoreo climático asociado a eventos climáticos extremos a nivel Zonal, para su difusión",
+   "Elaborar boletines de pronóstico de riesgo climático de la zona, reportes meteorológicos diarios, informes técnicos y/o boletines mensuales de monitoreo climático asociado a eventos climáticos extremos a nivel Zonal, para su difusión",
    "Estudiar los eventos meteorológicos extremos, radiación ultravioleta y de variables de la vigilancia atmosférica global extremos para determinar su probabilidad de ocurrencia, mediante el monitoreo y análisis, para su difusión",
-   "Realizar el mantenimiento preventivo y cor rectivo de la red de estaciones, el contraste y la calibración del instrumental meteorológico de la red de la Dirección Zonal 7, para mejorar la calidad de la información",
+   "Realizar el mantenimiento preventivo y correctivo de la red de estaciones, el contraste y la calibración del instrumental meteorológico de la red de la Dirección Zonal 7, para mejorar la calidad de la información",
    "Implementar y optimizar la aplicación de modelos de predicción numérica, técnicas de validación de modelos y de sensoramiento remoto, estadísticas que permitan aportes a la vigilancia atmosférica en la jurisdicción"
   ],
   "knowledge": [
@@ -2738,7 +2956,7 @@
    "Analizar los modelos numéricos y datos meteorológicos para la realización de pronósticos de plazo extendido, corto plazo y muy corto plazo",
    "Analizar los modelos numéricos para la elaboración, emisión y publicación de avisos meteorológicos en diferentes escalas temporales",
    "Coordinar la innovación de productos de sensoramiento remoto (imágenes de satélite, radiosondeos, etc.) para fortalecer la vigilancia atmosférica",
-   "Participar y coordinar con el Centro de Operaciones de Emergenci a Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
+   "Participar y coordinar con el Centro de Operaciones de Emergencia Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
    "Proponer y participar en el diseño de servicios y productos meteorológicos para la gestión de riesgo de desastres"
   ],
   "knowledge": [
@@ -3114,16 +3332,16 @@
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=17263",
   "duties": [
-   "Analizar información meteoroló gica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
+   "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 4",
-   "Participar en la elaboración de avisos meteorológ icos, sobre la presencia de eventos extremos en la Dirección Zonal 4, para su oportuna difusión y toma de decisiones",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la Dirección Zonal 4, para su oportuna difusión y toma de decisiones",
    "Elaborar boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
   ],
   "knowledge": [
    "Conocimientos en meteorología, observaciones meteorológicas en el procesamiento, manejo de datos hidrometeorológicos, agrometerologicos y ambientales",
-   "Conocimientos en uso de so ftware y/o programas de elaboración de pronósticos, modelación",
+   "Conocimientos en uso de software y/o programas de elaboración de pronósticos, modelación",
    "Conocimiento de lenguaje de programación y conocimiento de sistema de información geográfica"
   ],
   "stages": [
@@ -3557,7 +3775,7 @@
    "Realizar la verificación y validación de las salidas de la modelización numérica del tiempo",
    "Implementar y ejecutar el modelamiento de dispersión de cenizas volcánicas de forma operacional para atención a usuarios",
    "Apoyar en la implementación de técnicas de asimilación de datos a modelos numéricos regionales y en los sistemas de ensambles de modelos numéricos",
-   "Realizar estudios e investigaciones relac ionados al desarrollo de la modelización numérica del tiempo"
+   "Realizar estudios e investigaciones relacionados al desarrollo de la modelización numérica del tiempo"
   ],
   "knowledge": [
    "Conocimiento en modelamiento numérico y meteorología"
@@ -3769,7 +3987,7 @@
   "closes": "2025-08-08",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "tres … Formación académica, Grado Académico y/o Nivel de Estudios (*) Bachiller Universitario en Ingeniería Mecánica de Fluidos y/o Ingeniería Ambiental y/o Ingeniería Agrícola y/o Ingeniería Civil o Física Cursos y/o Estudios de especialización (*) Curso en Modelamiento Hidrológico y/o Programación en R o Python y/o Modelamiento Hidraulico y/o Sistemas de Información Geográfica  Se deben acredit",
+  "degrees": "es m … Formación académica, Grado Académico y/o Nivel de Estudios (*) Bachiller Universitario en Ingeniería Mecánica de Fluidos y/o Ingeniería Ambiental y/o Ingeniería Agrícola y/o Ingeniería Civil o Física Cursos y/o Estudios de especialización (*) Curso en Modelamiento Hidrológico y/o Programación en R o Python y/o Modelamiento Hidraulico y/o Sistemas de Información Geográfica  Se deben acredit",
   "physics": true,
   "fields": [
    "Física"
@@ -4095,7 +4313,7 @@
   ],
   "knowledge": [
    "Conocimiento en reducción de escala dinámica y estadística",
-   "Conocimiento en análisis de dat os meteorológicos y climáticos",
+   "Conocimiento en análisis de datos meteorológicos y climáticos",
    "Conocimeinto en cambio climático. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RE"
   ],
   "stages": [
@@ -4546,9 +4764,9 @@
   "duties": [
    "Monitorear y analizar los datos meteorológicos y productos de sensoramiento remoto (imágenes de satélite, radiosondeos, radar, etc.) para la emisión de pronóstico a muy corto plazo (nowcasting)",
    "Analizar los modelos numéricos y datos meteorológicos para la realización de pronósticos de plazo extendido, corto plazo y muy corto plazo",
-   "Analizar los modelos numéricos para la e laboración, emisión y publicación de avisos meteorológicos en diferentes escalas temporales",
+   "Analizar los modelos numéricos para la elaboración, emisión y publicación de avisos meteorológicos en diferentes escalas temporales",
    "Coordinar la innovación de productos de sensoramiento remoto (imágenes de satélite, radiosondeos, etc.) para fortalecer la vigilancia atmosférica",
-   "Participar y coo rdinar con el Centro de Operaciones de Emergencia Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
+   "Participar y coordinar con el Centro de Operaciones de Emergencia Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
    "Proponer y participar en el diseño de servicios y productos meteorológicos para la gestión de riesgo de desastres"
   ],
   "knowledge": [
@@ -4606,9 +4824,9 @@
   "duties": [
    "Monitorear y analizar los datos meteorológicos y productos de sensoramiento remoto (imágenes de satélite, radiosondeos, radar, etc.) para la emisión de pronóstico a muy corto plazo (nowcasting)",
    "Analizar los modelos numéricos y datos meteorológicos para la realización de pronósticos de plazo extendido, corto plazo y muy corto plazo",
-   "Analizar los modelos numéricos para la elaboración, emisión y publicació n de avisos meteorológicos en diferentes escalas temporales",
+   "Analizar los modelos numéricos para la elaboración, emisión y publicación de avisos meteorológicos en diferentes escalas temporales",
    "Coordinar la innovación de productos de sensoramiento remoto (imágenes de satélite, radiosondeos, etc.) para fortalecer la vigilancia atmosférica",
-   "Participar y coordinar con el Centro de Operacio nes de Emergencia Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
+   "Participar y coordinar con el Centro de Operaciones de Emergencia Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
    "Proponer y participar en el diseño de servicios y productos meteorológicos para la gestión de riesgo de desastres"
   ],
   "knowledge": [
@@ -4710,9 +4928,9 @@
   "duties": [
    "Ejecutar el lanzamiento de radiosondeo para la generación de datos meteorológicos de altura, de lunes a domingo y feriados de acuerdo a los horarios establecidos por el protocolo de lanzamiento del SENAMHI",
    "Analizar e interpretar la información meteorológica de altura y transmitir de manera clara y oportuna a los meteorólogos y otros usuarios para la elaboración del briefing y avisos meteorológicos",
-   "Analizar los modelos numéricos del tiempo, identificando patrones y ten dencias relevantes para la elaboración de avisos y pronósticos meteorológicos",
+   "Analizar los modelos numéricos del tiempo, identificando patrones y tendencias relevantes para la elaboración de avisos y pronósticos meteorológicos",
    "Analizar, interpretar y elaborar reportes detallados de los datos obtenidos de radiosondeo, identificando anomalías y patrones significativos",
-   "Ejecutar el mantenimiento preventi vo del equipo de radiosondeo, diagnosticar y resolver problemas técnicos básicos, y asegurar su correcto funcionamiento",
+   "Ejecutar el mantenimiento preventivo del equipo de radiosondeo, diagnosticar y resolver problemas técnicos básicos, y asegurar su correcto funcionamiento",
    "Realizar el control mensual de lanzamiento de radiosondeo, así como gestionar el stock de los insumos para su provisión oportuna y proponer mejoras en la eficiencia del proceso a la Dirección de Redes de Observación y Datos"
   ],
   "knowledge": [
@@ -4809,7 +5027,7 @@
    "Evaluar las curvas altura-gasto para generar caudales y su reporte correspondiente",
    "Realizar la validación de los modelos hidrológicos de pronóstico diario en las cuencas correspondientes a la jurisdicción geográfica",
    "Evaluar los umbrales de alerta ante inundaciones en cuencas priorizadas",
-   "Realizar el servicio el servicio de p ronóstico hidrológico según rol de servicios (horario diurno y nocturno, incluyendo sábados domingos y feriados) para la emisión de los avisos de alerta temprana de inundaciones"
+   "Realizar el servicio el servicio de pronóstico hidrológico según rol de servicios (horario diurno y nocturno, incluyendo sábados domingos y feriados) para la emisión de los avisos de alerta temprana de inundaciones"
   ],
   "knowledge": [
    "Conocimiento en modelos hidrológicos, Conocimiento en modelos hidraulicos",
@@ -5184,11 +5402,11 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=17032",
   "duties": [
    "Monitorear y analizar los datos meteorológicos y productos de sensoramiento remoto (imágenes de satélite, radiosondeos, radar, etc.) para la emisión de pronóstico a muy corto plazo (nowcasting)",
-   "Analizar los modelos numéricos y datos meteorológicos para la realización de pronós ticos de plazo extendido, corto plazo y muy corto plazo",
+   "Analizar los modelos numéricos y datos meteorológicos para la realización de pronósticos de plazo extendido, corto plazo y muy corto plazo",
    "Analizar los modelos numéricos para la elaboración, emisión y publicación de avisos meteorológicos en diferentes escalas temporales",
    "Coordinar la innovación de productos de sensoramiento remoto (imágenes de satélite, radiosondeos, etc.) para fortalecer la vigilancia atmosférica",
    "Participar y coordinar con el Centro de Operaciones de Emergencia Nacional (COEN) a fin de difundir y elaborar productos relacionados a la vigilancia y pronóstico del tiempo",
-   "Proponer y participar en el diseño d e servicios y productos meteorológicos para la gestión de riesgo de desastres"
+   "Proponer y participar en el diseño de servicios y productos meteorológicos para la gestión de riesgo de desastres"
   ],
   "knowledge": [
    "Conocimiento en Nowcasting",
@@ -6043,11 +6261,11 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=16807",
   "duties": [
    "Analizar, procesar y actualizar información hidrológica para la elaboración de productos y servicios hidrológicos de frecuencia diaria",
-   "Actualizar y sistematizar la base de datos georeferenciada de información hidrometeorol ógica con soporte SIG para las cuencas de la región hidrográfica del pacífico",
+   "Actualizar y sistematizar la base de datos georeferenciada de información hidrometeorológica con soporte SIG para las cuencas de la región hidrográfica del pacífico",
    "Analizar y evaluar las aplicaciones del sensoramiento remoto para el monitoreo de inundaciones y su implementación operacional con fines de alerta",
    "Evaluar la eficiencia de los modelos hidrológico de pronóstico diario para cuantificar la incertidumbre de las variables hidrometeorológicas",
    "Realizar la caracterización hidrológica en distritos priorizados para identificar peligro de inundaciones",
-   "Realizar el servicio hidrológico, se gún rol de servicios (horario diurno y nocturno, incluyendo sábados domingos y feriados), para la emisión de los avisos de alerta temprana de inundaciones"
+   "Realizar el servicio hidrológico, según rol de servicios (horario diurno y nocturno, incluyendo sábados domingos y feriados), para la emisión de los avisos de alerta temprana de inundaciones"
   ],
   "knowledge": [
    "Conocimiento en Modelos Hidrológicos",
@@ -6203,7 +6421,7 @@
   "duties": [
    "Proponer, verificar y validar metodologías, métodos y técnicas en materia de comprobación y/o calibración de instrumental y equipos meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico de la Red",
    "Expandir y validar certificados de verificación y/o calibración de equipos e instrumental meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico para la confiabilidad de la información",
-   "Efectuar la ve rificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de los datos meteorológicos e hidrológicos",
+   "Efectuar la verificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de los datos meteorológicos e hidrológicos",
    "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental, equipos e instrumentos de la Red nacional de observación",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la Organización Meteorológica Mundial",
    "Evaluar los patrones institucionales necesarios del Laboratorio de metrología, meteología, hidrología, agrometeorología y ambiental atmosférica, para el aseguramiento de la trazabilidad nacional e internacional"
@@ -6419,7 +6637,7 @@
    "Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
    "Proponer, verificar y validar metodologías, métodos y técnicas en materia de comprobación y/o calibración de instrumental y equipos meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico de la Red",
    "Expandir y validar certificados de verificación y/o calibración de equipos e instrumental meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico para la confiabilidad de la información",
-   "Efectuar la verificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de l os datos meteorológicos e hidrológicos",
+   "Efectuar la verificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de los datos meteorológicos e hidrológicos",
    "Elaborar procedimientos e instructivos de verificación metrólogica y calibración del instrumental, equipos e instrumentos de la Red nacional de observación",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la Organización Meteorológica Mundial"
   ],
@@ -6796,7 +7014,7 @@
    "Analizar información meteorológica y realizar el seguimiento de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
    "Participar en la elaboración de pronósticos diarios a tiempo extendido a (03) días para los provincias y distritos de Piura y Tumbes",
-   "Participar en la elaboración de avisos meteorológicos e hidrológicos , sobre la presencia de eventos extremos de Piura y Tumbes",
+   "Participar en la elaboración de avisos meteorológicos e hidrológicos, sobre la presencia de eventos extremos de Piura y Tumbes",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios para su difusión",
    "Participar en la vigilancia atmosférica de incendios forestales"
   ],
@@ -8800,7 +9018,7 @@
   "closes": "2024-04-23",
   "place": "Dirección zonal Lima",
   "unit": "",
-  "degrees": "s se consideran como experi encia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorología y/o Física Cursos y/o Estudios de especialización Cursos de lenguaje de programación (Matlab y/o Fortran y/o Grads)  Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto i",
+  "degrees": "se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorología y/o Física Cursos y/o Estudios de especialización Cursos de lenguaje de programación (Matlab y/o Fortran y/o Grads)  Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto i",
   "physics": true,
   "fields": [
    "Física"
@@ -8822,7 +9040,7 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
-   "Participar en la elaboración de pronósticos diarios de tiempo e xtendido a tres (03) días para distritos priorizados de la región de Ancash",
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la región de Ancash",
    "Participar en la elaboración de avisos hidrometeorológicos, sobre la presencia de eventos extremos de la región Ancash, para su oportuna difusión y toma de decisiones",
    "Elaborar boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
@@ -8938,7 +9156,7 @@
   "closes": "2024-04-23",
   "place": "Dirección zonal Cajamarca",
   "unit": "",
-  "degrees": "eriencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorología y/o Ingeniería Ambiental y/o Geofísica y/o Física y/o Mecánica de Fluidos Cursos y/o Estudios de especialización Cursos de lenguaje de programación Matlab y/o Fortran y/o Grads y/o Phyton y/o SIG  Se deben acreditar mediante un",
+  "degrees": "iencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorología y/o Ingeniería Ambiental y/o Geofísica y/o Física y/o Mecánica de Fluidos Cursos y/o Estudios de especialización Cursos de lenguaje de programación Matlab y/o Fortran y/o Grads y/o Phyton y/o SIG  Se deben acreditar mediante un",
   "physics": true,
   "fields": [
    "Física",
@@ -8963,9 +9181,9 @@
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
    "Participar en la elaboración de pronósticos diarios del tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Trujillo - La Libertad",
    "Participar en la elaboración de avisos meteorológicos sobre la presencia de eventos extremos en la región de La Libertad, para su oportuna difusión y toma de decisiones",
-   "Participar en la elaboración de bo letines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
+   "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos",
-   "Colaborar en el desarrollo de los estudios considerados en el POI, para su posterior difusió n"
+   "Colaborar en el desarrollo de los estudios considerados en el POI, para su posterior difusión"
   ],
   "knowledge": [
    "Conocimientos en procesamiento y manejo de datos meteorológicos",
@@ -9020,7 +9238,7 @@
   "duties": [
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 12",
-   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en las regiones de Apurímac, Cusco y Madre de Dios , para su oportuna difusión y toma de decisiones",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en las regiones de Apurímac, Cusco y Madre de Dios, para su oportuna difusión y toma de decisiones",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos",
    "Actualizar el inventario de información meteorológica de las estaciones ubicadas en la jurisdicción geográfica de la Dirección Zonal 12"
@@ -9056,7 +9274,7 @@
   "closes": "2024-04-23",
   "place": "Dirección zonal Piura",
   "unit": "",
-  "degrees": "os se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorología y/o Física Cursos y/o Estudios de especialización Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads).  Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto i",
+  "degrees": "se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorología y/o Física Cursos y/o Estudios de especialización Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads).  Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto i",
   "physics": true,
   "fields": [
    "Física"
@@ -9156,7 +9374,7 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
-   "Participar en la elaboración de boletines meteorológicos men suales y reportes meteorológicos diarios, para su difusión",
+   "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos",
    "Colaborar en el desarrollo de los estudios considerado en el POI, para su posterior difusión",
    "Actualizar el inventario de información hidrometeorológica de las estaciones de la Dirección Zonal"
@@ -9232,7 +9450,7 @@
   "closes": "2024-04-23",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "izadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Ingeniería Mecánica de Fluidos o Ingeniería Ambiental o Ingeniería Agrícola o Ingeniería Civil o Física Cursos y/o Estudios de especialización Curso de modelamiento hidrológico o hidraulico y/o Sistema de Información Geográfica (ArcGis o QGIS)  Se deben acreditar mediante un certificado, constan",
+  "degrees": "adas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Ingeniería Mecánica de Fluidos o Ingeniería Ambiental o Ingeniería Agrícola o Ingeniería Civil o Física Cursos y/o Estudios de especialización Curso de modelamiento hidrológico o hidraulico y/o Sistema de Información Geográfica (ArcGis o QGIS)  Se deben acreditar mediante un certificado, constan",
   "physics": true,
   "fields": [
    "Física"
@@ -9257,7 +9475,7 @@
    "Desarrollar policy briefs y posters relacionados a la misión del puesto/área"
   ],
   "knowledge": [
-   "Conocimiento en Modelos Hidrológicos y/o Conocimien to en Modelos Hidraulicos",
+   "Conocimiento en Modelos Hidrológicos y/o Conocimiento en Modelos Hidraulicos",
    "Conocimiento en sistemas de informacion Geográfica"
   ],
   "stages": [
@@ -9329,7 +9547,7 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
-   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) día s para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 13",
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 13",
    "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en las regiones de Puno y parte de Moquegua, para su oportuna difusión y toma de decisiones",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
@@ -9628,7 +9846,7 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
-   "Participar en la elaboración de pronósticos diarios de tiempo extendi do a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 11",
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 11",
    "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la Dirección Zonal 11, para su oportuna difusión y toma de decisiones",
    "Elaborar boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
@@ -9665,7 +9883,7 @@
   "closes": "2024-04-04",
   "place": "Dirección zonal Arequipa",
   "unit": "",
-  "degrees": "iempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Ingeniería Meteorológica y/o Ingeniería Ambiental y/o Ingeniería Geofísica y/o Ingeniería Agronómica y/o Ingeniería Agrícola y/o Ciencias Biológicas Cursos y/o Estudios de especialización Cursos de aplicaciones y/o lenguaje de programación SIG (ArcGis o QGIS) y/o L",
+  "degrees": "mpre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Ingeniería Meteorológica y/o Ingeniería Ambiental y/o Ingeniería Geofísica y/o Ingeniería Agronómica y/o Ingeniería Agrícola y/o Ciencias Biológicas Cursos y/o Estudios de especialización Cursos de aplicaciones y/o lenguaje de programación SIG (ArcGis o QGIS) y/o L",
   "physics": true,
   "fields": [
    "Geofísica"
@@ -9687,7 +9905,7 @@
    "Actualizar la base de datos hidrológicos y meteorológicos de la red de estaciones de la Dirección Zonal 6, para realizar actividades operacionales y de estudio",
    "Elaborar curvas altura gasto de los principales ríos de la Dirección Zonal 6, para el cálculo de caudales",
    "Elaborar pronósticos hidrológicos y meteorológicos en el ámbito de la Dirección Zonal 6",
-   "Apoyar en la elaboración de boletines y publica ciones de la Dirección Zonal 6, con fines de difusión",
+   "Apoyar en la elaboración de boletines y publicaciones de la Dirección Zonal 6, con fines de difusión",
    "Apoyar actividades asociadas a proyectos nacionales e internaciones asociadas a mejorar los servicios Climáticos del SENAMHI",
    "Evaluar y validar la información hidrológica y meteorológica de la Red de estaciones del ámbito de la Dirección Zonal 6"
   ],
@@ -11922,7 +12140,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=16118",
   "duties": [
    "Ejecutar el lanzamiento de radiosondeo para la generacion de datos meteorologios de altura, de lunes a domingo y feriados de acuerdo a los horarios establecidos por el protocolo de lanzamiento del SENAMHI",
-   "Analizar y transmitir la informacion meteorologica de altura para el fortalecimiento del brief ing y avisos meteorológicos",
+   "Analizar y transmitir la informacion meteorologica de altura para el fortalecimiento del briefing y avisos meteorológicos",
    "Analizar la salida de los modelos numéricos del tiempo para la elaboración avisos y pronosticos meteorologicos",
    "Analizar, interpretar y generar un reporte de la data obtenida de radiosondeo",
    "Ejecutar el mantenimiento preventivo del equipo de radiosondeo",
@@ -11978,7 +12196,7 @@
   "closes": "2024-02-02",
   "place": "Dirección zonal Arequipa",
   "unit": "",
-  "degrees": "ue éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorologia, Ingeniería Ambiental, Ingeniería Electrónica, Ingeniería Geofisica, Física, Ingeniería Civil, Ingenieria Agronoma, Ingeniería Mecanica de Fluidos. Cursos y/o Estudios de especialización Curso de Meteorología y/o Cl imatología y/o métodos numéricos y/o estad",
+  "degrees": "ue éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios Bachiller Universitario en Meteorologia, Ingeniería Ambiental, Ingeniería Electrónica, Ingeniería Geofisica, Física, Ingeniería Civil, Ingenieria Agronoma, Ingeniería Mecanica de Fluidos. Cursos y/o Estudios de especialización Curso de Meteorología y/o Climatología y/o métodos numéricos y/o estadí",
   "physics": true,
   "fields": [
    "Física",
@@ -12002,10 +12220,10 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=16116",
   "duties": [
    "Analizar y transmitir la informacion meteorologica de altura para el fortalecimiento del briefing y avisos meteorológicos",
-   "Analizar la salida de los modelos numéricos del t iempo para la elaboración avisos y pronosticos meteorologicos",
+   "Analizar la salida de los modelos numéricos del tiempo para la elaboración avisos y pronosticos meteorologicos",
    "Analizar, interpretar y generar un reporte de la data obtenida de radiosondeo",
    "Ejecutar el mantenimiento preventivo del equipo de radiosondeo",
-   "Realizar el control mensual de lanzamiento de radi osondeo, asi como indicar el stock de los insumos para su respectiva informacion a la Dirección de Redes de Observación y Datos",
+   "Realizar el control mensual de lanzamiento de radiosondeo, asi como indicar el stock de los insumos para su respectiva informacion a la Dirección de Redes de Observación y Datos",
    "Consolidar e interpretar las imágenes de satélite VI, IR, VW"
   ],
   "knowledge": [
@@ -12450,12 +12668,14 @@
   "closes": "2023-11-13",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "ional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Univers itario en Ingeniería Meteorológica y/o Ingeniería Ambiental y/o Física y/o Matemática. Cursos y/o Estudios de especialización • Curso de lenguaje de prog ramación (Fortran y/o Matla b) y/o Programación R y/o Grads y/o P ython) y/ o p ronostico climático estacional",
+  "degrees": "onal, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Ingeniería Meteorológica y/o Ingeniería Ambiental y/o Física y/o Matemática. Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Fortran y/o Matlab) y/o Programación R y/o Grads y/o Python) y/o pronostico climático estacional y/o",
   "physics": true,
   "fields": [
    "Física"
   ],
   "skills": [
+   "Python",
+   "MATLAB",
    "Fortran",
    "Excel",
    "Estadística",
@@ -12471,7 +12691,7 @@
   "duties": [
    "Analizar y validar datos climáticos para la elaboración de productos de la subdirección",
    "Proponer y elaborar notas técnicas en el marco de la variabilidad climática en la escala interanual, estacional y subestacional para la mejora de productos y servicios climáticos",
-   "Proponer, diseñar y eje cutar proyectos de investigación y estudios relacionado s con las competencias de la Subdirección. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
+   "Proponer, diseñar y ejecutar proyectos de investigación y estudios relacionados con las competencias de la Subdirección. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
    "Conducir y/o elaborar artículos científicos sobre el comportamiento atmosférico asociadas a la variabilidad climática para el fortalecimiento de conocimiento tecnico-cientifico de la subdirección",
    "Diseñar procesos para la mejora de la modelación estadística para los pronósticos estacionales y subestaciones para fortalecer los servicios climáticos",
    "Participar en mesas de trabajo y transferencia de información técnico científica como parte de la difusión y divulgación de los servicios climáticos"
@@ -12628,7 +12848,7 @@
   "closes": "2023-10-27",
   "place": "Dirección zonal Arequipa",
   "unit": "",
-  "degrees": "que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Técnico Superior en Agropecuaria y/o Egresado Universitario en Ingeniería Ambiental, Agronomía, Geofísica y/o Biología. Cursos y/o Estudios de especialización • Curso relacionado a monitoreo ambiental. • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye",
+  "degrees": "ue éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Técnico Superior en Agropecuaria y/o Egresado Universitario en Ingeniería Ambiental, Agronomía, Geofísica y/o Biología. Cursos y/o Estudios de especialización • Curso relacionado a monitoreo ambiental. • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye",
   "physics": true,
   "fields": [
    "Geofísica"
@@ -12742,7 +12962,7 @@
   "closes": "2023-10-27",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "s se considera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller universitario en Meteorología o Física con Egresado en Maestría de Meteorología o afines y/o Título Universitario en Meteorología o Física Cursos y/o Estudios de especialización • Curso de Python y/o radar y/o imágenes satelitales y",
+  "degrees": "se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller universitario en Meteorología o Física con Egresado en Maestría de Meteorología o afines y/o Título Universitario en Meteorología o Física Cursos y/o Estudios de especialización • Curso de Python y/o radar y/o imágenes satelitales y",
   "physics": true,
   "fields": [
    "Física"
@@ -12769,7 +12989,7 @@
    "Realizar investigación enfocado en el desarrollo de productos de nowcasting en base a la información obtenida por los radares meteorológicos, que servirán como insumo para la mejora del sistema de alerta temprana"
   ],
   "knowledge": [
-   "Conocimientos en Li nux, lenguajes de programación, sensoramiento remoto, gestión de riesgo de desastres"
+   "Conocimientos en Linux, lenguajes de programación, sensoramiento remoto, gestión de riesgo de desastres"
   ],
   "stages": [
    {
@@ -13058,7 +13278,7 @@
   "closes": "2023-09-27",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "s se considera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller universitario en Meteorología o Física con Egresado en Maestría de Meteorología o afines y/o Título Universitario en Meteorología o Física Cursos y/o Estudios de especialización • Curso de Python y/o radar y/o imágenes satelitales y",
+  "degrees": "se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller universitario en Meteorología o Física con Egresado en Maestría de Meteorología o afines y/o Título Universitario en Meteorología o Física Cursos y/o Estudios de especialización • Curso de Python y/o radar y/o imágenes satelitales y",
   "physics": true,
   "fields": [
    "Física"
@@ -13234,7 +13454,7 @@
   "closes": "2023-09-15",
   "place": "Dirección zonal Arequipa",
   "unit": "",
-  "degrees": "que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Técnico Superior en Agropecuaria y/o Egresado Universitario en Ingeniería Ambiental, Agronomía, Geofísica y/o Biología. Cursos y/o Estudios de especialización • Curso de Programación en \"R\" y/o Python • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye",
+  "degrees": "ue éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Técnico Superior en Agropecuaria y/o Egresado Universitario en Ingeniería Ambiental, Agronomía, Geofísica y/o Biología. Cursos y/o Estudios de especialización • Curso de Programación en \"R\" y/o Python • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye",
   "physics": true,
   "fields": [
    "Geofísica"
@@ -13349,7 +13569,7 @@
   "closes": "2023-09-15",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "a profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de fortran y/o GrADS y/o SIG (ArcGIS, QGIS) y/o meteorología tropical y/o sensoramiento remoto • Se deben acreditar mediante un certificado, con",
+  "degrees": "profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de fortran y/o GrADS y/o SIG (ArcGIS, QGIS) y/o meteorología tropical y/o sensoramiento remoto • Se deben acreditar mediante un certificado, con",
   "physics": true,
   "fields": [
    "Física"
@@ -13465,7 +13685,7 @@
   "closes": "2023-08-15",
   "place": "Dirección zonal Puno",
   "unit": "",
-  "degrees": "se considera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología y/o Física y/o Ingeniería Ambiental. Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads) • Se deben acreditar mediante un certificado, constancia u ot",
+  "degrees": "e consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología y/o Física y/o Ingeniería Ambiental. Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads) • Se deben acreditar mediante un certificado, constancia u ot",
   "physics": true,
   "fields": [
    "Física"
@@ -13486,8 +13706,8 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=15889",
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
-   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regi onal) para reforzar la elaboración del pronóstico del tiempo",
-   "Participar en la elaborac ión de avisos meteorológicos, sobre la presencia de eventos extremos en las regiones de Puno y parte de Moquegua, para su oportuna difusión y toma de decisiones",
+   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en las regiones de Puno y parte de Moquegua, para su oportuna difusión y toma de decisiones",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos",
    "Colaborar en el desarrollo de los estudios considerado en el POI, para su posterior difusión"
@@ -13684,7 +13904,7 @@
   "closes": "2023-06-13",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "omo experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Cursos de Fortran y/o Matlab y/o R y/o Grads y/o SIG. • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye c",
+  "degrees": "o experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Cursos de Fortran y/o Matlab y/o R y/o Grads y/o SIG. • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye c",
   "physics": true,
   "fields": [
    "Física"
@@ -13742,7 +13962,7 @@
   "closes": "2023-06-13",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "eriencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Ingeniería Meteorológica y/o Ingeniería Ambiental y/o Física. Cursos y/o Estudios de especialización • Cursos de aplicaciones de Matlab a la meteorología y/o lenguaje de programación SIG (deseable ArcGis o QGIS) y/o Lenguaje de programación en Grads y/o",
+  "degrees": "iencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Ingeniería Meteorológica y/o Ingeniería Ambiental y/o Física. Cursos y/o Estudios de especialización • Cursos de aplicaciones de Matlab a la meteorología y/o lenguaje de programación SIG (deseable ArcGis o QGIS) y/o Lenguaje de programación en Grads y/o",
   "physics": true,
   "fields": [
    "Física"
@@ -13802,7 +14022,7 @@
   "closes": "2023-06-13",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "omo experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de fortran y/o GrADS y/o SIG y/o gestión de riesgo de desastres y/o meteorología tropical • Se deben acreditar mediante un certificado, constanc",
+  "degrees": "o experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de fortran y/o GrADS y/o SIG y/o gestión de riesgo de desastres y/o meteorología tropical • Se deben acreditar mediante un certificado, constanc",
   "physics": true,
   "fields": [
    "Física"
@@ -14078,7 +14298,7 @@
   "closes": "2023-05-03",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "a n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología o Ingeniería Meteorológica o Física o Matemática o Ingeniera Ambiental. Cursos y/o Estudios de especialización • Curso en Fortran y/o Grads y/o Phyton y/o R y/o Matlab. • Se deben acreditar mediante un certificado, constancia u o",
+  "degrees": "n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología o Ingeniería Meteorológica o Física o Matemática o Ingeniera Ambiental. Cursos y/o Estudios de especialización • Curso en Fortran y/o Grads y/o Phyton y/o R y/o Matlab. • Se deben acreditar mediante un certificado, constancia u o",
   "physics": true,
   "fields": [
    "Física"
@@ -14102,8 +14322,8 @@
    "Procesar y analizar el control de calidad y homogenización de datos meteorológicos de las estaciones para la vigilancia del cambio climático",
    "Procesar información de modelos globales y re-análisis para analizar eventos extremos, variabilidad y cambio climático",
    "Ejecutar modelos numéricos atmosféricos para analizar la variabilidad y cambio climático. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
-   "Participar en la elaboración de informes técnicos, notas técnicas relacionadas al modela miento numérico del clima y cambio climático a nivel nacional",
-   "Participar en la elaboración de planes, procedimientos, directivas, instructivos, protocolos y otro s documentos de gestión, de acuerdo a la normativa vigente, en el campo del modelamiento numérico del clima y cambio climático",
+   "Participar en la elaboración de informes técnicos, notas técnicas relacionadas al modelamiento numérico del clima y cambio climático a nivel nacional",
+   "Participar en la elaboración de planes, procedimientos, directivas, instructivos, protocolos y otros documentos de gestión, de acuerdo a la normativa vigente, en el campo del modelamiento numérico del clima y cambio climático",
    "Participar en la elaboración de estudios e investigaciones sobre temas de modelización numérica del clima y cambio climático para la mejora de los servicios de la entidad"
   ],
   "knowledge": [
@@ -14156,7 +14376,7 @@
   "closes": "2023-03-22",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "do realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Ingeniería Mecánica de Fluidos o Ingeniería Ambiental o Ingeniería Agrícola o Ingeniería Geográfica o Física. Cursos y/o Estudios de especialización • Curso de modelamiento hidrológico o hidráulico y/o Curso de Sistema de Información Geográfica (ArGis o QGIS) y/o Curso de programación R o Matlab o Pyt",
+  "degrees": "realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Ingeniería Mecánica de Fluidos o Ingeniería Ambiental o Ingeniería Agrícola o Ingeniería Geográfica o Física. Cursos y/o Estudios de especialización • Curso de modelamiento hidrológico o hidráulico y/o Curso de Sistema de Información Geográfica (ArGis o QGIS) y/o Curso de programación R o Matlab o Pyt",
   "physics": true,
   "fields": [
    "Física"
@@ -14278,7 +14498,7 @@
   "closes": "2023-03-20",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "nsidera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología, Ingeniería Ambiental, Física, Ingeniería agrícola o Agronomía Cursos y/o Estudios de especialización • Curso de Rstudio y/o Python y/o Análisis de datos • Se deben acreditar mediante un certificado, constancia u otro medio",
+  "degrees": "sideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología, Ingeniería Ambiental, Física, Ingeniería agrícola o Agronomía Cursos y/o Estudios de especialización • Curso de Rstudio y/o Python y/o Análisis de datos • Se deben acreditar mediante un certificado, constancia u otro medio",
   "physics": true,
   "fields": [
    "Física"
@@ -14298,10 +14518,10 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=15668",
   "duties": [
    "Desarrollar e implementar encuestas para la generación de información primaria para los estudios agrometeorológicos",
-   "Realizar el procesamiento y análisis de datos para la elaboración de investi gaciones agrometeorológicas y es tudios relacionados al im pacto y adaptación al cambio climático, en agroecosistemas y ecosistemas naturales",
+   "Realizar el procesamiento y análisis de datos para la elaboración de investigaciones agrometeorológicas y estudios relacionados al impacto y adaptación al cambio climático, en agroecosistemas y ecosistemas naturales",
    "Recopilar, analizar e interpretar información agrometeorológica y estadística para los estudios e investigaciones agrometeorológicas y elaborar reportes técnicos",
    "Participar en la elaboración de material de difusión de información agroclimática para los talleres de capacitación",
-   "Analizar tendencias e n el comportamiento de las variables agrometeorológicas e índices agroclimáticos y evaluar el impacto socioeconómico y ambiental en el sector agropecuario"
+   "Analizar tendencias en el comportamiento de las variables agrometeorológicas e índices agroclimáticos y evaluar el impacto socioeconómico y ambiental en el sector agropecuario"
   ],
   "knowledge": [
    "Conocimiento en Meteorología aplicada a la actividad agropecuaria",
@@ -14437,7 +14657,7 @@
   "closes": "2023-03-01",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "a profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de Fortran y/o GrADS y/o SIG y/o gestión de riesgo de desastres y/o meteorología tropical. • Se deben acreditar mediante un certificado, constan",
+  "degrees": "profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de Fortran y/o GrADS y/o SIG y/o gestión de riesgo de desastres y/o meteorología tropical. • Se deben acreditar mediante un certificado, constan",
   "physics": true,
   "fields": [
    "Física"
@@ -14537,7 +14757,7 @@
   "closes": "2023-02-07",
   "place": "Dirección zonal Piura",
   "unit": "",
-  "degrees": "se considera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología y/o Ambiental y/o Física Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads). • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto",
+  "degrees": "e consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología y/o Ambiental y/o Física Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads). • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto",
   "physics": true,
   "fields": [
    "Física"
@@ -14561,7 +14781,7 @@
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
    "Participar en la elaboración de pronósticos diarios a tiempo extendido a (03) días para los provincias y distritos de Piura y Tumbes. Ministerio del Ambiente Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI OFICINA DE RECURSOS HUMANOS PERÚ",
    "Participar en la elaboración de avisos meteorológicos e hidrológicos, sobre la presencia de eventos extremos de Piura y Tumbes",
-   "Participar en la elaboración de boletines meteoro lógicos mensuales y reportes meteorológicos diarios para su difusión",
+   "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios para su difusión",
    "Participar en la vigilancia atmosférica de incendios forestales"
   ],
   "knowledge": [
@@ -14735,7 +14955,7 @@
   "closes": "2023-01-27",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "nsidera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología, Ingeniería Ambiental, Física. Cursos y/o Estudios de especialización • Curso de Rstudio y/o Python y/o Análisis de datos • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualqu",
+  "degrees": "sideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller en Meteorología, Ingeniería Ambiental, Física. Cursos y/o Estudios de especialización • Curso de Rstudio y/o Python y/o Análisis de datos • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualqu",
   "physics": true,
   "fields": [
    "Física"
@@ -14759,7 +14979,7 @@
    "Aplicar matemática, física y modelamiento computacional para generar, interpretar y mejorar los modelos de predicción del tiempo y clima para los estudios e investigaciones agrometeorológicas",
    "Elaborar reportes técnicos e informes de investigación relacionados con los estudios e investigaciones agrometeorológicas",
    "Elaborar investigación sobre cambio climático y su impacto en los cultivos y ecosistemas naturales",
-   "Mantenerse actualizado con los avances c ientíficos y tecnológicos en temáticas relacionadas a la misión del puesto/área"
+   "Mantenerse actualizado con los avances científicos y tecnológicos en temáticas relacionadas a la misión del puesto/área"
   ],
   "knowledge": [
    "Conocimientos en meteorología aplicada a la actividad agropecuaria",
@@ -14913,7 +15133,7 @@
   "closes": "2022-12-09",
   "place": "Dirección zonal Ica",
   "unit": "",
-  "degrees": "se considera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología y/o Física Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads) • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto",
+  "degrees": "e consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología y/o Física Cursos y/o Estudios de especialización • Curso de lenguaje de programación (Matlab y/o Fortran y/o Grads) • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto",
   "physics": true,
   "fields": [
    "Física"
@@ -14934,7 +15154,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=15554",
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
-   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para r eforzar la elaboración del pronostico del tiempo",
+   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos",
    "Colaborar en el desarrollo de los estudios considerado en el POI, para su posterior difusión",
@@ -15551,7 +15771,7 @@
   "closes": "2022-11-03",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "xperiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Física. Cursos y/o Estudios de especialización • Curso de Rstudio y/o Python y/o Análisis de datos. • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualq",
+  "degrees": "eriencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Física. Cursos y/o Estudios de especialización • Curso de Rstudio y/o Python y/o Análisis de datos. • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualq",
   "physics": true,
   "fields": [
    "Física"
@@ -15574,9 +15794,9 @@
    "Registrar y analizar información meteorológica, climática, agroclimática, satelital, radar, percepción remota, para los estudios e investigaciones agrometeorológicas",
    "Elaborar interpretaciones del comportamiento de patrones de la Tierra, Océano, Atmósfera para los estudios e investigaciones agrometeorológicas",
    "Aplicar matemática, física y modelamiento computacional para generar, interpretar y mejorar los modelos de predicción del tiempo y clima para los estudios e investigaciones agrometeorológicas",
-   "Elaborar reportes técnicos e informes de investigación relacionados con los estu dios e investigaciones agrometeorológicas",
+   "Elaborar reportes técnicos e informes de investigación relacionados con los estudios e investigaciones agrometeorológicas",
    "Elaborar investigación sobre cambio climático y su impacto en los cultivos y ecosistemas naturales",
-   "Mantenerse actualizado con los avances científicos y tecnológicos en temáticas rela cionadas a la misión del puesto/área"
+   "Mantenerse actualizado con los avances científicos y tecnológicos en temáticas relacionadas a la misión del puesto/área"
   ],
   "knowledge": [
    "Conocimientos en meteorología aplicada a la actividad agropecuaria",
@@ -15710,7 +15930,7 @@
   "closes": "2022-10-21",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "a profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de Fortran o Matlab o R o Grads o SIG • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualquier m",
+  "degrees": "profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario en Meteorología o Ingeniería Ambiental o Ciencias Físicas. Cursos y/o Estudios de especialización • Curso de Fortran o Matlab o R o Grads o SIG • Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualquier m",
   "physics": true,
   "fields": [
    "Física"
@@ -15736,7 +15956,7 @@
    "Monitorear y analizar los datos meteorológicos de estaciones automáticas e imágenes satelitales para la emisión de pronóstico a cortísimo plazo (nowcasting)",
    "Analizar los modelos numéricos y datos meteorológicos para la realización de pronósticos de precipitaciones a 12 horas",
    "Vigilar las condiciones del tiempo meteorológico, asimismo como el análisis de modelos numéricos para la emisión pronósticos de condiciones meteorológicas en las próximas 72 horas (horario diurno y nocturno)",
-   "Participar en el Centro de Operaciones de Emergencia Nacional ( COEN) a fin de difundirlos productos relacionados a pronósticos del tiempo",
+   "Participar en el Centro de Operaciones de Emergencia Nacional (COEN) a fin de difundirlos productos relacionados a pronósticos del tiempo",
    "Participar en el diseño o implementación de servicios y productos meteorológicos para la gestión de riesgo de desastres"
   ],
   "knowledge": [
@@ -17092,7 +17312,7 @@
   "closes": "2022-07-05",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "ido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Título Profesional de Ingeniería Agrónoma y/o Ingeniería Meteorológica y/o Ingeniería Geográfica y/o Biología y/o Física. Cursos y/o Estudios de especialización • Contar con dos (02) cursos, como mínimo de la siguiente relación: Cursos relacionados en gestión de riesgo agroclimático y/o FORTRAN y/o lenguaje de pr",
+  "degrees": "o realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Título Profesional de Ingeniería Agrónoma y/o Ingeniería Meteorológica y/o Ingeniería Geográfica y/o Biología y/o Física. Cursos y/o Estudios de especialización • Contar con dos (02) cursos, como mínimo de la siguiente relación: Cursos relacionados en gestión de riesgo agroclimático y/o FORTRAN y/o lenguaje de pr",
   "physics": true,
   "fields": [
    "Física"
@@ -17997,7 +18217,7 @@
   "duties": [
    "Implementar modelos de digitalización e índices de vegetación para el monitoreo del estado fitosanitario, ciclo vegetativo y condiciones nutricionales de las plantas",
    "Procesamiento de imágenes multiespectrales para la generación de índices agrometeorológicos",
-   "Generar, procesar, analizar, digitalizar y difu ndir la información cartográfica para la elaboración de boletines de monitoreo y pronostico del riesgo agroclimático",
+   "Generar, procesar, analizar, digitalizar y difundir la información cartográfica para la elaboración de boletines de monitoreo y pronostico del riesgo agroclimático",
    "Brindar asesoramiento y asistencia técnica en el ámbito de su competencia a los especialistas agrónomos de las Direcciones Zonales",
    "Participar en la generación y análisis de información cartográfica para el Atlas Agroclimático",
    "Participar en la elaboración y edición de materiales de difusión de la información agroclimática"
@@ -18201,7 +18421,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14849",
   "duties": [
    "Atender, vía telefónica, a los usuarios en sus consultas hidrometeorológicas para facilitar y brindar un mejor servicio acorde a los procesos establecidos",
-   "Elaborar informes técnicos d e condiciones hidrometeorológicas pasadas, solicitados por la Unidad de Atención al Cliente, a fin de brindar una atención de calidad a los usuarios",
+   "Elaborar informes técnicos de condiciones hidrometeorológicas pasadas, solicitados por la Unidad de Atención al Cliente, a fin de brindar una atención de calidad a los usuarios",
    "Realizar vídeos informativos sobre eventos meteorológicos para las redes sociales, en un estándar aceptable para una mejor información hacia los ciudadanos",
    "Atender a los diferentes medios de prensa de alcance local con la finalidad de brindar información pertinente y oportuna a la población",
    "Cumplir con las normas de Seguridad y Salud en el Trabajo establecido por el SENAMHI"
@@ -18321,7 +18541,7 @@
    "Apoyar en la operación, mantenimiento y control de la Red de las Estaciones de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios, en coordinación con la DZ12 y la DRD, conforme a sus competencias, las normas técnicas del SENAMHI y de la OMM",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
    "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
-   "Participar en la elabo ración de boletines meteorológicos y/o ambiental atmosféricos mensuales y reportes meteorológicos y/o ambiental atmosféricos diarios para su difusión"
+   "Participar en la elaboración de boletines meteorológicos y/o ambiental atmosféricos mensuales y reportes meteorológicos y/o ambiental atmosféricos diarios para su difusión"
   ],
   "knowledge": [
    "Conocimientos en el procesamiento y manejo de datos meteorológicos",
@@ -18359,7 +18579,7 @@
   "physics": false,
   "fields": [],
   "skills": [],
-  "stipend": null,
+  "stipend": 1000.0,
   "vacancies": 3,
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14833"
@@ -18537,7 +18757,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14794",
   "duties": [
    "Garantizar la operacionalidad de la modelización numérica del tiempo y ambiental atmosférica, para su correcta ejecución diaria y emisión oportuna",
-   "Fortalecer herramientas de predicción numérica del tiempo y ambiental atmo sférica, para atención de nuevas demandas de servicios y productos",
+   "Fortalecer herramientas de predicción numérica del tiempo y ambiental atmosférica, para atención de nuevas demandas de servicios y productos",
    "Fortalecer la operacionalidad del sistema de verificación estadística de la predicción numérica del tiempo dirigida a usuarios internos",
    "Elaborar estudios e investigaciones sobre modelización numérica del tiempo y ambiental atmosférico para realizar mejoras en la predicción numérica y sus aplicaciones",
    "Evaluar la física y dinámica de los modelos numéricos del tiempo y ambiental atmosférico, a fin de introducir mejoras internas de los modelos",
@@ -18979,10 +19199,10 @@
   "duties": [
    "Garantizar la operacionalidad de la modelización numérica del tiempo y ambiental atmosférica, para su correcta ejecución diaria y emisión oportuna",
    "Fortalecer herramientas de predicción numérica del tiempo y ambiental atmosférica, para atención de nuevas demandas de servicios y productos",
-   "Fortalecer la sistematización y operacionalidad de la modelizac ión numérica del tiempo y ambiental atmosférica para su correcta ejecución diaria y emisión de productos a usuarios internos y externos",
+   "Fortalecer la sistematización y operacionalidad de la modelización numérica del tiempo y ambiental atmosférica para su correcta ejecución diaria y emisión de productos a usuarios internos y externos",
    "Fortalecer la operacionalidad del sistema de verificación estadística de la predicción numérica del tiempo dirigida a usuarios internos",
    "Elaborar estudios e investigaciones sobre modelización numérica del tiempo y ambiental atmosférico para realizar mejoras en la predicción numérica y sus aplicaciones",
-   "Evaluar la física y dinámica de los modelos numéricos del tiempo y ambiental atmos férico, a fin de introducir mejoras internas de los modelos"
+   "Evaluar la física y dinámica de los modelos numéricos del tiempo y ambiental atmosférico, a fin de introducir mejoras internas de los modelos"
   ],
   "knowledge": [
    "Conocimiento en manejo del sistema Linux y visualizador GrADS",
@@ -19214,11 +19434,11 @@
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14587",
   "duties": [
-   "Analizar información meteorológica y realizar el seguimien to de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo regional",
+   "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo regional",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo regional",
    "Apoyar en la operación, mantenimiento y control de la Red de las Estaciones de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios, en coordinación con la DZ12 y la DRD, conforme a sus competencias, las normas técnicas del SENAMHI y de la OMM",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
-   "Participar en la elaboración de avis os meteorológicos, sobre la presencia de eventos extremos en la región de Madre de Dios, para su oportuna difusión y toma de decisiones; y evaluar su s efectos en la hidrología con el órgano competente",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Madre de Dios, para su oportuna difusión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
    "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios"
   ],
   "knowledge": [
@@ -19493,7 +19713,7 @@
   "closes": "2020-10-12",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "timo año de estudios se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Título Profesional en Física y/o Ingeniería Electrónica y/o Ingeniería Química y/o Ingeniería Meteorológica y/o Ingeniería Industrial. Cursos y/o Estudios de especialización • Diplomado en Gesti ón de laboratorios de calib",
+  "degrees": "timo año de estudios se consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Título Profesional en Física y/o Ingeniería Electrónica y/o Ingeniería Química y/o Ingeniería Meteorológica y/o Ingeniería Industrial. Cursos y/o Estudios de especialización • Diplomado en Gestión de laboratorios de calibr",
   "physics": true,
   "fields": [
    "Física"
@@ -19512,11 +19732,11 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14427",
   "duties": [
    "Proponer, verificar y validar metodologías, métodos y técnicas en materia de verificación y/o calibración de instrumental y equipos meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico de la Red",
-   "Expedir y validar los certificados d e verificación y/o calibración de equipos e instrumental meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico para la confiabilidad de la información",
-   "Efectuar la verificación metrológica y calibración del instrumental de la red nac ional de observación, para asegurar la confiabilidad de los datos meteorológicos e hidrológicos",
+   "Expedir y validar los certificados de verificación y/o calibración de equipos e instrumental meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico para la confiabilidad de la información",
+   "Efectuar la verificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de los datos meteorológicos e hidrológicos",
    "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental, equipos e instrumentos de la Red nacional de observación",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la Organización Meteorológica Mundial",
-   "Evaluar los patro nes institucionales necesarios del Laboratorio de Metrología meteorología, hidrología, agrometeorología y ambiental atmosférica, para el aseguramiento de la trazabilidad nacional e internacional"
+   "Evaluar los patrones institucionales necesarios del Laboratorio de Metrología meteorología, hidrología, agrometeorología y ambiental atmosférica, para el aseguramiento de la trazabilidad nacional e internacional"
   ],
   "knowledge": [
    "Conocimiento en manejo de equipos de laboratorio, cálculo de incertidumbre, aplicación de técnicas experimentales"
@@ -19686,7 +19906,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14388",
   "duties": [
    "Proponer, verificar y validar metodologías, métodos y técnicas en materia de verificación y/o calibración de instrumental y equipos meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico de la Red",
-   "Expedir y validar los certificados de verificación y/o calibración de equipos e instrumental meteorológicos, hidrológicos, agrometeo rológicos y de ambiente atmosférico para la confiabilidad de la información",
+   "Expedir y validar los certificados de verificación y/o calibración de equipos e instrumental meteorológicos, hidrológicos, agrometeorológicos y de ambiente atmosférico para la confiabilidad de la información",
    "Efectuar la verificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de los datos meteorológicos e hidrológicos",
    "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental, equipos e instrumentos de la Red nacional de observación",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la Organización Meteorológica Mundial",
@@ -19762,7 +19982,7 @@
   "closes": "2020-08-21",
   "place": "Dirección zonal Cusco",
   "unit": "",
-  "degrees": "como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario de Meteorología y/o Ambiental y/o Física y/o Forestal y/o Agronomía Conocimientos para el puesto y/o cargo • Conocimientos en el procesamiento y manejo de datos meteorológicos • Conocimiento de lenguaje de programación • Conocimiento",
+  "degrees": "omo experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario de Meteorología y/o Ambiental y/o Física y/o Forestal y/o Agronomía Conocimientos para el puesto y/o cargo • Conocimientos en el procesamiento y manejo de datos meteorológicos • Conocimiento de lenguaje de programación • Conocimiento",
   "physics": true,
   "fields": [
    "Física"
@@ -19783,7 +20003,7 @@
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo regional",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo regional",
    "Apoyar en la operación, mantenimiento y control de la Red de las Estaciones de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios, en coordinación con la DZ12 y la DRD, conforme a sus competencias, las normas técnicas del SENAMHI y de la OMM",
-   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres ( 03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
    "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Madre de Dios, para su oportuna difusión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
    "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios"
   ],
@@ -20159,7 +20379,7 @@
   "closes": "2020-06-26",
   "place": "Dirección zonal Puno",
   "unit": "",
-  "degrees": "se considera n como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario de Meteorología y/o Física y/o Ingeniería Ambiental Cursos y/o Estudios de especialización • Cursos de lenguaje de programación (Matlab y/o Fortran y/o Grads) • Se deben acreditar mediante un certificado, constancia u ot",
+  "degrees": "e consideran como experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario de Meteorología y/o Física y/o Ingeniería Ambiental Cursos y/o Estudios de especialización • Cursos de lenguaje de programación (Matlab y/o Fortran y/o Grads) • Se deben acreditar mediante un certificado, constancia u ot",
   "physics": true,
   "fields": [
    "Física"
@@ -20221,7 +20441,7 @@
   "closes": "2020-06-26",
   "place": "Dirección zonal Cusco",
   "unit": "",
-  "degrees": "como experiencia profesional, siempre que éstas hayan sido realizadas bajo el … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario de Meteorología y/o Ambiental y/o Física y/o Forestal y/o Agronomía Conocimientos para el puesto y/o cargo • Conocimiento en Seguridad y Salud • Conocimiento en Medicina Ocupacional • No requieren documentación que lo sustente, por lo",
+  "degrees": "omo experiencia profesional, siempre que éstas hayan sido realizadas bajo el a … Formación académica, Grado Académico y/o Nivel de Estudios • Bachiller Universitario de Meteorología y/o Ambiental y/o Física y/o Forestal y/o Agronomía Conocimientos para el puesto y/o cargo • Conocimiento en Seguridad y Salud • Conocimiento en Medicina Ocupacional • No requieren documentación que lo sustente, por lo",
   "physics": true,
   "fields": [
    "Física"
@@ -20242,7 +20462,7 @@
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo regional",
    "Apoyar en la operación, mantenimiento y control de la Red de las Estaciones de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios, en coordinación con la DZ12 y la DRD, conforme a sus competencias, las normas técnicas del SENAMHI y de la OMM",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
-   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Madre de Dios, para su oportuna difu sión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Madre de Dios, para su oportuna difusión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
    "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios"
   ],
   "knowledge": [
@@ -20381,9 +20601,9 @@
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo regional",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo regional",
    "Apoyar en la operación, mantenimiento y control de la Red de las Estaciones de la jurisdicción geográfica de la Oficina de Enlace - Apurimac, en coordinacion con la DZ12 y la DRD, conforme a sus competencias, las normas técnicas del SENAMHI y de la OMM",
-   "Participar en la elaboración de pronósticos diarios de tiempo extend ido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Apurimac",
-   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Apurimac, para su oportuna difus ión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
-   "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de l a Oficina de Enlace - Apurimac"
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Apurimac",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Apurimac, para su oportuna difusión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
+   "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Apurimac"
   ],
   "knowledge": [
    "Conocimientos en el procesamiento y manejo de datos meteorológicos",
@@ -20748,7 +20968,7 @@
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo regional",
    "Apoyar en la operación, mantenimiento y control de la Red de las Estaciones de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios, en coordinación con la DZ12 y la DRD, conforme a sus competencias, las normas técnicas del SENAMHI y de la OMM",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace - Madre de Dios",
-   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Ma dre de Dios, para su oportuna difusión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
+   "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en la región de Madre de Dios, para su oportuna difusión y toma de decisiones; y evaluar sus efectos en la hidrología con el órgano competente",
    "Actualizar el inventario de información meteorológica de las estaciones de la jurisdicción geográfica de los distritos priorizados de la jurisdicción geográfica de la Oficina de Enlace"
   ],
   "knowledge": [
@@ -21066,7 +21286,7 @@
   "closes": "2020-02-04",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "REQUISITOS ACADÉMICOS: REQUISITOS MÍNIMOS DETALLE Especialidad y nivel de estudio Estudiante universitario del 7° al 10° ciclo de las especialidades de Meteorología , Ingeniería Ambiental o Física; acreditado con Constancia de Estudios del último ciclo aprobado. “Decenio de la Igualdad de oportunidades para mujeres y hombres” \"Año de la universalización de la salud” PERÚ Ministerio del Ambiente Se",
+  "degrees": "REQUISITOS ACADÉMICOS: REQUISITOS MÍNIMOS DETALLE Especialidad y nivel de estudio Estudiante universitario del 7° al 10° ciclo de las especialidades de Meteorología, Ingeniería Ambiental o Física; acreditado con Constancia de Estudios del último ciclo aprobado. “Decenio de la Igualdad de oportunidades para mujeres y hombres” \"Año de la universalización de la salud” PERÚ Ministerio del Ambiente Ser",
   "physics": true,
   "fields": [
    "Física"
@@ -21090,7 +21310,7 @@
    "Apoyar en la formulación de documentación técnica y administrativa relacionada a la vigilancia de la atmósfera global para mejorar los servicios de la entidad",
    "Apoyar en el análisis de datos especializados de satélites, equipos de monitoreo y otros para generar información sobre vigilancia de la atmósfera global a nivel nacional",
    "Apoyar en el desarrollo de metodologías y técnicas para evaluar y estudiar el potencial energético solar y eólico a nivel nacional",
-   "Apoyar en el desarrollo de estudios de carácter técnico -científico relacionados a la vigilancia de la atmósfera global"
+   "Apoyar en el desarrollo de estudios de carácter técnico-científico relacionados a la vigilancia de la atmósfera global"
   ],
   "knowledge": [],
   "stages": [
@@ -21231,11 +21451,11 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14167",
   "duties": [
    "Elaborar y proponer planes, procedimientos, directivas, instructivos, protocolos y otros documentos de gestión, de acuerdo a la normativa vigente, en el campo de la vigilancia de la calidad del aire",
-   "Coordinar, orientar y supervisar las actividades de vigi lancia de la calidad del aire para la mejora del pronóstico y avisos de la calidad del aire a nivel nacional",
+   "Coordinar, orientar y supervisar las actividades de vigilancia de la calidad del aire para la mejora del pronóstico y avisos de la calidad del aire a nivel nacional",
    "Asesorar técnicamente a los órganos o unidades orgánicas de la entidad y, de corresponder, a otras entidades en materia de vigilancia de la calidad del aire",
    "Participar en comisiones y/o eventos multisectoriales nacionales e internacionales, así como en comisiones técnicas, grupos de trabajo local y programas de la Organización Meteorológica Mundial relacionados a la vigilancia de la calidad del aire",
    "Coordinar y ejecutar con los órganos o unidades orgánicas de la entidad y otras instituciones competentes los estudios sobre vigilancia de la calidad del aire",
-   "Emitir opinión y absolver las consultas de carácter técnico -científico en el campo de la vigi lancia de la calidad del aire, afín de brindar información técnica y oportuna según los procesos establecidos en la entidad"
+   "Emitir opinión y absolver las consultas de carácter técnico-científico en el campo de la vigilancia de la calidad del aire, afín de brindar información técnica y oportuna según los procesos establecidos en la entidad"
   ],
   "knowledge": [
    "Conocimiento en análisis estadístico",
@@ -21493,11 +21713,11 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=14128",
   "duties": [
    "Elaborar y proponer planes, procedimientos, directivas, instructivos, protocolos y otros documentos de gestión, de acuerdo a la normativa vigente, en el campo de la vigilancia de la calidad del aire",
-   "Coordinar, orientar y supervisar las a ctividades de vigilancia de la calidad del aire para la mejora del pronóstico y avisos de la calidad del aire a nivel nacional",
+   "Coordinar, orientar y supervisar las actividades de vigilancia de la calidad del aire para la mejora del pronóstico y avisos de la calidad del aire a nivel nacional",
    "Asesorar técnicamente a los órganos o unidades orgánicas de la entidad y, de corresponder, a otras entidades en materia de vigilancia de la calidad del aire",
    "Participar en comisiones y/o eventos multisectoriales nacionales e internacionales, así como en comisiones técnicas, grupos de trabajo local y programas de la Organización Meteorológica Mundial relacionados a la vigilancia de la calidad del aire",
    "Coordinar y ejecutar con los órganos o unidades orgánicas de la entidad y otras instituciones competentes los estudios sobre vigilancia de la calidad del aire",
-   "Emitir opinión y absolver las consultas de carácter técnico -científico en e l campo de la vigilancia de la calidad del aire, afín de brindar información técnica y oportuna según los procesos establecidos en la entidad"
+   "Emitir opinión y absolver las consultas de carácter técnico-científico en el campo de la vigilancia de la calidad del aire, afín de brindar información técnica y oportuna según los procesos establecidos en la entidad"
   ],
   "knowledge": [
    "Conocimiento en análisis estadístico",
@@ -21958,7 +22178,7 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
-   "Participar en la elaboración de pronósticos diarios de tiempo ext endido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 12",
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 12",
    "Participar en la elaboración de avisos meteorológicos, sobre la presencia de eventos extremos en las regiones de Cusco, Madre de Dios y Apurímac, para su oportuna difusión y toma de decisiones",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
@@ -22680,9 +22900,9 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronóstico del tiempo",
-   "Participar en la elaboración de pronósticos diarios de tiempo ext endido a tres (03) días para distritos priorizados de la región de Ancash",
+   "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la región de Ancash",
    "Participar en la elaboración de avisos hidrometeorológicos, sobre la presencia de eventos extremos de la región Ancash, para su oportuna difusión y toma de decisiones",
-   "Elaborar bol etines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
+   "Elaborar boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
   ],
   "knowledge": [
@@ -22864,8 +23084,8 @@
    "Integrar comisiones de servicio para brindar el mantenimiento preventivo y correctivo a las estaciones meteorológicas e hidrológicos en la Dirección Zonal 7",
    "Apoyar en los trabajos de aforos, para obtener datos hidrológicos de ríos y quebradas monitoreadas por la Dirección Zonal 7",
    "Apoyar en la obtención y recopilación de parámetros de campo para la elaboración de pronósticos meteorológicos e hidrológicos",
-   "Revisar y verificar los dato s hidrometeorológicos generados en la red de estaciones ubicados en el departamento de la Dirección Zonal 7",
-   "Apoyar en el archivamiento mensual de las planillas climatológicas, hidrológicas, pluviométricas y fenológicas generadas en la red de estaciones par a organizar el archivo desconcentrado",
+   "Revisar y verificar los datos hidrometeorológicos generados en la red de estaciones ubicados en el departamento de la Dirección Zonal 7",
+   "Apoyar en el archivamiento mensual de las planillas climatológicas, hidrológicas, pluviométricas y fenológicas generadas en la red de estaciones para organizar el archivo desconcentrado",
    "Realizar el control de calidad de las planillas, libretas y datos generados por los observadores hidrológicos y meteorológicos, correspondientes a la jurisdicción geográfica de la Dirección Zonal 7"
   ],
   "knowledge": [
@@ -23276,7 +23496,7 @@
    "Complementar los estudios relacionados al clima, salud y actualización del mapa de clasificación climática",
    "Desarrollar actividades involucradas con la caracterización climática a nivel departamental",
    "Realizar la evaluación y/o ajuste de los mapas de caracterización climática a nivel departamental",
-   "Realizar actividades técnicas relacionadas con estudios y/o inve stigaciones en el ámbito de clima y salud"
+   "Realizar actividades técnicas relacionadas con estudios y/o investigaciones en el ámbito de clima y salud"
   ],
   "knowledge": [
    "Conocimiento en programación para análisis y visualización de modelos numéricos",
@@ -24919,7 +25139,7 @@
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=13488",
   "duties": [
-   "Operar la estación de radiosondeo para la generación de datos meteorológic os de altura del sur del país",
+   "Operar la estación de radiosondeo para la generación de datos meteorológicos de altura del sur del país",
    "Realizar el mantenimiento preventivo básico de la estación de radiosondeo para mantenerla operativa",
    "Mantener actualizado el cuaderno de lanzamientos para controlar la ejecución de las actividades y descarga de insumos",
    "Remitir los resultados de los lanzamientos a la Dirección General de Meteorología, Oficina General de Estadística e Informática, Dirección de Redes y Datos y a la Dirección Zonal 6",
@@ -25226,7 +25446,7 @@
    "Analizar los datos de información satelital multiespectral para generar Nowcasting",
    "Analizar imágenes de satélite y hacer el seguimiento horario para generar el pronóstico del tiempo a muy corto plazo (nowcasting)",
    "Interpretar las imágenes satelitales multiespectrales para la elaboración del Nowcasting y avisos meteorológicos",
-   "Realizar la elaboración algoritmos multies pectrales para mejoras en el servicio de Nowcasting",
+   "Realizar la elaboración algoritmos multiespectrales para mejoras en el servicio de Nowcasting",
    "Realizar la elaboración de boletines diarios del monitoreo de imágenes de satélite a nivel nacional",
    "Asistir en la elaboración de imágenes de satélite para la plataforma de interfase gráfica - INTERPSAT"
   ],
@@ -25667,9 +25887,9 @@
   "duties": [
    "Conducir el funcionamiento del Laboratorio de Metrología, meteorología, hidrología, agrometeorología y ambiental atmosférica, para el cumplimiento de las actividades técnicas de la Subdirección de Gestión de Redes de Observación",
    "Efectuar la verificación metrológica y calibración del instrumental de la red nacional de observación, para asegurar la confiabilidad de los datos hidrometeorológicos",
-   "Elaborar procedimientos e instructivos de verificación metrológica y calib ración del instrumental, equipos e instrumentos de la Red nacional de observación",
+   "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental, equipos e instrumentos de la Red nacional de observación",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la Organización Meteorológica Mundial",
-   "Formular y proponer las característica s técnicas de los equipos meteorológicos, hidrológicos, agrometeorológicos y ambiental atmosféricos requeridos para la operatividad de la Red Nacional de Observación",
+   "Formular y proponer las características técnicas de los equipos meteorológicos, hidrológicos, agrometeorológicos y ambiental atmosféricos requeridos para la operatividad de la Red Nacional de Observación",
    "Evaluar los patrones institucionales necesarios del Laboratorio de Metrología, meteorología, hidrología, agrometeorología y ambiental atmosférica, para el aseguramiento de la trazabilidad nacional e internacional"
   ],
   "knowledge": [
@@ -26370,10 +26590,10 @@
   "state": "",
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=13088",
   "duties": [
-   "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos como her ramientas para la elaboración de pronóstico meteorológico del tiempo",
+   "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos como herramientas para la elaboración de pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
-   "Elaboración de pronósticos diarios de tiempo ext endido a tres (03) días para distritos priorizados de las regiones de Pasco, Junín, Huancavelica y Ayacucho",
-   "Elaboración de avisos hidrometeorologicos, alertas regionales, pronósticos especiales, sobre la presencia de eventos extremos en las regiones de Pa sco, Junín, Huancavelica y Ayacucho para su oportuna difusión y toma de decisiones",
+   "Elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de las regiones de Pasco, Junín, Huancavelica y Ayacucho",
+   "Elaboración de avisos hidrometeorologicos, alertas regionales, pronósticos especiales, sobre la presencia de eventos extremos en las regiones de Pasco, Junín, Huancavelica y Ayacucho para su oportuna difusión y toma de decisiones",
    "Elaborar boletines meteorológicos mensuales y de pronóstico climático estacional; así como el desarrollo de los terciles para los respectivos pronósticos climáticos",
    "Proponer y desarrollar estudios e investigaciones en el campo de su competencia, a fin de contribuir al desarrollo científico nacional"
   ],
@@ -26477,7 +26697,7 @@
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
    "Participar en la elaboración de pronósticos diarias del tiempo extendido a tres (03) días para distritos priorizados de la jurisdicción geográfica de la Dirección Zonal 3",
-   "Participar en la elaboración de avisos hidrometeo rologicos, sobre la presencia de eventos externos en la región de La Libertad para su oportuna difusión y toma de decisiones",
+   "Participar en la elaboración de avisos hidrometeorologicos, sobre la presencia de eventos externos en la región de La Libertad para su oportuna difusión y toma de decisiones",
    "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos"
   ],
@@ -26678,7 +26898,7 @@
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de satélites meteorológicos, como herramientas para la elaboración del pronóstico meteorológico del tiempo",
    "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
-   "Participar en la elaboració n de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
+   "Participar en la elaboración de boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
    "Participar en la elaboración de los terciles para los pronósticos climáticos",
    "Colaborar en el desarrollo de los estudios considerado en el POI, para su posterior difusión",
    "Actualizar el inventario de información hidrometeorologíca de las estaciones de la Dirección Zonal"
@@ -26861,7 +27081,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=13009",
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración de pronóstico meteorológico del tiempo",
-   "Interpretar los resultados de los modelos numéricos de tie mpo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
+   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de los departamentos de Lambayeque y Amazonas, como el centro y norte del departamento de Cajamarca",
    "Participar en la elaboración de avisos hidrometeorologicos, sobre la presencia de eventos extremos en los departamentos de Lambayeque y Amazonas, el centro y norte del departamento de Cajamarca, para su oportuna difusión y toma de decisiones",
    "Elaborar boletines meteorológicas mensuales y reportes meteorológicos diarios, para su difusión",
@@ -26923,7 +27143,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=13008",
   "duties": [
    "Analizar información meteorológica y realizar el seguimiento de imágenes de satélites meteorológicos, como herramientas para la elaboración de pronóstico meteorológico del tiempo",
-   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Reg ional) para reforzar la elaboración del pronostico del tiempo",
+   "Interpretar los resultados de los modelos numéricos de tiempo (Global y Regional) para reforzar la elaboración del pronostico del tiempo",
    "Participar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de los departamentos de Cajamarca y La Libertad",
    "Participar en la elaboración de avisos hidrometeorologicos, sobre la presencia de eventos extremos en las regiones de Cajamarca y La Libertad, para su oportuna difusión y toma de decisiones",
    "Elaborar boletines meteorológicos mensuales y reportes meteorológicos diarios, para su difusión",
@@ -27412,8 +27632,8 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=12872",
   "duties": [
    "Participar en la Vigilancia Atmosférica aplicando modelos de calidad del aire y dispersión atmosférica para emitir alertas en eventos criticos de contaminación del aire",
-   "Elaborar el Pronóstico de Calidad de Aire en Lima Metropolitana -Callao y las zonas d e Atención Prioritaria para la difusión de información actualizada de los parámetros ambientales y meteorológicos",
-   "Elaborar informes técnicos sobre el ambiente atmosférico en zonas de atención prio ritaria y otras de interés para remitir a los ministerios, centros de investigación y otras entidades públicas y privadas",
+   "Elaborar el Pronóstico de Calidad de Aire en Lima Metropolitana-Callao y las zonas de Atención Prioritaria para la difusión de información actualizada de los parámetros ambientales y meteorológicos",
+   "Elaborar informes técnicos sobre el ambiente atmosférico en zonas de atención prioritaria y otras de interés para remitir a los ministerios, centros de investigación y otras entidades públicas y privadas",
    "Emitir opinión técnica especializada en temas de ambiente atmosférico para los ministerios, centros de investigación y entidades públicas y privadas",
    "Preparar notas de prensa y técnicas sobre el ambiente atmosférico en zonas de atención prioritaria y otras de interés para difusión por los medios de comunicación del SENAMHI"
   ],
@@ -28401,7 +28621,7 @@
    "Desarrollar y aplicar técnicas estadísticas para la regionalización de variables hidrológicas",
    "Aplicar métodos geo-estadísticos para la interpolación de variables hidroclimáticas",
    "Analizar y evaluar eventos hidrológicos extremos para la estimación del peligro de sequías e inundaciones",
-   "Realizar el servicio de pronóstico hidrológico según rol de serv icios (horario diurno y nocturno, incluyendo sábados domingos y feriados) para la emisión de los avisos de alerta temprana de inundaciones",
+   "Realizar el servicio de pronóstico hidrológico según rol de servicios (horario diurno y nocturno, incluyendo sábados domingos y feriados) para la emisión de los avisos de alerta temprana de inundaciones",
    "Elaborar mapas de variables hidroclimáticas para la caracterización espacial de los peligros hidroclimáticos"
   ],
   "knowledge": [
@@ -30401,7 +30621,7 @@
   "closes": "2017-11-17",
   "place": "Dirección zonal Cajamarca",
   "unit": "",
-  "degrees": "ara la osféricos, s o aciales par a modelos nu pronóstico stico) para stadísticos) ara su difu s onadas a la Cahuide 721, fono: 02 w.senamhi.gob.pe amarca ente; por lo cu tabilizará desd ontrol. ía o Física o incluye cualq 90 horas. La adísticos arse en las eta ejecución de obre el ám b a la elabor a méricos atm del tiempo mejorar el g para los pr o sión a usua r misión del Jesús María 6141414 Per",
+  "degrees": "s para la osféricos, so aciales para modelos nu pronóstico stico) para stadísticos) ara su difus onadas a la Cahuide 721, fono: 02 w.senamhi.gob.pe amarca ente; por lo cu tabilizará desd ontrol. ía o Física o incluye cualq 90 horas. La adísticos arse en las eta ejecución de obre el ámb a la elabora méricos atm del tiempo mejorar el g para los pro sión a usuar misión del Jesús María 6141414 Perú ua",
   "physics": true,
   "fields": [
    "Física"
@@ -30893,7 +31113,7 @@
   "closes": "2017-09-07",
   "place": "Dirección zonal Arequipa",
   "unit": "",
-  "degrees": "a. ológico par a n. ensa del c a difundir al nicos, públic diversas v a al Ciudada rección Zon DETALLE ral. ctividades me de la formación ular, caso con xperiencia gen nsabilidad, To cionarse a to ro Geofísico, ada otro medio pro onferencias, e mas de espec specialización en clima de p tas estadíst su validación d los distritos Arequipa, par del pronóstic bientales de sus impa c a atender l a comp",
+  "degrees": "ida. ológico para n. ensa del c a difundir al nicos, públic diversas va al Ciudada rección Zon DETALLE ral. ctividades me de la formación ular, caso con xperiencia gen nsabilidad, To cionarse a to ro Geofísico, ada otro medio pro onferencias, e mas de espec specialización en clima de p tas estadíst su validación d los distritos Arequipa, par del pronóstic bientales de sus impac a atender la compor",
   "physics": true,
   "fields": [
    "Geofísica"
@@ -31004,7 +31224,7 @@
   "closes": "2017-07-06",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "cimiento e n nistrativos sustentatoria to selección desarrollar s ientos para dades Orgán e Mercado a ropuesta eco s de habilitac e bienes. ervicio y co m irecciones Z los provee d s establecid o nte físico de s de acuerdo as por la jefa en Servicio Unidad de A D riencia gener riencia espec riencia en el de el egreso d a etapa curric lo. enida en la ex ponsabilidad o de las carr nformática ntratac",
+  "degrees": "pr cimiento en nistrativos sustentatoria to selección desarrollar s ientos para dades Orgán e Mercado a ropuesta eco s de habilitac e bienes. ervicio y com irecciones Z los proveed s establecido nte físico de s de acuerdo as por la jefa en Servicio Unidad de A D riencia gener riencia espec riencia en el de el egreso d a etapa curric lo. enida en la ex ponsabilidad o de las carr nformática ntratac",
   "physics": true,
   "fields": [
    "Física"
@@ -34534,7 +34754,7 @@
   "closes": "2016-03-23",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "icos 2007-2016 “DECENIO DE LAS PERSONAS CON DISCAPACIDAD EN EL PERU” “AÑO DE LA CONSOLIDACION DEL MAR DE GRAU ” 2. Servicio … Formación Académica, grado académico y/o nivel de estudios • Bachiller en Física, Meteorología, Ing. Química o Ing. Física Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado) • Curso de Metrología • Curso de ISO 17025:2005 Conocimientos Técnicos",
+  "degrees": "cos 2007-2016 “DECENIO DE LAS PERSONAS CON DISCAPACIDAD EN EL PERU” “AÑO DE LA CONSOLIDACION DEL MAR DE GRAU” 2. Servicio d … Formación Académica, grado académico y/o nivel de estudios • Bachiller en Física, Meteorología, Ing. Química o Ing. Física Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado) • Curso de Metrología • Curso de ISO 17025:2005 Conocimientos Técnicos",
   "physics": true,
   "fields": [
    "Física",
@@ -34602,7 +34822,7 @@
    "Implementar modelos numéricos atmosféricos, sobre el ámbito de la Dirección Regional a diferentes escalas temporales y espaciales",
    "Verificar y analizar la ejecución de modelos numéricos atmosféricos en forma automatizada para la elaboración de pronósticos",
    "Validar la modelización numérica de pronóstico del tiempo a escala regional (resolución espacial 5 km y a 3 días de pronostico)",
-   "Apoyar en elaboración de los pronósticos del tiempo y cl ima, para cumplir con su emisión diaria en el ámbito de la Dirección Regional"
+   "Apoyar en elaboración de los pronósticos del tiempo y clima, para cumplir con su emisión diaria en el ámbito de la Dirección Regional"
   ],
   "knowledge": [],
   "stages": [
@@ -37292,7 +37512,7 @@
   "closes": "2015-10-19",
   "place": "Dirección zonal Tacna",
   "unit": "",
-  "degrees": "Formación Académica, grado académico y/o nivel de estudios • Bachiller en ciencias Meteoroló gicas, Geográficas, Físicas o ambientales Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado) • Curso de sistema de información geográfica Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría). • Conocimiento en Arc GIS • Conoci",
+  "degrees": "Formación Académica, grado académico y/o nivel de estudios • Bachiller en ciencias Meteorológicas, Geográficas, Físicas o ambientales Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado) • Curso de sistema de información geográfica Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría). • Conocimiento en Arc GIS • Conocim",
   "physics": true,
   "fields": [
    "Física"
@@ -37308,9 +37528,9 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=9528",
   "duties": [
    "Servicio de Dos (02) Especialista en Meteorología – DR. Tacna",
-   "Analizar los datos meteorológicos y rea lizar el seguimiento diario de imágenes satélites para generar el pronóstico meteorológico del tiempo",
+   "Analizar los datos meteorológicos y realizar el seguimiento diario de imágenes satélites para generar el pronóstico meteorológico del tiempo",
    "Interpretar de resultados de los Modelos Numéricos de tiempo (Global y Regional) para la elaboración del pronóstico del tiempo",
-   "Elaborar pronósticos diar ios de tiempo extendido a tres (03) días de los distritos priorizados de la región para su difusión en los diferentes medios de comunicación",
+   "Elaborar pronósticos diarios de tiempo extendido a tres (03) días de los distritos priorizados de la región para su difusión en los diferentes medios de comunicación",
    "Elaborar boletines semanales del comportamiento atmosférico de la región para su difusión en los diferentes medios de comunicación",
    "Elaborar boletines hidrometeorológicos mensuales para su difusión en los diferentes medios de comunicación"
   ],
@@ -37434,8 +37654,8 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=9510",
   "duties": [
    "Servicio de un (01) Asistente en Lanzamiento de radiosondas – DR. Arequipa",
-   "Operar la estación de radiosonde o ubicado en la ciudad de Arequipa , para la generación de datos meteorológicos de altura del sur del país",
-   "Realizar el mantenimiento preventivo básico de la e stación de radiosondeo de Arequipa, para mantenerla operativa",
+   "Operar la estación de radiosondeo ubicado en la ciudad de Arequipa, para la generación de datos meteorológicos de altura del sur del país",
+   "Realizar el mantenimiento preventivo básico de la estación de radiosondeo de Arequipa, para mantenerla operativa",
    "Mantener actualizado el cuaderno de lanzamientos, para controlar la ejecución de las actividades y descarga de insumos",
    "Remitir los resultados de los lanzamientos a la Dirección General de Meteorología, Oficina General de Estadística e Informática, Oficina General de Operaciones Técnicas y a las Direcciones Regionales correspondientes"
   ],
@@ -37528,9 +37748,9 @@
   "duties": [
    "Especialista en Ciencias Físicas – DGIA",
    "Elaborar pronósticos de calidad del aire en Lima Metropolitana – Callao y zonas de atención prioritaria, con el fin de proveer con información a los tomadores de decisión",
-   "Desarrollar investigaciones sobre la ap licación del modelamiento atmosférico al pronóstico de la calidad del aire, con el fin de mejorar la calidad de los pronósticos",
+   "Desarrollar investigaciones sobre la aplicación del modelamiento atmosférico al pronóstico de la calidad del aire, con el fin de mejorar la calidad de los pronósticos",
    "Realizar actividades de vigilancia de la calidad del aire con el fin de mejorar la calidad de los datos",
-   "Participar en la elaboración de opiniones técnicas en dispersión de contaminantes atmosféricos con el fin de atender a solicit udes de entidades públicas y privadas dentro de las competencias del SENAMHI"
+   "Participar en la elaboración de opiniones técnicas en dispersión de contaminantes atmosféricos con el fin de atender a solicitudes de entidades públicas y privadas dentro de las competencias del SENAMHI"
   ],
   "knowledge": [],
   "stages": [
@@ -37593,8 +37813,8 @@
   "duties": [
    "Especialista en Calibración de Instrumentos de Medición II – OGOT",
    "Administrar la gestión de los laboratorios de calibración hidrometeorológica del SENAMHI para el cumplimiento de las actividades técnicas de la OGOT",
-   "Efectuar la verificación metrológica y calibr ación del instrumental de la red observacional SENAMHI para asegurar la confiabilidad de los datos hidrometeorológicos",
-   "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental para brindar el servicio de mantenimie nto a los equipos e instrumentos de las estaciones de la red nacional",
+   "Efectuar la verificación metrológica y calibración del instrumental de la red observacional SENAMHI para asegurar la confiabilidad de los datos hidrometeorológicos",
+   "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental para brindar el servicio de mantenimiento a los equipos e instrumentos de las estaciones de la red nacional",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones del al OMM",
    "Elaborar las especificaciones técnicas de productos, equipos fijando y/o estableciendo prioridades para contar con insumos de calidad y tener operativos los laboratorios"
   ],
@@ -39169,7 +39389,7 @@
    "Supervisar y controlar la gestión de los laboratorios de calibración hidrometeorológica del SENAMHI para el cumplimiento de las actividades técnicas de la OGOT",
    "Efectuar la verificación metrológica y calibración del instrumental de la red observacional SENAMHI para asegurar la confiabilidad de los datos hidrometeorológicos",
    "Elaborar procedimientos e instructivos de verificación metrológica y calibración del instrumental para brindar un buen servicio de mantenimiento a los equipos e instrumentos de las estaciones de la red nacional",
-   "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025 , para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la OMM",
+   "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la OMM",
    "Elaborar las especificaciones técnicas de productos, equipos fijando y/o estableciendo prioridades para contar con insumos de calidad y tener operativos los laboratorios"
   ],
   "knowledge": [],
@@ -39305,7 +39525,7 @@
    "Servicio de un (01) Especialista en Modelado Numérico – DR. Puno",
    "Validar la modelación numérica de pronóstico del tiempo en horizontes a 03 días a escala espacial de cuenca (resolución de 5km) para difundir las condiciones del tiempo a nivel regional",
    "Supervisar la ejecución de los modelos atmosféricos para garantizar la difusión de los pronósticos del tiempo",
-   "Participar en la elaboración de estudios, pronóstico s del tiempo y clima y otros productos para una atención oportuna al ciudadano",
+   "Participar en la elaboración de estudios, pronósticos del tiempo y clima y otros productos para una atención oportuna al ciudadano",
    "Participar en la elaboración de boletines y publicaciones de la Dirección Regional para su difusión a los usuarios públicos y privados en el ámbito de la Región de Puno"
   ],
   "knowledge": [],
@@ -40584,7 +40804,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=8504",
   "duties": [
    "Servicio de un (01) Asistente Administrativo – Dirección Regional de Huánuco",
-   "Recopilar la información hidrometeoro logica diaria y mensual, para mantener actualizada la base de datos Regional y Nacional",
+   "Recopilar la información hidrometeorologica diaria y mensual, para mantener actualizada la base de datos Regional y Nacional",
    "Realizar el control básico de la calidad de los datos hidrometeorológico diario y mensual, para su incorporación a la base de datos Regional y Nacional",
    "Organizar, controlar y administrar el archivo de las planillas hidrometeorológicas, para su resguardo y respaldo Institucional",
    "Organizar, controlar y mantener el archivo físico y electrónico, como resguardo y respaldo Institucional",
@@ -40671,7 +40891,7 @@
   "url": "https://www.senamhi.gob.pe/include/convocatorias_ver.php?ide_convo=8487",
   "duties": [
    "Servicio de un (01) Especialista en Calibración de Instrumentos de Medición – Oficina General de Operaciones Técnicas",
-   "Planificar, dirigir, ejecutar y c ontrolar la gestión de los laboratorios de calibración hidrometeorológica del SENAMHI para el cumplimiento eficiente de las actividades de calibración encomendadas a la OGOT",
+   "Planificar, dirigir, ejecutar y controlar la gestión de los laboratorios de calibración hidrometeorológica del SENAMHI para el cumplimiento eficiente de las actividades de calibración encomendadas a la OGOT",
    "Efectuar la verificación metrológica y calibración del instrumental de la red observacional SENAMHI para asegurar la confiabilidad de los datos hidrometeorológicos",
    "Dirigir y ejecutar la elaboración de procedimientos e instructivos de verificación metrológica y calibración del instrumental de la red observacional SENAMHI para la estandarización de las actividades de calibración",
    "Evaluar, proponer y dirigir la implementación progresiva del laboratorio de calibración con la norma ISO/IEC 17025, para asegurar la calidad de las calibraciones de acuerdo a las recomendaciones de la OMM",
@@ -41286,7 +41506,7 @@
    "Garantizar la ejecución del procesamiento de modelos numéricos operacionales para el servicio de pronóstico del tiempo y clima y aplicaciones",
    "Implementar modelos numéricos regionales y/o globales para representación de la atmosfera a diferentes escalas temporales y espaciales",
    "Implementar metodologías para optimizar los productos de la modelización numérica del tiempo y clima",
-   "Elaborar estudios e investigaciones relacionados a la modelización num érica del tiempo y clima",
+   "Elaborar estudios e investigaciones relacionados a la modelización numérica del tiempo y clima",
    "Apoyar y participar en la formulación de proyectos para una adecuada formulación técnica"
   ],
   "knowledge": [],
@@ -41332,8 +41552,8 @@
    "Servicio de un (01) Asistente en Meteorología – Dirección Regional de Piura",
    "Apoyar en el análisis de datos meteorológicos y seguimiento diario de imágenes de satélite meteorológico para generar el pronóstico del tiempo e investigaciones de eventos severos",
    "Apoyar en la Interpretación de los resultados de los Modelos Numéricos del tiempo (Global y Regional) para la elaboración del pronóstico del tiempo",
-   "Apoyar en la e laboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la región",
-   "Apoyar en la e laboración de avisos hidrometeorológicos sobr e la presencia de eventos severos para la alerta temprana",
+   "Apoyar en la elaboración de pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la región",
+   "Apoyar en la elaboración de avisos hidrometeorológicos sobre la presencia de eventos severos para la alerta temprana",
    "Apoyar en la elaboración de boletines semanales del comportamiento atmosférico de la región para su difusión"
   ],
   "knowledge": [],
@@ -41642,7 +41862,7 @@
    "Interpretar los resultados de los Modelos Numéricos de tiempo (Global y Regional) para la elaboración del pronóstico del tiempo",
    "Elaborar pronósticos diarios de tiempo extendido a tres (03) días para distritos priorizados de la región",
    "Elaborar avisos y alertas hidrometeorológicos sobre la presencia de eventos severos en la región para su oportuna difusión y toma de decisiones",
-   "Elaborar boletines semanales del comportami ento atmosférico de la región para su difusión"
+   "Elaborar boletines semanales del comportamiento atmosférico de la región para su difusión"
   ],
   "knowledge": [],
   "stages": [
@@ -43568,7 +43788,7 @@
   "closes": "2015-03-03",
   "place": "Sede central (Lima)",
   "unit": "",
-  "degrees": "ón sustentatoría). • Conocimiento de Marketing Digital • Conocimiento de edición digital 2007-2016 “DECENIO D … Formación Académica, grado académico y/o nivel de estudios • Bachiller en Meteorología, Física o Ciencias de la Atmósfera. Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado) • Curso de métodos n uméricos aplicados al modelamiento de fluidos • Curso de modelo",
+  "degrees": "ón sustentatoría). • Conocimiento de Marketing Digital • Conocimiento de edición digital 2007-2016 “DECENIO D … Formación Académica, grado académico y/o nivel de estudios • Bachiller en Meteorología, Física o Ciencias de la Atmósfera. Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado) • Curso de métodos numéricos aplicados al modelamiento de fluidos • Curso de modelos",
   "physics": true,
   "fields": [
    "Física"
@@ -43589,9 +43809,9 @@
   "duties": [
    "Servicio de un (01) Asistente Audiovisual – Oficina de Comunicación e Información",
    "Realizar el registro audiovisual de actividades institucionales y de servicio que realiza el SENAMHI, como pronósticos, visitas de campo, estudios, con énfasis para mejorar la difusión institucional",
-   "Producir y editar vídeos explicativos de las actividades técn icas del SENAMHI, como los eventos extremos hidrometeorológicos, para difusión al público externo e interno",
+   "Producir y editar vídeos explicativos de las actividades técnicas del SENAMHI, como los eventos extremos hidrometeorológicos, para difusión al público externo e interno",
    "Producir vídeos de pronósticos del tiempo para la difusión de información sobre prevención de desastres",
-   "Editar vídeos de pronósticos del tiempo p ara difusión para medios de comunicación externos, con el fin de difundir información importante en prevención de desastres",
+   "Editar vídeos de pronósticos del tiempo para difusión para medios de comunicación externos, con el fin de difundir información importante en prevención de desastres",
    "Editar vídeos de comunicación interna para conocimiento y capacitación del personal"
   ],
   "knowledge": [],
@@ -44126,7 +44346,7 @@
    "Actualizar, analizar y procesar los datos hidrometeorológicos para la elaboración de los productos y estudios",
    "Desarrollar y aplicar técnicas estadísticas para la regionalización de variables hidrológicas",
    "Aplicar métodos geo-estadísticos para la interpolación de variables hidroclimáticas",
-   "Analizar y evaluar extremos hidrológicos para la evaluación de la vul nerabilidad de los Recursos Hídricos",
+   "Analizar y evaluar extremos hidrológicos para la evaluación de la vulnerabilidad de los Recursos Hídricos",
    "Realizar el Monitoreo de sequías hidrológicas para la Prevención"
   ],
   "knowledge": [],

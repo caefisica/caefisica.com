@@ -16,7 +16,7 @@
   "skills": [],
   "stipend": 6564.0,
   "vacancies": null,
-  "state": "En proceso",
+  "state": "Finalizado",
   "url": "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/Bases%20ESPECIALISTA%20EN%20GESTI%C3%93N%20DEL%20CONOCIMIENTO%20Y%20DISE%C3%91O%20GR%C3%81FICO_20261027195047.pdf"
  },
  {
@@ -36,7 +36,7 @@
   "skills": [],
   "stipend": 4364.0,
   "vacancies": null,
-  "state": "En evaluación",
+  "state": "Finalizado",
   "url": "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/Bases%20ANALISTA%20EN%20CONTABILIDAD_20261013224650.pdf"
  },
  {
@@ -56,7 +56,7 @@
   "skills": [],
   "stipend": 3864.0,
   "vacancies": null,
-  "state": "En evaluación",
+  "state": "Finalizado",
   "url": "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/Bases_20261012122440.pdf"
  },
  {
@@ -1034,7 +1034,7 @@
   "closes": "",
   "place": "Huaraz",
   "unit": "",
-  "degrees": "Formación Académica (*) • Egresado/a de la s carreras profesionales de Ingeniería de Sistemas y/o Informática, Meteorología y/o Física. Curso (**) • Curso de programación en Python y/o R. (*) El período de prácticas profesionales solo puede desarrollarse dentro de los veinticuatro (24) meses siguientes a la obtención de la condición de egresado del Centro de Formación Profesional. Debe ser acredit",
+  "degrees": "Formación Académica (*) • Egresado/a de las carreras profesionales de Ingeniería de Sistemas y/o Informática, Meteorología y/o Física. Curso (**) • Curso de programación en Python y/o R. (*) El período de prácticas profesionales solo puede desarrollarse dentro de los veinticuatro (24) meses siguientes a la obtención de la condición de egresado del Centro de Formación Profesional. Debe ser acredita",
   "physics": true,
   "fields": [
    "Física"
