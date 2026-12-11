@@ -1,7 +1,7 @@
 {{- /* The sections under the need each answers, from data/home.yaml. A row shows its main menu entry's name and description, so a section renamed or described there changes here too; a name missing from the menu fails the build. Equipo and Blog answer no reader's need and stay in the header and footer. */ -}}
 {{- $entries := dict -}}
 {{- range site.Menus.main }}{{ range .Children }}{{ $entries = merge $entries (dict .Name .) }}{{ end }}{{ end -}}
-<section class="needs mx-auto w-full max-w-page px-gutter" aria-label="Secciones">
+<section class="needs mx-auto w-full max-w-page px-gutter" aria-label="Qué buscas">
 	{{- range $g, $group := hugo.Data.home.needs }}
 		<div class="enter" style="--i: {{ add $g 3 }}">
 			<h2 class="mono-label m-0">{{ $group.title }}</h2>
