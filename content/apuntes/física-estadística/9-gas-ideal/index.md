@@ -11,17 +11,9 @@ draft: false
 weight: 90
 toc: true
 types: ["física"]
+source: landi-09
+aliases: ["/apuntes/física-estadística/landi/landi-09"]
 ---
-
-Este capítulo es una adaptación al español del capítulo 9 de
-[Undergraduate Statistical Mechanics](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html),
-las notas manuscritas de Gabriel Landi (Universidade de São Paulo). Se publica
-con su permiso bajo la licencia
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). La adaptación la hizo
-un bot a partir del manuscrito. Las ecuaciones conservan los números del
-original para que puedas compararlas. El manuscrito salta de la (55) a la (66).
-También está disponible la [transcripción en
-inglés]({{< relref "/apuntes/física-estadística/landi/landi-09" >}}).
 
 El gas ideal se puede estudiar en tres niveles:
 
@@ -719,7 +711,7 @@ Z_{\text{rot}} = \sum_{\ell, m_\ell} e^{-\beta E_\ell} = \sum_{\ell=0}^{\infty}
 (2\ell + 1)\, e^{-\beta E_\ell}, \tag{55}
 $$
 
-es decir,
+es decir (el manuscrito salta de la (55) a la (66)),
 
 $$
 Z_{\text{rot}} = \sum_{\ell=0}^{\infty} (2\ell + 1)\,

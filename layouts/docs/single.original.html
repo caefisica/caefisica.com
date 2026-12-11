@@ -1,0 +1,4 @@
+{{ define "search" }}data-pagefind-ignore="all"{{ end }}
+{{ define "main" }}
+{{ partial "docs/layout.html" (dict "page" . "view" "original" "lead" .Params.originalCredit "body" (partial "docs/transcript.html" .)) }}
+{{ end }}

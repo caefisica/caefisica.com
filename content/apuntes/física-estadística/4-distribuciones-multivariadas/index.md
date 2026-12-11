@@ -11,16 +11,9 @@ draft: false
 weight: 40
 toc: true
 types: ["física"]
+source: landi-04
+aliases: ["/apuntes/física-estadística/landi/landi-04"]
 ---
-
-Este capítulo es una adaptación al español del capítulo 4 de
-[Undergraduate Statistical Mechanics](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html),
-las notas manuscritas de Gabriel Landi (Universidade de São Paulo). Se publica
-con su permiso bajo la licencia
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). La adaptación la hizo
-un bot a partir del manuscrito. Las ecuaciones conservan los números del
-original para que puedas compararlas. También está disponible la [transcripción
-en inglés]({{< relref "/apuntes/física-estadística/landi/landi-04" >}}).
 
 Para acompañar la lectura, Landi recomienda el capítulo 1 de Tomé y de Oliveira,
 y los capítulos 6 y 7 de Ross.

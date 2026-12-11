@@ -39,6 +39,13 @@ baseName = "search-words"
 isPlainText = true
 notAlternative = true
 
+# The original of an adapted chapter, under /original/ and the chapter's path.
+[outputFormats.ORIGINAL]
+mediaType = "text/html"
+isHTML = true
+path = "original"
+permalinkable = true
+
 [sitemap]
 changefreq = "weekly"
 filename = "sitemap.xml"

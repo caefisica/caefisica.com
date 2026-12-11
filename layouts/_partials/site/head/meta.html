@@ -13,7 +13,8 @@
 <meta name="description" content="{{ $description }}" />
 <link rel="canonical" href="{{ .Permalink }}" />
 {{- range .AlternativeOutputFormats }}
-	<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink | safeURL }}" />
+	{{- /* The HTML format calls itself canonical, which from another format of the page would be a second canonical. */ -}}
+	<link rel="{{ cond (eq .Rel "canonical") "alternate" .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink | safeURL }}" />
 {{- end }}
 
 <meta property="og:locale" content="{{ site.Params.ogLocale }}" />

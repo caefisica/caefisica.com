@@ -121,6 +121,27 @@ Los moldes `blog`, `pregrado` y `default` crean la página con `draft: true`;
 `offering`, con `draft: false`. `bun run dev` muestra los borradores; la
 compilación del sitio (`bun run build`) no los publica.
 
+## Capítulos con original
+
+Un capítulo que adapta otro texto tiene dos vistas en una sola página: el
+capítulo y el original, en `/original/` más su dirección. No crees una página
+para el original.
+
+1. Pon el original en `transcripts/<fuente>/`, dividido en archivos
+   `pXX-cYY.md`.
+2. Agrega `source: <fuente>` al front matter del capítulo.
+3. En el `_index.md` del curso, pon en cascada `outputs: ["html", "original"]` y
+   la línea `originalCredit` que encabeza cada original.
+4. Nombra al autor y la licencia una sola vez, en el texto del curso.
+
+Los archivos los escribe el bot de revisión de
+[review.rising.sh](https://review.rising.sh); no los edites a mano. El front
+matter de cada uno da `status` (`machine`, `disputed`, `blurry` o `checked`) y
+`page`. El texto de un archivo `checked` es Markdown sin HTML, y los archivos
+`checked` seguidos se leen como un solo texto. Cualquier otro muestra su página,
+su estado y un enlace al sitio de revisión, y solo se procesan sus fórmulas; un
+`blurry` no muestra texto.
+
 ## Formato del texto
 
 El contenido es Markdown procesado por goldmark. Está activado el HTML sin

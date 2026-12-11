@@ -3150,6 +3150,32 @@
     max-width: 35rem;
   }
 
+  /* The versions of a chapter, such as its Spanish text and its original. */
+  .view-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin-block: 0 1.5rem;
+    border-bottom: 1px solid var(--line);
+
+    & a {
+      margin-bottom: -1px;
+      padding-block: 0.625rem;
+      border-bottom: 2px solid transparent;
+      color: var(--muted);
+      font-size: 0.9375rem;
+
+      &:hover {
+        color: var(--fg);
+      }
+
+      &[aria-current="page"] {
+        border-bottom-color: var(--link);
+        color: var(--fg);
+      }
+    }
+  }
+
   .showcase-group {
     margin-top: 2.5rem;
 

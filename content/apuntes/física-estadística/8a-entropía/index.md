@@ -12,16 +12,9 @@ weight: 85
 label: "8a"
 toc: true
 types: ["física"]
+source: landi-08a
+aliases: ["/apuntes/física-estadística/landi/landi-08a"]
 ---
-
-Este capítulo es una adaptación al español del capítulo 8a de
-[Undergraduate Statistical Mechanics](https://www.fmt.if.usp.br/~gtlandi/courses/stat-mech.html),
-las notas manuscritas de Gabriel Landi (Universidade de São Paulo). Se publica
-con su permiso bajo la licencia
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). La adaptación la hizo
-un bot a partir del manuscrito. Las ecuaciones conservan los números del
-original para que puedas compararlas. También está disponible la [transcripción
-en inglés]({{< relref "/apuntes/física-estadística/landi/landi-08a" >}}).
 
 Este texto complementa el [capítulo
 8]({{< relref "/apuntes/física-estadística/8-leyes-de-la-termodinámica" >}}).
