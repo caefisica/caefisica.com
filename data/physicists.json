@@ -83806,7 +83806,15 @@
       "area": "Ingeniería y energía",
       "works_count": 15,
       "cited_by": 19,
+      "aka": ["joshua-miguel-pinas-moya"],
       "studied": [
+        {
+          "place": "uni",
+          "level": "Licenciatura",
+          "field": null,
+          "start": null,
+          "end": 2018
+        },
         {
           "place": "uni",
           "level": "Maestría",
@@ -83835,7 +83843,7 @@
       "path": [
         {
           "place": "uni",
-          "did": ["Maestría"]
+          "did": ["Licenciatura", "Maestría"]
         },
         {
           "place": "cstb",
@@ -83850,48 +83858,6 @@
         {
           "kind": "researchgate",
           "url": "https://www.researchgate.net/profile/Joshua-Pinas"
-        }
-      ]
-    },
-    {
-      "slug": "mc-joshua-miguel-pinas-moya",
-      "name": "Mc Joshua Miguel Pinas Moya",
-      "initials": "MP",
-      "source": "web",
-      "url": "https://renati.sunedu.gob.pe/indice/autor/detalle?valor=pinas+moya%2C+mc+joshua+miguel",
-      "orcid": null,
-      "site": "RENATI",
-      "updated": "02-11-2026",
-      "degree": "Maestría en física",
-      "track": "Física",
-      "studied": [
-        {
-          "place": "uni",
-          "level": "Licenciatura",
-          "field": null,
-          "start": null,
-          "end": 2018
-        },
-        {
-          "place": "uni",
-          "level": "Maestría",
-          "field": null,
-          "start": null,
-          "end": 2020
-        }
-      ],
-      "works": [],
-      "jobs": [],
-      "path": [
-        {
-          "place": "uni",
-          "did": ["Licenciatura", "Maestría"]
-        }
-      ],
-      "links": [
-        {
-          "kind": "researchgate",
-          "url": "https://www.researchgate.net/profile/Mc-Pinas-Moya"
         }
       ]
     },
