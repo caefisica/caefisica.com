@@ -7,8 +7,8 @@
       "organiser": "Sección Física de la PUCP",
       "one": "charla",
       "unit": "charlas",
-      "talks": 279,
-      "videos": 261,
+      "talks": 280,
+      "videos": 262,
       "first": "2011",
       "last": "2026"
     },
@@ -62,10 +62,10 @@
       "organiser": null,
       "one": "charla",
       "unit": "charlas",
-      "talks": 15,
-      "videos": 7,
+      "talks": 24,
+      "videos": 16,
       "first": "2011",
-      "last": "2024"
+      "last": "2026"
     },
     {
       "id": "asdf-pucp",
@@ -495,6 +495,23 @@
         {
           "name": "Lucía Nitsch",
           "affiliation": "Centro Universitario de Zacapa, Universidad de San Carlos (USAC), Guatemala"
+        }
+      ],
+      "month": "2026-10"
+    },
+    {
+      "id": "yt-pOb6_YILDa4",
+      "series": "divulgacion",
+      "date": "2026-10-17",
+      "minutes": 53,
+      "url": "https://www.youtube.com/watch?v=pOb6_YILDa4",
+      "host": "YouTube",
+      "title": "Conferencia magistral en el CIP Chimbote",
+      "speakers": [
+        {
+          "name": "Leandro Rodríguez",
+          "affiliation": "CERESIS",
+          "slug": "leandro-rodriguez-valverde"
         }
       ],
       "month": "2026-10"
@@ -1224,6 +1241,23 @@
         {
           "name": "Stefano Gonzáles",
           "slug": "stefano-gonzales"
+        }
+      ],
+      "month": "2026-05"
+    },
+    {
+      "id": "yt-efGvx5QE1pE",
+      "series": "divulgacion",
+      "date": "2026-05-29",
+      "minutes": 31,
+      "url": "https://www.youtube.com/watch?v=efGvx5QE1pE",
+      "host": "YouTube",
+      "title": "Quantum Simulation of Real-Time Flux-Tube Dynamics in SU(2) Lattice Gauge Theory",
+      "speakers": [
+        {
+          "name": "Abel Alejos Cori",
+          "affiliation": "IFT",
+          "slug": "abel-alejos-cori"
         }
       ],
       "month": "2026-05"
@@ -3066,6 +3100,22 @@
           "slug": "sergio-santa-maria"
         }
       ]
+    },
+    {
+      "id": "yt-4OqXXIVRSqg",
+      "series": "divulgacion",
+      "date": "2025-04-09",
+      "minutes": 57,
+      "url": "https://www.youtube.com/watch?v=4OqXXIVRSqg",
+      "host": "YouTube",
+      "title": "Selección modal de canículas interiores",
+      "speakers": [
+        {
+          "name": "Joshua Piñas",
+          "slug": "joshua-pinas-moya"
+        }
+      ],
+      "month": "2025-04"
     },
     {
       "id": "yt-gxQGYszegrM",
@@ -7155,6 +7205,23 @@
       "month": "2021-02"
     },
     {
+      "id": "yt-b4b_5SR0SdQ",
+      "series": "divulgacion",
+      "date": "2021-02-12",
+      "minutes": 41,
+      "url": "https://www.youtube.com/watch?v=b4b_5SR0SdQ",
+      "host": "YouTube",
+      "title": "New physics phases in 3+1 scenario in neutrino oscillation experiments",
+      "speakers": [
+        {
+          "name": "Nishat Fiza",
+          "affiliation": "IISER Mohali",
+          "slug": "nishat-fiza"
+        }
+      ],
+      "month": "2021-02"
+    },
+    {
       "id": "yt-w1cq6FICd6c",
       "series": "asdf-pucp",
       "date": "2021-01-19",
@@ -7199,6 +7266,36 @@
         }
       ],
       "month": "2021-01"
+    },
+    {
+      "id": "yt--EHcABsWnsQ",
+      "series": "divulgacion",
+      "date": "2020-12-24",
+      "minutes": 284,
+      "url": "https://www.youtube.com/watch?v=-EHcABsWnsQ",
+      "host": "YouTube",
+      "title": "Semana del Físico Villarrealino 2020, sesión 2",
+      "speakers": [
+        {
+          "name": "Arminda Tirado",
+          "slug": "arminda-tirado-rengifo"
+        },
+        {
+          "name": "Sandra Guzmán"
+        },
+        {
+          "name": "José Bazo",
+          "slug": "jose-luis-bazo-alba"
+        },
+        {
+          "name": "José Enciso"
+        },
+        {
+          "name": "Bernabé Mejía",
+          "slug": "bernabe-alonso-mejia-cordero"
+        }
+      ],
+      "month": "2020-12"
     },
     {
       "id": "yt-w-D336V2rDQ",
@@ -7401,6 +7498,23 @@
       "host": "YouTube",
       "title": "Mesa redonda",
       "speakers": [],
+      "month": "2020-10"
+    },
+    {
+      "id": "yt-xcFZOqmEcWg",
+      "series": "coloquio",
+      "date": "2020-10-01",
+      "minutes": 86,
+      "url": "https://www.youtube.com/watch?v=xcFZOqmEcWg",
+      "host": "YouTube",
+      "title": "Sobre álgebras de Clifford y sus aplicaciones a la mecánica cuántica",
+      "speakers": [
+        {
+          "name": "Pedro Amao",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "pedro-amao-cutipa"
+        }
+      ],
       "month": "2020-10"
     },
     {
@@ -9212,6 +9326,34 @@
       "month": "2017-09"
     },
     {
+      "id": "yt-aCaAKqeoYzY",
+      "series": "divulgacion",
+      "date": "2017-09-23",
+      "minutes": 183,
+      "url": "https://www.youtube.com/watch?v=aCaAKqeoYzY",
+      "host": "YouTube",
+      "title": "Foro: aplicaciones del software libre en las ciencias atmosféricas",
+      "speakers": [
+        {
+          "name": "Vannia Aliaga Nestares",
+          "slug": "vannia-jaqueline-aliaga-nestares"
+        },
+        {
+          "name": "Dante Castro Garro"
+        },
+        {
+          "name": "José Manuel Gálvez Chavarri"
+        },
+        {
+          "name": "Javier Mindreau Rodríguez"
+        },
+        {
+          "name": "César Aybar Camacho"
+        }
+      ],
+      "month": "2017-09"
+    },
+    {
       "id": "educast-8969",
       "series": "coloquio",
       "title": "El crucial papel del análisis funcional en la mecánica cuántica",
@@ -10483,6 +10625,23 @@
         }
       ],
       "summary": "La determinación tridimensional de la forma y medida del relieve de las superficies sin tener contacto con ellas es de suma importancia por sus múltiples aplicaciones en diferentes campos de la ciencia y la tecnología metrológica. Una considerable cantidad de trabajos de investigación y desarrollo de sistemas se han realizado y continúan desarrollándose para aumentar el rendimiento y reducir las limitaciones de los sistemas de medición tridimensional. Actualmente, se reconstruyen formas con dimensiones nanométricas, micrométricas y hasta macrométricas. Las aplicaciones se dan en la medicina, electrónica, en el arte, en la investigación de nuevos materiales, e inclusive en el control industrial de calidad. En esta charla se presentaron los aspectos básicos del funcionamiento y la instrumentación de sistemas para la reconstrucción tridimensional de las formas. Se mostrarán aplicaciones actuales que se desarrollan en el Laboratorio de Óptica de la PUCP, para reconstruir formas de superficies macrométricas usando luz blanca estructurada, y para la reconstrucción de formas de películas delgadas ópticas con resolución sub-micrométrica y reconstrucción de nano-estructuras usando luz láser.",
+      "month": "2015-08"
+    },
+    {
+      "id": "yt-UNoo40nvFno",
+      "series": "divulgacion",
+      "date": "2015-08-01",
+      "minutes": 16,
+      "url": "https://www.youtube.com/watch?v=UNoo40nvFno",
+      "host": "YouTube",
+      "title": "Radiocirugía: dosimetría para campos pequeños",
+      "speakers": [
+        {
+          "name": "Yuliana Ayala Pinella",
+          "affiliation": "Centro de Radioterapia de Lima",
+          "slug": "yuliana-marylin-ayala-pinella"
+        }
+      ],
       "month": "2015-08"
     },
     {
@@ -12175,6 +12334,23 @@
       "month": "2012-11"
     },
     {
+      "id": "yt-ZqwyERAnGCA",
+      "series": "divulgacion",
+      "date": "2012-11-08",
+      "minutes": 45,
+      "url": "https://www.youtube.com/watch?v=ZqwyERAnGCA",
+      "host": "YouTube",
+      "title": "La instrumentación en el Centro Nuclear de Huarangal del IPEN",
+      "speakers": [
+        {
+          "name": "Óscar Baltuano",
+          "affiliation": "Instituto Peruano de Energía Nuclear",
+          "slug": "oscar-rolando-baltuano-elias"
+        }
+      ],
+      "month": "2012-11"
+    },
+    {
       "id": "educast-1807",
       "series": "coloquio",
       "title": "Evaluación cuantitativa de las aberraciones de un sistema óptico mediante la prueba de Ronchi",
@@ -12230,6 +12406,23 @@
       ],
       "summary": "La simulación cuántica permite la reproducción artificial de un comportamiento específico, propio de un sistema físico, en otro sistema. En este sentido, representa la llegada del arte del teatro al mundo cuántico. Presentaremos una introducción pedagógica con los objetivos principales de la simulación cuántica y el estado actual de la investigación, además de ejemplos de simulación cuántica de fenómenos físicos, químicos y biológicos.",
       "month": "2012-10"
+    },
+    {
+      "id": "yt-Vm66KHKhAoE",
+      "series": "divulgacion",
+      "date": "2012-09-29",
+      "minutes": 112,
+      "url": "https://www.youtube.com/watch?v=Vm66KHKhAoE",
+      "host": "YouTube",
+      "title": "Robotización o automatización de laboratorios",
+      "speakers": [
+        {
+          "name": "Óscar Baltuano",
+          "affiliation": "Instituto Peruano de Energía Nuclear",
+          "slug": "oscar-rolando-baltuano-elias"
+        }
+      ],
+      "month": "2012-09"
     },
     {
       "id": "educast-1471",

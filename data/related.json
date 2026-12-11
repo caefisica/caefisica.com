@@ -76,6 +76,9 @@
     "yt-oLQC4JSHl3g": {
       "talks": ["yt-n8rsWA5udvE", "yt-va3mmX_pla0", "yt-7g3rlIPDqdk"]
     },
+    "yt-pOb6_YILDa4": {
+      "talks": ["educast-11339"]
+    },
     "tps-2026-10-13": {
       "talks": [
         "fb-photo-853207614410139",
@@ -226,6 +229,9 @@
     },
     "yt-7gaXNhfJ00E": {
       "talks": ["yt-U9zCm0pU1LA", "yt-JQ9z6CHjPCg", "yt-yo6W1YvoGro"]
+    },
+    "yt-efGvx5QE1pE": {
+      "talks": ["yt-YzGdsdCcbiA", "yt-O7C156TmNgY", "yt-U9zCm0pU1LA"]
     },
     "yt-YMlXsLzvuIA": {
       "talks": ["yt-lMf5cfNEzzw", "yt-W1elNSvz3Ls", "yt-vtyT2GNUjvI"]
@@ -501,7 +507,7 @@
     },
     "ig-DP1jzphkU2d": {
       "talks": ["tps-2026-05-26", "tps-2026-09-02", "fb-photo-866140759783491"],
-      "theses": ["23029"],
+      "theses": ["23029", "7645"],
       "articles": [
         "10.15381/rif.v24i2.20359",
         "10.15381/rif.v26i2.25155",
@@ -515,7 +521,7 @@
       "talks": ["yt-yY64Bwc2dKM", "yt-0M2AyJo_TXw", "yt-4d7zrshAB4w"]
     },
     "yt-W2gJGE2-WGY": {
-      "talks": ["yt-J7sOAqo1iSU", "yt-0wIb2SGz5pk", "yt-1JCXAnHAlE8"]
+      "talks": ["yt-J7sOAqo1iSU", "yt-1JCXAnHAlE8", "yt-0wIb2SGz5pk"]
     },
     "yt-f-5di1_Alws": {
       "talks": ["yt-Eye905phr-E", "yt-xEcvoWrgpx8", "yt-_vGaYlMHVgQ"]
@@ -555,7 +561,7 @@
       "talks": ["yt-txghOqaSmtk", "yt-O7C156TmNgY", "yt-YzGdsdCcbiA"]
     },
     "yt-q651sjUCGl8": {
-      "talks": ["yt-jurEaiu9gFk", "yt-Eye905phr-E", "yt-6aw3JRuyZkQ"]
+      "talks": ["yt-jurEaiu9gFk", "yt-xcFZOqmEcWg", "yt-Eye905phr-E"]
     },
     "yt-ZbRk6ojWWUk": {
       "talks": ["yt-TwsPMt8RBDs", "yt-0b_RfWTHqzM", "yt-GeGS7WYdJBQ"]
@@ -620,7 +626,7 @@
       "articles": ["10.15381/rif.v16i02.8677", "10.15381/rif.v24i2.20319"]
     },
     "fb-photo-597571679973735-3": {
-      "talks": ["ig-DehfZjCEchq"],
+      "talks": ["ig-DehfZjCEchq", "yt-b4b_5SR0SdQ"],
       "theses": ["19316"],
       "articles": ["10.15381/rif.28i2.28594", "10.15381/rif.v19i1.13553"]
     },
@@ -629,7 +635,7 @@
       "theses": ["1471"]
     },
     "fb-photo-597571679973735-6": {
-      "talks": ["fb-photo-327815003478908"]
+      "talks": ["fb-photo-327815003478908", "tps-2026-10-13"]
     },
     "yt-gxQGYszegrM": {
       "talks": ["yt-t8MycWC6-6s", "yt-OoqOXzT_SZw", "yt-KAWsuLgLaoU"]
@@ -649,7 +655,7 @@
       "talks": ["yt-QvM750TtyzU", "yt-fan2rw7jUWU", "yt-t8MycWC6-6s"]
     },
     "yt-lMf5cfNEzzw": {
-      "talks": ["yt-YMlXsLzvuIA", "educast-5739", "yt-W1elNSvz3Ls"]
+      "talks": ["yt-YMlXsLzvuIA", "educast-5739", "yt-xcFZOqmEcWg"]
     },
     "ig-DG3qaijxDzz": {
       "talks": [
@@ -832,7 +838,7 @@
       "talks": ["yt-U6LJLyLiWY0", "yt-VQeNSnUZuxA", "yt-yzGLMmDrwWQ"]
     },
     "ig-C6WlBepOSGU": {
-      "talks": ["ig-DehfZjCEchq", "ig-C6rn2P0vIiS", "fb-photo-306697942257281"],
+      "talks": ["ig-DehfZjCEchq", "yt-b4b_5SR0SdQ", "ig-C6rn2P0vIiS"],
       "articles": [
         "10.15381/rif.28i2.28594",
         "10.15381/rif.v26i3.23641",
@@ -975,7 +981,7 @@
       "articles": ["10.15381/rif.v5i01-02.8787"]
     },
     "yt-UjeuFQGFWQs": {
-      "talks": ["yt-t383ALOb3KI", "educast-10020"]
+      "talks": ["yt-t383ALOb3KI", "educast-10020", "yt-ZqwyERAnGCA"]
     },
     "yt-_oT8d_1QmtE": {
       "talks": ["yt-1JCXAnHAlE8", "yt-I9R4R9EiA40", "yt-CN0dHv9DCU4"]
@@ -1103,7 +1109,7 @@
       "talks": ["yt-RqVy47ecK6k", "yt-J54Y8IxEiwA", "yt-KAQbugTcPgc"]
     },
     "yt-75gXkGUd0Eg": {
-      "talks": ["educast-8989", "yt-MAUP6Er9qS0", "yt-ho0TEkU7Aa0"]
+      "talks": ["educast-8989", "yt-MAUP6Er9qS0"]
     },
     "yt-KAWsuLgLaoU": {
       "talks": ["yt-t8MycWC6-6s", "yt-qKdBTS_muys", "yt-yV1gzWZOOAk"]
@@ -1267,7 +1273,7 @@
       "talks": ["yt-mwtY1Z4SqFY", "yt-U6LJLyLiWY0", "yt-y_yyeQPiud0"]
     },
     "yt-oI6LEZ3zwXQ": {
-      "talks": ["yt-WFaxbBtsIAE", "yt-zL8Rb_mpy3w", "yt-LVCtr4TGVus"]
+      "talks": ["yt-WFaxbBtsIAE", "yt-zL8Rb_mpy3w"]
     },
     "yt-xs9j_bgq6KY": {
       "talks": ["yt-IpB-1fFJLQE", "yt-jfkhJ4Vu6Q4", "educast-6741"]
@@ -1399,7 +1405,7 @@
       "talks": ["yt-psvik-BUkzQ", "yt-rfT88EYm1rQ", "yt-VDB7u0b-Ycg"]
     },
     "yt-SAKaepHbbqo": {
-      "talks": ["yt-D8V31AQRCf0", "yt-f8Wf8LT5g_A", "yt-Qgbp9irKQzM"]
+      "talks": ["yt-D8V31AQRCf0", "yt-f8Wf8LT5g_A", "yt-xcFZOqmEcWg"]
     },
     "yt-m-pC5OOq9uM": {
       "talks": ["yt-d4Zq7DiLSpI", "yt-psvik-BUkzQ", "yt-KGTpK1k0e48"]
@@ -1424,6 +1430,14 @@
     },
     "yt-osPfl6afPJw": {
       "talks": ["yt-EMSXlLyEE7A", "yt-hmq2-IASGzY", "yt-mozqrNS4hBY"]
+    },
+    "yt-b4b_5SR0SdQ": {
+      "talks": ["ig-C6WlBepOSGU", "ig-C6rn2P0vIiS", "ig-DehfZjCEchq"],
+      "articles": [
+        "10.15381/rif.28i2.28594",
+        "10.15381/rif.v27i2.28264",
+        "10.15381/rif.v27i3.23824"
+      ]
     },
     "yt-w1cq6FICd6c": {
       "talks": ["educast-666", "yt-FmxQ-qPvh6I"]
@@ -1472,6 +1486,9 @@
     },
     "yt-MAUP6Er9qS0": {
       "talks": ["yt-ho0TEkU7Aa0", "yt-Ip6qoZbLFTI", "educast-8989"]
+    },
+    "yt-xcFZOqmEcWg": {
+      "talks": ["yt-ZbRk6ojWWUk", "yt-l0of1Ixf9y8", "yt-O7C156TmNgY"]
     },
     "yt-STPsYa0gmEg": {
       "talks": ["yt-QvM750TtyzU"]
@@ -1531,7 +1548,7 @@
       "talks": ["yt-SAKaepHbbqo", "yt-f8Wf8LT5g_A", "yt-cB6fTtuP4Qo"]
     },
     "yt-6aw3JRuyZkQ": {
-      "talks": ["yt-f8Wf8LT5g_A", "yt-hczOpuZLsLs", "yt-l0of1Ixf9y8"]
+      "talks": ["yt-hczOpuZLsLs", "yt-f8Wf8LT5g_A", "yt-l0of1Ixf9y8"]
     },
     "educast-12260": {
       "talks": ["educast-10081"]
@@ -1543,7 +1560,7 @@
       "talks": ["yt-Qgbp9irKQzM", "yt-s57NrWNEMYA", "yt-aikqoOHNNYU"]
     },
     "educast-12254": {
-      "talks": ["educast-6822", "educast-933"]
+      "talks": ["yt-ZqwyERAnGCA", "educast-6822", "educast-933"]
     },
     "yt-Vv_DOjRf8vA": {
       "talks": ["yt-eEzyBBuCUUg", "yt-sATmfGSbwRw", "yt-EMSXlLyEE7A"]
@@ -1607,7 +1624,7 @@
       "articles": ["10.15381/rif.v12i01.8722"]
     },
     "educast-11339": {
-      "talks": ["educast-2553"]
+      "talks": ["yt-pOb6_YILDa4", "educast-2553"]
     },
     "educast-11314": {
       "talks": ["yt-wLXmrXvt7V4", "yt-bNuYYE98J5M", "yt-c7_Eh2GvcXc"]
@@ -1663,7 +1680,7 @@
       "talks": ["educast-1810"]
     },
     "educast-10520": {
-      "talks": ["educast-10785", "yt-OKeqL1bPQAU", "yt-IpB-1fFJLQE"]
+      "talks": ["educast-10785", "yt-OKeqL1bPQAU"]
     },
     "educast-10431": {
       "talks": ["educast-8989", "educast-7595", "educast-9801"]
@@ -1672,7 +1689,7 @@
       "talks": ["educast-2993", "educast-6741", "educast-2373"]
     },
     "educast-10376": {
-      "talks": ["educast-7148"]
+      "talks": ["educast-7148", "yt-Vm66KHKhAoE"]
     },
     "educast-10135": {
       "talks": ["educast-8101", "educast-9174", "educast-11085"]
@@ -1800,10 +1817,10 @@
       "talks": ["educast-8101", "educast-8977", "educast-7619"]
     },
     "educast-7595": {
-      "talks": ["yt-Ip6qoZbLFTI", "educast-8989", "yt-hnL30Q3VW-s"]
+      "talks": ["yt-Ip6qoZbLFTI", "educast-8989", "educast-10431"]
     },
     "educast-7549": {
-      "talks": ["yt-j1Y2XYRPaV0", "educast-8006", "educast-7866"]
+      "talks": ["yt-j1Y2XYRPaV0", "educast-7866", "educast-8006"]
     },
     "educast-7539": {
       "talks": ["educast-1007", "educast-11684", "educast-1141"]
@@ -1849,7 +1866,7 @@
       "articles": ["10.15381/rif.v16i02.8676"]
     },
     "educast-6991": {
-      "talks": ["educast-3179", "educast-8161", "yt-bzE-_YueaLg"]
+      "talks": ["educast-3179", "educast-8161", "yt-ZqwyERAnGCA"]
     },
     "educast-6822": {
       "talks": ["educast-10784", "educast-7147", "educast-12254"]
@@ -2114,8 +2131,14 @@
     "educast-1808": {
       "talks": ["educast-2146", "educast-7901"]
     },
+    "yt-ZqwyERAnGCA": {
+      "talks": ["yt-Vm66KHKhAoE", "educast-12254", "educast-6991"]
+    },
     "educast-1521": {
       "talks": ["educast-3909"]
+    },
+    "yt-Vm66KHKhAoE": {
+      "talks": ["yt-ZqwyERAnGCA", "educast-10376", "yt-HOjXhMXqIFA"]
     },
     "educast-1471": {
       "talks": ["yt-sQLzr3PT-bs", "yt-tdSF_Dw-bYs", "yt-Ut7xkFAdXwQ"]
@@ -2149,9 +2172,6 @@
     },
     "educast-1034": {
       "talks": ["educast-2776"]
-    },
-    "educast-1013": {
-      "talks": ["educast-620"]
     },
     "educast-1007": {
       "talks": ["educast-1141", "educast-610", "educast-7539"]
@@ -2218,7 +2238,7 @@
       "talks": ["educast-4162", "educast-852"]
     },
     "educast-620": {
-      "talks": ["educast-5245", "educast-10081", "educast-1013"]
+      "talks": ["educast-5245", "educast-10081"]
     },
     "educast-610": {
       "talks": ["educast-1141", "educast-1007", "educast-10135"]
@@ -2268,6 +2288,9 @@
         "10.15381/rif.v12i01.8716",
         "10.15381/rif.v26i3.26216"
       ]
+    },
+    "yt-UNoo40nvFno": {
+      "theses": ["16842", "8268"]
     },
     "educast-4538": {
       "theses": ["4077", "12578", "5664"],
@@ -2569,6 +2592,10 @@
         "10.15381/rif.v28i1.29044"
       ]
     },
+    "16842": {
+      "talks": ["yt-UNoo40nvFno"],
+      "theses": ["8268", "12321", "17474"]
+    },
     "15392": {
       "talks": ["educast-5245"],
       "theses": ["14078", "9935", "5968"],
@@ -2659,6 +2686,15 @@
         "10.15381/rif.v14i01.8539"
       ]
     },
+    "8268": {
+      "talks": ["yt-UNoo40nvFno"],
+      "theses": ["16842", "1467", "21128"],
+      "articles": [
+        "10.15381/rif.v16i01.9180",
+        "10.15381/rif.v8i02.8556",
+        "10.15381/rif.v22i1.20265"
+      ]
+    },
     "15493": {
       "talks": ["educast-1202"],
       "theses": ["14406", "16573", "10847"],
@@ -2720,7 +2756,7 @@
     },
     "10391": {
       "talks": ["ig-DG3qaijxDzz", "yt-kdXmJ8177KM"],
-      "theses": ["26208"],
+      "theses": ["26208", "3451"],
       "articles": ["10.15381/rif.v17i01.8660", "10.15381/rif.v3i01-02.8601"]
     },
     "10200": {
@@ -2738,7 +2774,11 @@
       ]
     },
     "7645": {
-      "talks": ["fb-photo-597571679973735-9", "ig-DehfZjCEchq"],
+      "talks": [
+        "fb-photo-597571679973735-9",
+        "ig-DehfZjCEchq",
+        "ig-DP1jzphkU2d"
+      ],
       "articles": ["10.15381/rif.v25i3.23592"]
     },
     "7586": {
@@ -3404,9 +3444,6 @@
         "10.15381/rif.v27i1.27371"
       ]
     },
-    "16842": {
-      "theses": ["8268", "12321", "17474"]
-    },
     "16871": {
       "theses": ["9943", "9420", "17474"],
       "articles": ["10.15381/rif.v13i02.8928"]
@@ -3509,14 +3546,6 @@
     "18763": {
       "theses": ["7936", "31545"],
       "articles": ["10.15381/rif.v23i2.20291", "10.15381/rif.v12i01.8716"]
-    },
-    "8268": {
-      "theses": ["16842", "1467", "21128"],
-      "articles": [
-        "10.15381/rif.v16i01.9180",
-        "10.15381/rif.v8i02.8556",
-        "10.15381/rif.v22i1.20265"
-      ]
     },
     "9484": {
       "theses": ["23929", "9988", "7714"],
