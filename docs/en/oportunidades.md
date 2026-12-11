@@ -20,16 +20,16 @@ its portal and reads the PDF terms. The sources are:
 
 Each source keeps its archive as `harvest/opportunities/<source>.json`. A run
 adds what the portal lists now and keeps the calls it no longer lists, marked
-`retirado`, because the portals show only recent calls. A bases PDF is read
-once and cached under `~/.cache/caefisica/opportunities`, so the first run takes
-a few hours and later ones take minutes.
+`retirado`, because the portals show only recent calls. A bases PDF is read once
+and cached under `~/.cache/caefisica/opportunities`, so the first run takes a
+few hours and later ones take minutes.
 
 A machine in Peru runs the harvest every morning and opens a pull request with
 the changes. It merges once the checks pass. The machine has to be in Peru:
 SENAMHI, ITP and INAIGEM refuse GitHub's runners. `harvested.tsv` records the
-last day each source finished. The scheduled run of `checks` fails when a
-source has not finished in three days, so a portal that changed its layout
-shows up as a failed job. Run one source with
+last day each source finished. The scheduled run of `checks` fails when a source
+has not finished in three days, so a portal that changed its layout shows up as
+a failed job. Run one source with
 `uvx --with pypdf python -I harvest/opportunities/run.py igp`.
 
 Each call has `id`, `source`, `employer`, `kind`, `number`, `title`,

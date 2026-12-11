@@ -20,11 +20,10 @@ portal y lee las bases en PDF. Las fuentes son:
 - los avisos de Bumeran que aceptan una carrera de física.
 
 Cada fuente guarda su archivo en `harvest/opportunities/<fuente>.json`. Una
-corrida agrega lo que el portal lista hoy y conserva lo que ya no lista,
-marcado `retirado`, porque los portales solo muestran las convocatorias
-recientes. Cada PDF de bases se lee una vez y queda en
-`~/.cache/caefisica/opportunities`, así que la primera corrida tarda unas horas
-y las siguientes, minutos.
+corrida agrega lo que el portal lista hoy y conserva lo que ya no lista, marcado
+`retirado`, porque los portales solo muestran las convocatorias recientes. Cada
+PDF de bases se lee una vez y queda en `~/.cache/caefisica/opportunities`, así
+que la primera corrida tarda unas horas y las siguientes, minutos.
 
 Una máquina en el Perú corre la recolección cada mañana y abre un pull request
 con los cambios, que se fusiona cuando pasan los checks. Tiene que estar en el

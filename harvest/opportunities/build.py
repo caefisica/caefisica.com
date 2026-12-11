@@ -52,7 +52,8 @@ def records():
 def main():
     rows = records()
     with open(sys.argv[1], "w", encoding="utf-8") as f:
-        json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
+        # One field per line keeps each day's pull request diff to the changed calls.
+        json.dump(rows, f, ensure_ascii=False, indent=2)
         f.write("\n")
     print(f"{sys.argv[1]}: {len(rows)} postings, {sum(1 for r in rows if r.get('physics'))} accept physics")
 
