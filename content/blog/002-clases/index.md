@@ -18,12 +18,8 @@ weight: 20
 
 ## Álgebra
 
-- [AP Physics 1](https://www.edx.org/course/ap-physics-1-ricex-advphy1x#!): Rice
-  University en EDX
-- [AP® Physics 2 - Part 2: Electricity and Magnetism](https://www.edx.org/course/apr-physics-2-part-2-electricity-ricex-advphy2-2x-0):
-  Rice University en EDX
-- [AP® Physics 2 - Part 3: Optics and Modern Physics](https://www.edx.org/course/apr-physics-2-part-3-optics-modern-ricex-advphy2-3x-0):
-  Rice University en EDX
+- [Rice University en edX](https://www.edx.org/school/ricex): los cursos de AP
+  Physics 1 y 2 ya no se ofrecen; la universidad publica otros cursos ahí.
 
 ## Electromagnestismo
 

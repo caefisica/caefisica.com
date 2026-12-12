@@ -79,9 +79,9 @@ Si ya estás familiarizado con el idioma, puedes utilizar estas herramientas:
    - [Academic Phrasebank](https://www.phrasebank.manchester.ac.uk/): Una guía
      para aquellos que están redactando documentos académicos. También se puede
      descargar la guía en formato .pdf.
-   - [The Writing Center](https://writing.wisc.edu/handbook/assignments/):
-     Material instructivo de la Universidad de Wisconsin - Madison. Para ver el
-     material, ve al índice de la derecha y haz clic en expandir.
+   - [The Writing Center](https://writing.wisc.edu/handbook/): Material
+     instructivo de la Universidad de Wisconsin - Madison. Para ver el material,
+     ve al índice de la derecha y haz clic en expandir.
 
 ## Tipos de exámenes
 

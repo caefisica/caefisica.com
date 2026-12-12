@@ -9,7 +9,6 @@
   editorial: Wiley
   year: "2012"
   edition: 2da ed.
-  url: https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/computational_physics/docs/computational_physics.pdf
 - author: Michael Bestehorn
   title: "Computational Physics: With Worked Out Examples in Fortran and MatLab"
   editorial: Walter de Gruyter

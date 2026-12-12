@@ -10,7 +10,7 @@ opportunities:
   - group: "Investigar en el Perú"
     links:
       - title: "Directorio de investigadores RENACYT"
-        url: "https://ctivitae.concytec.gob.pe/renacyt-ui/#/registro/investigadores"
+        url: "https://servicio-renacyt.concytec.gob.pe/busqueda-de-investigadores/"
         note:
           "Investigadores calificados por CONCYTEC, con institución y nivel."
       - title: "Revista de Investigación de Física"
@@ -46,7 +46,7 @@ opportunities:
         url: "https://gradadmissions.mit.edu/programs/physics"
         note: "Requisitos y fechas del doctorado."
       - title: "Reconocimiento de grados extranjeros"
-        url: "https://www.sunedu.gob.pe/procedimiento-de-reconocimiento-de-grados-y-titulos-extranjeros/"
+        url: "https://www.gob.pe/648-obtener-reconocimiento-de-grados-y-titulos-universitarios-del-extranjero"
         note: "El trámite de SUNEDU para un grado obtenido fuera."
   - group: "Buscar publicaciones"
     links:
