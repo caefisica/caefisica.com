@@ -53,7 +53,7 @@ Cuántica II.
 
 {{< resource-table resource="books-documents.yaml" type="book" >}}
 
-La página de [Physlabs](https://physlab.lums.edu.pk/) tiene notas de clase y
+La página de [PhysLab](https://www.physlab.org/) tiene notas de clase y
 problemas de mecánica cuántica.
 
 ## Listas de reproducción
