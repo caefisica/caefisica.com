@@ -1,5 +1,25 @@
 [
  {
+  "id": "gobpe-ingemmet-8876726-0",
+  "source": "gobpe-ingemmet",
+  "employer": "INGEMMET",
+  "kind": "Otro",
+  "number": "Convocatoria CAP N.º 006-2026 - PROCESO CANCELADO",
+  "title": "Convocatoria CAP N.º 006-2026 - PROCESO CANCELADO",
+  "published": "2026-12-11",
+  "closes": "",
+  "place": "",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 3704.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/11044201/8876726-bases-cap-006-2026-uri.pdf"
+ },
+ {
   "id": "gobpe-ingemmet-8795689-0",
   "source": "gobpe-ingemmet",
   "employer": "INGEMMET",
@@ -58,26 +78,6 @@
   "vacancies": 1,
   "state": "",
   "url": "https://cdn.www.gob.pe/uploads/document/file/10917034/8795609-bases-cap-003-2026-drme.pdf"
- },
- {
-  "id": "gobpe-ingemmet-8876726-0",
-  "source": "gobpe-ingemmet",
-  "employer": "INGEMMET",
-  "kind": "Otro",
-  "number": "Convocatoria CAP N.º 006-2026",
-  "title": "Convocatoria CAP N.º 006-2026",
-  "published": "2026-11-27",
-  "closes": "",
-  "place": "",
-  "unit": "",
-  "degrees": "",
-  "physics": false,
-  "fields": [],
-  "skills": [],
-  "stipend": 3704.0,
-  "vacancies": 1,
-  "state": "",
-  "url": "https://cdn.www.gob.pe/uploads/document/file/11044201/8876726-bases-cap-006-2026-uri.pdf"
  },
  {
   "id": "gobpe-ingemmet-8759982-0",
