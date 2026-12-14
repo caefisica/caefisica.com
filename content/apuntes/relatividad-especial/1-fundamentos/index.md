@@ -97,5 +97,6 @@ del curso de relatividad general.
 ## Bibliografía
 
 - Timo Fleig, _Special Relativity and Nuclear Physics_.
-- Anthony Philip French, _Relatividad especial_. MIT Physics Course.
+- Anthony Philip French, _Relatividad especial_. Curso de Física del MIT,
+  Reverté.
 - Farook Rahaman, _The Special Theory of Relativity: A Mathematical Approach_.

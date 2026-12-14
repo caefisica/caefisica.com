@@ -64,6 +64,10 @@ donde $\Gamma^\mu_{\alpha\beta}$ es el **símbolo de Christoffel**:
 $$\Gamma^\mu_{\alpha\beta} = \frac{1}{2}g^{\mu\lambda} (\partial_\alpha g_{\beta\lambda} + \partial_\beta g_{\alpha\lambda} -\partial_\lambda g_{\alpha\beta}),$$
 
 con $\partial_\alpha$ la derivada parcial respecto a las coordenadas $x^\alpha$.
+Aquí $\Gamma$ es solo una abreviatura de esa combinación de derivadas de la
+métrica. En [Conexión y
+curvatura]({{< relref "/apuntes/relatividad-general/4-curvatura" >}}) se ve que
+son los coeficientes de la conexión de Levi-Civita.
 
 _Demostración._ Para una métrica general $g_{\mu\nu}$, la acción
 $S[x^\mu(\lambda)]$ es
