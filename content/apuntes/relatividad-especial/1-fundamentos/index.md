@@ -35,7 +35,7 @@ Consideremos dos observadores $S$ y $S'$ en movimiento relativo, como en la
 figura. Supongamos que ambos sistemas son inerciales, es decir, que satisfacen
 el primer axioma de Newton.
 
-{{< img src="re1.png" alt="Dos sistemas de referencia en movimiento relativo" caption="Dos sistemas de referencia, S y S′, en movimiento relativo y un objeto (disco verde) en reposo con respecto a S." class="mx-auto block w-2/3" >}}
+{{< svg src="marcos.typ" alt="Dos sistemas de referencia: S en reposo y S′ que se mueve con velocidad V a lo largo del eje x; un disco en reposo en S está a la distancia x del origen de S y a la distancia x′ del origen de S′" caption="Dos sistemas de referencia, S y S′, en movimiento relativo y un objeto (el disco) en reposo con respecto a S." >}}
 
 Nos colocamos de modo que $S$ esté en reposo y $S'$ se mueva hacia la derecha
 con una rapidez constante $V$. A una distancia $x$ a la derecha del origen de

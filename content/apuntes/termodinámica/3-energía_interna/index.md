@@ -81,4 +81,4 @@ $$
 \end{align}
 $$
 
-{{< img-simple src="diagram-20230116.png" alt="Proceso isotérmico" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< svg src="trabajo.typ" alt="Curva p de V en el plano p V entre los volúmenes V_0 y V, con el área bajo la curva sombreada" caption="El trabajo es el área bajo la curva p(V) entre V₀ y V." >}}

@@ -109,11 +109,20 @@ variable.
    D_1 = \frac{\partial^2 F}{\partial u_1^2}, \qquad D_2 = \begin{vmatrix} \dfrac{\partial^2 F}{\partial u_1^2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_2} \\ \dfrac{\partial^2 F}{\partial u_2 \partial u_1} & \dfrac{\partial^2 F}{\partial u_2^2} \end{vmatrix}, \qquad D_3 = \begin{vmatrix} \dfrac{\partial^2 F}{\partial u_1^2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_3} \\ \dfrac{\partial^2 F}{\partial u_2 \partial u_1} & \dfrac{\partial^2 F}{\partial u_2^2} & \dfrac{\partial^2 F}{\partial u_2 \partial u_3} \\ \dfrac{\partial^2 F}{\partial u_3 \partial u_1} & \dfrac{\partial^2 F}{\partial u_3 \partial u_2} & \dfrac{\partial^2 F}{\partial u_3^2} \end{vmatrix}, \ldots
    $$
 
-   Asociando $F = F(u_i)$ con $\mathcal{H}$ mediante la siguiente tabla:
+   y **menores principales** a todos los determinantes que se forman al
+   conservar las mismas filas y columnas de $\mathcal{H}$, no solo las primeras.
+   Si $\mathcal{H}$ cumple la condición en todo el dominio, $F$ es:
 
-   {{< img src="tabla-convexidad.png" alt="Tabla que clasifica una función como convexa o cóncava según los signos de los menores principales dominantes de su matriz hessiana" caption="Criterio de convexidad según los menores principales dominantes" class="mx-auto block w-full" >}}
+   | $F(u_i)$              | $\mathcal{H}$         | Valores propios de $\mathcal{H}$ | Criterio                                                            |
+   | --------------------- | --------------------- | -------------------------------- | ------------------------------------------------------------------- |
+   | Estrictamente convexa | Definida positiva     | $> 0$                            | $D_k > 0$ para todo $k$                                             |
+   | Convexa               | Semidefinida positiva | $\geq 0$                         | todos los menores principales $\geq 0$                              |
+   | Cóncava               | Semidefinida negativa | $\leq 0$                         | menores principales de orden impar $\leq 0$ y de orden par $\geq 0$ |
+   | Estrictamente cóncava | Definida negativa     | $< 0$                            | $D_k < 0$ para $k$ impar y $D_k > 0$ para $k$ par                   |
 
-   y si la función no es convexa ni cóncava, entonces se dice que es indefinida.
+   Para las filas semidefinidas no basta con los menores dominantes $D_k$: hay
+   que revisar todos los menores principales, o los valores propios. Si la
+   función no es convexa ni cóncava, se dice que es indefinida.
 
 **Ejemplo.** Determinar si la función $F : \mathbb{R}^2 \to \mathbb{R}$, $F(u_1,
 u_2) = u_1^4 + u_2^2$, es cóncava o convexa.
@@ -127,10 +136,11 @@ $$
 Hallando los menores principales:
 
 $$
-D_1 = 12u_1^2 \geq 0, \qquad D_2 = \begin{vmatrix} 12u_1^2 & 0 \\ 0 & 2 \end{vmatrix} = 24u_1^2 \geq 0
+12u_1^2 \geq 0, \qquad 2 > 0, \qquad \begin{vmatrix} 12u_1^2 & 0 \\ 0 & 2 \end{vmatrix} = 24u_1^2 \geq 0
 $$
 
-utilizando la tabla notamos que $F(u_1, u_2)$ es convexa.
+Todos los menores principales son no negativos, así que $\mathcal{H}$ es
+semidefinida positiva y, según la tabla, $F(u_1, u_2)$ es convexa.
 
 ### Transformada de Legendre para una variable independiente
 
@@ -139,6 +149,8 @@ conveniente de almacenar la información en la función cuando se cumple:
 
 1. La función es suave (tiene derivadas continuas).
 2. La función $F(u)$ es (estrictamente) convexa.
+
+{{< svg src="transformada-legendre.typ" alt="Gráfica de una función convexa F de u y su recta tangente en el punto C, de pendiente v; la tangente corta el eje vertical en A, a la altura menos G, y el tramo vertical de B a C mide F más G" caption="Interpretación geométrica de la transformada de Legendre." >}}
 
 De la figura:
 
@@ -154,8 +166,6 @@ $$
 
 esta es la transformada de Legendre para una variable independiente. La función
 $G(v)$ es la transformada de Legendre de $F(u)$.
-
-{{< img src="transformada-legendre.png" alt="Gráfica de una función convexa F de u, donde la pendiente v en un punto y la distancia F más G sobre u permiten leer la transformada de Legendre" caption="Interpretación geométrica de la transformada de Legendre" class="mx-auto block w-4/5" >}}
 
 **Ejemplo.** Sea $F(u) = au^2 + bu + c$, donde $a$, $b$ y $c$ son constantes;
 encontrar su transformada de Legendre.
@@ -294,7 +304,7 @@ El espacio de configuración no caracteriza el estado del sistema. Para
 caracterizar la evolución de un sistema mecánico no es suficiente con
 especificar la posición de las partículas, sino también su velocidad.
 
-{{< img src="espacio-configuracion.png" alt="Trayectorias que se cortan en el espacio de configuración, entre dos puntos q subíndice uno y q subíndice dos" caption="Las trayectorias se pueden cortar en el espacio de configuración" class="mx-auto block w-2/3" >}}
+{{< svg src="espacio-configuracion.typ" alt="Varias trayectorias en el plano de coordenadas q_1 y q_2 que pasan por un mismo punto con velocidades distintas" caption="En el espacio de configuración las trayectorias se pueden cortar." >}}
 
 ### Formulación hamiltoniana
 
@@ -303,7 +313,7 @@ llamado **espacio de fase**. El espacio de fase es un espacio de dimensión $2n$
 en el cual las trayectorias no se cortan. Un punto en el espacio de fase
 especifica completamente el estado de un sistema mecánico.
 
-{{< img src="espacio-fase.png" alt="Trayectorias cerradas en el plano del espacio de fase de coordenadas q y p que no se cortan entre sí" caption="En el espacio de fase las trayectorias no se cortan" class="mx-auto block w-1/2" >}}
+{{< svg src="espacio-fase.typ" alt="Tres trayectorias abiertas en el plano de fase de coordenadas q y p que no se cortan entre sí; un punto marca un estado sobre una de ellas" caption="En el espacio de fase las trayectorias no se cortan." >}}
 
 Considerando que $L = T - V$, donde $V$ no depende de las velocidades y $T$ es
 función puramente cuadrática de las velocidades:

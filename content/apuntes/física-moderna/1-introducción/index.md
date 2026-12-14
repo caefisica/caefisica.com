@@ -116,7 +116,7 @@ La primera indicación del fallo de los conceptos clásicos aparece en un fenóm
 relativamente complicado: la radiación del _cuerpo negro_, un problema
 termodinámico de intercambio de energía entre la radiación y la materia.
 
-{{< img src="cuerpo-negro.png" alt="Diagrama esquemático de un cuerpo negro" caption="Diagrama esquemático de un cuerpo negro." class="mx-auto block w-2/5" >}}
+{{< svg src="cuerpo-negro.typ" alt="Cavidad esférica con un pequeño orificio; un rayo entra por el orificio y se refleja muchas veces en la pared interior" caption="Un cuerpo negro: la radiación que entra por el orificio se refleja en la pared interior y casi nunca vuelve a salir." >}}
 
 En la física clásica se creía que este intercambio de energía era continuo: un
 foco luminoso podía ceder a la materia cualquier cantidad de energía, según su
