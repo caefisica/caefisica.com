@@ -149,12 +149,15 @@ async function findFormulas(): Promise<Map<string, Source>> {
 
 // MiTeX leaves a space after a plain bar, which Typst draws: |x| comes out as
 // | x |. An ordinary symbol has no such space. The tag is left out because the
-// page puts the number beside the formula.
+// page puts the number beside the formula. A braced comma, the decimal comma
+// 2{,}5, is an ordinary symbol in TeX, but MiTeX drops the braces and Typst
+// spaces it as punctuation.
 const toMitex = (tex: string) =>
   tex
     .replace(TAG, "")
     .replace(ROW_GAP, "\\\\ ")
     .replace(BAR, (_, other?: string) => other ?? "\\mathord{|}")
+    .replace(/\{,\}/g, "\\mathord{,}")
     .trim();
 
 // Typst stops at the first formula that it cannot read. Its error names the
