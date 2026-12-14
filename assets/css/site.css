@@ -73,6 +73,8 @@
   --color-indigo-600: #4e59c4;
   --color-pink-500: #d692b7;
   --color-sky-300: #9dc9d8;
+  --color-orange-400: #fb923c;
+  --color-orange-700: #c2410c;
 
   /* Figma elevation, drawn at 2.3× on the board and scaled back to CSS pixels. */
   --shadow-*: initial;
@@ -119,6 +121,7 @@
   --glass: rgb(255 255 255 / 0.76);
   --code-bg: var(--surface);
   --string: var(--color-pink-500);
+  --figure-warm: var(--color-orange-700);
   --icon-chevron: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M5 14l6-6-6-6'/%3e%3c/svg%3e");
   color-scheme: light;
 }
@@ -144,6 +147,7 @@
   --glass: rgb(15 16 23 / 0.76);
   --code-bg: var(--surface);
   --string: var(--color-sky-300);
+  --figure-warm: var(--color-orange-400);
   color-scheme: dark;
 }
 

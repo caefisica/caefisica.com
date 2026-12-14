@@ -128,6 +128,27 @@ follow the light or dark theme. In the file, use the site's variables:
 {{< svg src="poisson.svg" alt="Barras de la distribución de Poisson" caption="Distribución de Poisson." >}}
 ```
 
+A figure drawn in Typst is a `.typ` file in the page's folder, named in `src`
+the same way:
+
+```markdown
+{{< svg src="vector.typ" alt="Flecha que muestra el módulo de un vector" caption="Componentes de un vector." >}}
+```
+
+The file starts with the two lines below and draws with
+[CeTZ](https://typst.app/universe/package/cetz) or plain Typst. Colour it with
+the names [`figura.typ`](../../assets/typst/figura.typ) defines: `tinta`,
+`tenue`, `acento`, `calido` and `fondo`. They become the theme's variables, so
+the figure follows light and dark mode. Text at the default 12pt prints at the
+size of the page's text.
+
+```typst
+#import "/assets/typst/figura.typ": *
+#show: figura
+```
+
+`mise exec -- typst compile --root . --format png FILE out.png` draws a preview.
+
 | Parameter | Values                                             |
 | --------- | -------------------------------------------------- |
 | `src`     | Name of the file. The build fails if it is absent. |
