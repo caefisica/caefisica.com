@@ -1,0 +1,12 @@
+{{- /*
+Where a link to a Google Drive file or folder leads: the same item in the drive index (params.driveIndex), which plays and previews it with its own viewers. The index's /id/ route finds the item's current page, or sends the reader to Google when it does not hold the item. Any other link comes back unchanged. Context: the url.
+*/ -}}
+{{- $url := urls.Parse . -}}
+{{- $id := "" -}}
+{{- if eq $url.Host "drive.google.com" -}}
+	{{- with findRESubmatch `^/(?:file/d|drive/(?:u/\d+/)?folders)/([\w-]+)` $url.Path 1 }}{{ $id = index . 0 1 }}{{ end -}}
+{{- end -}}
+{{- if $id -}}
+	{{- return printf "%s/id/%s" site.Params.driveIndex $id -}}
+{{- end -}}
+{{- return . -}}

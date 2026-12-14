@@ -55,7 +55,7 @@ Each row reads like a document row (media/document.html): title and source on th
 						<span class="doc-btn doc-gone">{{ .label }}<span class="sr-only">: {{ $item.title }}</span></span>
 						{{- continue }}
 					{{- end }}
-					<a class="doc-btn" href="{{ .url }}"{{ if not .local }} target="_blank" rel="noopener noreferrer"{{ end }}>
+					<a class="doc-btn" href="{{ partial "site/drive-url.html" .url }}"{{ if not .local }} target="_blank" rel="noopener noreferrer"{{ end }}>
 						{{- .label }}<span class="sr-only">: {{ $item.title }}</span>
 						{{- if not .local }}{{ partial "ui/icon.html" (dict "name" "external" "size" 14) }}{{ end }}
 					</a>

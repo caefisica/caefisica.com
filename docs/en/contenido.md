@@ -156,3 +156,10 @@ Typst draws the formulas when the site is built. If it cannot read one, the
 build fails and names the file and the formula. Equations are not numbered
 automatically: write `\tag{3}` inside a block to give it the number 3, and
 `$\eqref{3}$` in the text to link to it.
+
+A link to a Google Drive file or folder (`/file/d/…` or `/drive/folders/…`) in
+the text or in a book list leads to the same item in the Drive index
+(`driveIndex` in `params.toml`), which plays or previews it. When the index does
+not hold the item, it sends the reader to Google Drive. Write the link as Drive
+gives it; [`render-link.html`](../../layouts/_markup/render-link.html) and
+[`drive-url.html`](../../layouts/_partials/site/drive-url.html) rewrite it.
