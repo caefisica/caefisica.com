@@ -1,3 +1,5 @@
+import site from "@params";
+
 // Plays a lesson in the page's player. Each link opens the lesson on YouTube
 // or Drive until this runs, and still does on a modified click.
 const player = document.querySelector<HTMLElement>(".player");
@@ -5,13 +7,13 @@ const lessons = [
   ...document.querySelectorAll<HTMLAnchorElement>(".lessons a[data-video]"),
 ];
 
-// Drive's player takes no autoplay or playlist parameters, so a Drive lesson
-// waits for a second click on its own play button.
+// A Drive file plays in the drive index's embed page, which sends the frame
+// to Google's player when the index does not hold the file.
 function source(player: HTMLElement, id: string): [string, string] {
   if (player.dataset.host === "drive") {
     return [
-      `https://drive.google.com/file/d/${id}/preview`,
-      "Reproductor de Google Drive",
+      `${site.driveIndex}/embed/${id}?autoplay=1`,
+      "Reproductor del drive de @caefisica",
     ];
   }
   const params = new URLSearchParams({ autoplay: "1", rel: "0" });

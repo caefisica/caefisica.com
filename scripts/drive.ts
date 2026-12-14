@@ -1,8 +1,9 @@
 // Fails when a reader cannot open a Drive file or folder the site links. A
-// link in the text leads to the drive index (layouts/_partials/site/drive-url.html),
+// link in the text and a lesson of a Drive playlist lead to the drive index
+// (layouts/_partials/site/drive-url.html, layouts/_partials/videos/lesson-url.html),
 // whose /id/ route answers a relative redirect to the item's page when it
 // holds the item and an absolute one to Google when it does not. Any other
-// link, and a lesson of a Drive playlist, opens on Google. A visitor has no
+// link opens on Google. A visitor has no
 // Google login, so the check sends none and follows no redirect: Drive answers
 // 200 for a public item, 401 (file) or 302 to the login page (folder) for a
 // private one, and 404 for a deleted one. Only 200 passes. lychee skips
@@ -19,15 +20,11 @@ const { driveIndex } = Bun.TOML.parse(
   await Bun.file("config/_default/params.toml").text(),
 ) as { driveIndex: string };
 
-// Drive id → the URL a visitor opens on Google, the first file that links it,
-// and whether the site sends the reader through the drive index.
-const links = new Map<
-  string,
-  { url: string; source: string; indexed: boolean }
->();
+// Drive id → the URL a visitor opens on Google and the first file that links it.
+const links = new Map<string, { url: string; source: string }>();
 
-function add(id: string, url: string, source: string, indexed: boolean) {
-  if (!links.has(id)) links.set(id, { url, source, indexed });
+function add(id: string, url: string, source: string) {
+  if (!links.has(id)) links.set(id, { url, source });
 }
 
 for (const pattern of TEXT) {
@@ -38,22 +35,16 @@ for (const pattern of TEXT) {
       const url = match[0].includes("/folders/")
         ? `https://drive.google.com/drive/folders/${id}`
         : `https://drive.google.com/file/d/${id}/view`;
-      add(id, url, file, true);
+      add(id, url, file);
     }
   }
 }
 
-// Lessons of a Drive playlist play from layouts/_partials/videos/lesson-url.html.
 for await (const file of new Glob(PLAYLISTS).scan(".")) {
   const data = await Bun.file(file).json();
   if (data.host !== "drive") continue;
   for (const lesson of data.lessons as { id: string }[]) {
-    add(
-      lesson.id,
-      `https://drive.google.com/file/d/${lesson.id}/view`,
-      file,
-      false,
-    );
+    add(lesson.id, `https://drive.google.com/file/d/${lesson.id}/view`, file);
   }
 }
 
@@ -77,7 +68,7 @@ await Promise.all(
   Array.from({ length: CONCURRENCY }, async () => {
     for (let entry = queue.pop(); entry; entry = queue.pop()) {
       const [id, link] = entry;
-      if (link.indexed && (await inIndex(id))) continue;
+      if (await inIndex(id)) continue;
       const { status } = await head(link.url);
       if (status !== 200) dead.push({ ...link, status });
     }

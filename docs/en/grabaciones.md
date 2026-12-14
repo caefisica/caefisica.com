@@ -39,7 +39,10 @@ Educast summary. By origin:
 
 - **YouTube**, **Facebook** and **Drive** show the thumbnail with a button; when
   pressed, `assets/js/player.ts` loads the YouTube player (without cookies) or
-  the Google Drive one. Until then the page requests nothing from those sites.
+  the `/embed/` page of the Drive index (`driveIndex` in `params.toml`), which
+  starts playing at once. When the index does not hold the file, that page hands
+  over to the Google Drive player. Until then the page requests nothing from
+  those sites.
 - **Educast** plays the mp4 in the site's own player (`assets/js/video.ts`): the
   controls float over a shadow and hide after two seconds without moving the
   pointer; the timeline shows what has loaded and, on hover, the minute

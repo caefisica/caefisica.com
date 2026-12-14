@@ -11,6 +11,7 @@ framesrc:
   - https://www.youtube.com
   - https://www.youtube-nocookie.com
   - https://drive.google.com
+  - https://drive.caefisica.workers.dev
 
 imgsrc:
   - "'self'"

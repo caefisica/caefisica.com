@@ -39,7 +39,10 @@ invitación y el resumen de Educast. Según el origen:
 
 - **YouTube**, **Facebook** y **Drive** muestran la miniatura con un botón; al
   pulsarlo `assets/js/player.ts` carga el reproductor de YouTube (sin cookies) o
-  el de Google Drive. Hasta entonces la página no pide nada a esos sitios.
+  la página `/embed/` del índice de Drive (`driveIndex` en `params.toml`), que
+  empieza a reproducir sin otro clic. Si el índice no tiene el archivo, esa
+  página pasa al reproductor de Google Drive. Hasta entonces la página no pide
+  nada a esos sitios.
 - **Educast** reproduce el mp4 en el reproductor del sitio
   (`assets/js/video.ts`): los controles flotan sobre una sombra y se esconden
   tras dos segundos sin mover el puntero; la línea de tiempo muestra lo cargado
