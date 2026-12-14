@@ -67,7 +67,7 @@ $$
 
 Esta integral se conoce como _integral de Clausius_.
 
-{{< img-simple src="ciclo-irrev.png" alt="Diagrama p V que muestra un ciclo cerrado: un camino irreversible de ida entre los estados A y B y un camino reversible de regreso" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< svg src="ciclo-irrev.typ" alt="Diagrama p V con un ciclo cerrado: un camino irreversible, en trazo discontinuo, va del estado A al estado B, y un camino reversible regresa de B a A" caption="Ciclo con un tramo irreversible de A a B y un regreso reversible de B a A." >}}
 
 ## Ecuación fundamental de la termodinámica
 

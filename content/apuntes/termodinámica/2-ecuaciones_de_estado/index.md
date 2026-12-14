@@ -79,7 +79,7 @@ esta ecuación se demostrará mas adelante.
 
 ## Proceso Isotérmico (T=cte)
 
-{{< img-simple src="isotermico.png" alt="Proceso isotérmico" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< svg src="isotermico.typ" alt="Isoterma p igual a nRT sobre V en el plano p V, con el área bajo la curva entre los estados A y B sombreada como el trabajo W de A a B" caption="Proceso isotérmico: el trabajo es el área bajo la isoterma." >}}
 
 Partiendo de la ecuación de Clapeyron-Mendeleiev, como $T=cte$ entonces
 $nRT=c_1$
@@ -102,7 +102,7 @@ donde $c_1=nRT$.
 
 ## Proceso Isobárico (p=cte)
 
-{{< img-simple src="isobara.png" alt="Proceso isobárico" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< svg src="isobara.typ" alt="Recta en el plano V T que va del estado T_0, V_0 al estado T_f, V_f y que, prolongada, pasa por el origen" caption="Proceso isobárico: a presión constante, V crece en proporción a T." >}}
 
 Partiendo de la ecuación de Clapeyron-Mendeleiev, como $p=cte$ entonces:
 
@@ -122,7 +122,7 @@ $$
 
 ## Proceso Isocórico
 
-{{< img-simple src="isocora.png" alt="Proceso isocórico" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< svg src="isocora.typ" alt="Recta en el plano p T que va del estado T_0, p_0 al estado T_f, p_f y que, prolongada, pasa por el origen" caption="Proceso isocórico: a volumen constante, p crece en proporción a T." >}}
 
 Partiendo de la ecuación de Clapeyron-Mendeleiev, como $V=cte$ entonces:
 

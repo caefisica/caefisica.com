@@ -17,7 +17,7 @@ types: ["matemática"]
 
 Planteamiento:
 
-{{< img-simple src="diagram-20221024.png" alt="Cilindro cerrado que contiene una fase líquida en la parte inferior y una fase de vapor arriba, separadas por una interfase" class="mx-auto block w-2/3 shadow-lg my-12" >}}
+{{< svg src="fases.typ" alt="Cilindro cerrado que contiene una fase líquida en la parte inferior y una fase de vapor arriba, separadas por una interfase" caption="Líquido y vapor de una misma sustancia, separados por la interfase." >}}
 
 Se tiene un sistema formado por dos subsistemas cerrados y aislados, uno en fase
 líquida y el otro en forma de vapor. ¿Qué ocurre en la interfase?

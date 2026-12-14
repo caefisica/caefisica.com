@@ -135,7 +135,7 @@ $$
 \hat{T}\left(a_{y} \mathbf{j}\right) \hat{T}\left(a_{x} \mathbf{i}\right)=\hat{T}\left(a_{x} \mathbf{i}\right) \hat{T}\left(a_{y} \mathbf{j}\right) .
 $$
 
-{{< img-simple src="fig_1.jpg" alt="Dos caminos del punto A al punto D: trasladar a_x y luego a_y, pasando por B, o a_y y luego a_x, pasando por C" class="mx-auto block w-1/2 shadow-lg my-12" >}}
+{{< svg src="traslaciones.typ" alt="Dos caminos del punto A al punto D: trasladar a_x y luego a_y, pasando por B, o a_y y luego a_x, pasando por C" caption="Las dos traslaciones, en cualquier orden, llevan de A a D." >}}
 
 Probando la última expresión, hacemos
 
