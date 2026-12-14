@@ -19,10 +19,12 @@ const TITLES = ["physicists.json", "groups.json", "researchers/*.json"];
 const FORMULA = /\$\$(.+?)\$\$|\\\[(.+?)\\\]|\$([^$]+?)\$|\\\((.+?)\\\)/gs;
 const REFERENCE = /^\\eqref\{(.+)\}$/;
 const TAG = /\\tag\{([^}]*)\}/;
-// Goldmark reads these lines as a list, a heading or the end of a paragraph
-// before it looks for formulas, so the page prints the LaTeX source.
+// Goldmark reads these lines as a list, a heading, the end of a paragraph or,
+// since markup.toml turns on block attributes, an attribute list such as {},
+// {#id}, {.class} or {k=v} (a group like {p'} is not one). It does so before it
+// looks for formulas, so the page prints the LaTeX source or drops it.
 const MARKDOWN_LINE =
-  /\n[ \t]*(?:(?:[-+*]|1[.)]|#{1,6})[ \t].*|=+[ \t]*(?=\n)|(?=\n))/;
+  /\n[ \t]*(?:(?:[-+*]|1[.)]|#{1,6})[ \t].*|\{[ \t]*(?:[}#.]|[A-Za-z_:][\w:.-]*[ \t]*=).*|=+[ \t]*(?=\n)|(?=\n))/;
 // math/text.html takes the formulas out of a transcript before goldmark.
 const TRANSCRIPT = /^transcripts\//;
 // A bar on its own, or else one of the places where a bar has another meaning:
