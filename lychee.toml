@@ -4,11 +4,12 @@ scheme = ["http", "https"]
 no_progress = true
 max_concurrency = 16
 timeout = 20
-max_retries = 2
+# A connection reset on one request should not fail the weekly scan.
+retry_wait_time = 5
 
 # Sites that block bots answer 401, 403 and 429, and a server down for the day
-# answers 503. Those statuses do not mean a dead page.
-accept = ["100..=103", "200..=299", "401", "403", "429", "503"]
+# answers 503, or 522 behind Cloudflare. Those statuses do not mean a dead page.
+accept = ["100..=103", "200..=299", "401", "403", "429", "503", "522"]
 
 exclude = [
   # Accepting 401 above would pass a Drive file that turned private.
