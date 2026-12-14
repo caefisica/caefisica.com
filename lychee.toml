@@ -49,3 +49,8 @@ exclude = [
   # CERT_HAS_EXPIRED
   '^https://www\.fis\.puc-rio\.br/en/',
 ]
+
+# A burst from a CI runner's address sends YouTube links to Google's bot wall.
+[hosts."www.youtube.com"]
+concurrency = 1
+request_interval = "1s"
