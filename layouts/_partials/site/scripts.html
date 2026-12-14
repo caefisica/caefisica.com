@@ -33,7 +33,7 @@
 	{{- partial "site/script.html" (dict "src" "js/rows-more.ts") -}}
 {{- end -}}
 {{- if .Store.Get "player" -}}
-	{{- partial "site/script.html" (dict "src" "js/player.ts") -}}
+	{{- partial "site/script.html" (dict "src" "js/player.ts" "params" (dict "driveIndex" site.Params.driveIndex)) -}}
 {{- end -}}
 {{- if .Store.Get "video" -}}
 	{{- partial "site/script.html" (dict "src" "js/video.ts") -}}
