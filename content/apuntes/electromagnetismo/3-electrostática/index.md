@@ -9,6 +9,7 @@ lead:
 date: 2026-12-14T00:00:00-05:00
 draft: false
 weight: 30
+contributors: ["richard-avalos"]
 types: ["física"]
 ---
 
