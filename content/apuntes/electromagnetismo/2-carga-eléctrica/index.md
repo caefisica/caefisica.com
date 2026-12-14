@@ -9,6 +9,7 @@ lead:
 date: 2026-12-14T00:00:00-05:00
 draft: false
 weight: 20
+contributors: ["richard-avalos"]
 types: ["física"]
 ---
 
@@ -87,7 +88,7 @@ Los puntos más importantes del significado de esta ley son:
 
 - El dominio de distancias en el cual se cumple la ley de Coulomb es muy amplio
   y ha sido comprobado experimentalmente en muchos experimentos. Es válida en el
-  margen comprendido entre $10^{-13}\ \mathrm{cm}$ (tamaño atómico) hasta varios
+  margen comprendido entre $10^{-13}\ \mathrm{cm}$ (tamaño nuclear) hasta varios
   kilómetros.
 
 - Principio de superposición. Si se tienen varias cargas en reposo, se comprueba
