@@ -53,8 +53,8 @@ Abre un pull request a `master` con un título y una descripción claros. El flu
 - `check` ejecuta `bun run check`.
 
 Si el pull request toca `content/`, el flujo
-[`url health`](workflows/check_broken_links.yml) revisa los enlaces de esa
-carpeta. Para revisarlos antes, ejecuta `bun run links`.
+[`url health`](workflows/check_broken_links.yml) revisa los enlaces de las
+páginas que cambia. Para revisar todos antes, ejecuta `bun run links`.
 
 Al participar aceptas el [Código de Conducta](../CODE_OF_CONDUCT.md) y publicas
 tu aporte bajo la [licencia Apache 2.0](../LICENCE).

@@ -1,13 +1,10 @@
 name: url health
 
+# A pull request checks only the pages it changes, so a university site that is
+# down for a day does not fail unrelated work. The weekly run checks every page.
 on:
   workflow_dispatch:
   pull_request:
-    paths:
-      - "content/**"
-      - lychee.toml
-  push:
-    branches: [master]
     paths:
       - "content/**"
       - lychee.toml
@@ -16,6 +13,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   check-links:
@@ -29,6 +27,19 @@ jobs:
       - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       # lychee reads GITHUB_TOKEN to raise the rate limit on github.com links.
-      - run: bun run links
+      - if: github.event_name == 'pull_request'
+        run: |
+          changed=$(gh pr diff "$PR" --name-only)
+          if grep -qx lychee.toml <<<"$changed"; then exec bun run links; fi
+          grep -E '^content/.*\.md$' <<<"$changed" | while read -r f; do
+            [ -f "$f" ] && printf '%s\0' "$f"
+          done | xargs -0 -r lychee
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.number }}
+
+      - if: github.event_name != 'pull_request'
+        run: bun run links
         env:
           GITHUB_TOKEN: ${{ github.token }}
