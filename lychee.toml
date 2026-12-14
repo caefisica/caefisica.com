@@ -6,9 +6,9 @@ max_concurrency = 16
 timeout = 20
 max_retries = 2
 
-# Sites that block bots answer 401, 403 and 429. Those statuses do not mean a
-# dead page.
-accept = ["100..=103", "200..=299", "401", "403", "429"]
+# Sites that block bots answer 401, 403 and 429, and a server down for the day
+# answers 503. Those statuses do not mean a dead page.
+accept = ["100..=103", "200..=299", "401", "403", "429", "503"]
 
 exclude = [
   # Accepting 401 above would pass a Drive file that turned private.
@@ -36,7 +36,10 @@ exclude = [
   '^https://hemerotecadigital\.bne\.es/',
 
   '^https://www\.doitpoms\.ac\.uk/',
-  '^https://annas-archive\.gd/',
+  '^https://([a-z]+\.)?annas-archive\.gd/',
+
+  # Answers 405 to a client without a browser session.
+  '^https://ui\.adsabs\.harvard\.edu/',
   '^https://www\.fuw\.edu\.pl/faculty-of-physics-home\.html',
   '^https://physics\.dfa\.unipd\.it/index\.php\?id=143',
 
@@ -46,3 +49,8 @@ exclude = [
   # CERT_HAS_EXPIRED
   '^https://www\.fis\.puc-rio\.br/en/',
 ]
+
+# A burst from a CI runner's address sends YouTube links to Google's bot wall.
+[hosts."www.youtube.com"]
+concurrency = 1
+request_interval = "1s"
