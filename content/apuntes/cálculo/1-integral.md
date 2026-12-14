@@ -1,319 +1,266 @@
 ---
-title: "Diferencial"
-description: "CBO204 — 4 créditos"
-lead: "CBO204 — 4 créditos"
+title: "Cálculo integral"
+description:
+  "Integrales indefinidas y definidas, métodos de integración, aplicaciones,
+  integración numérica e integrales impropias. Curso CBO204, 4 créditos."
+lead:
+  "Integrales indefinidas y definidas, métodos de integración, aplicaciones,
+  integración numérica e integrales impropias. Curso CBO204, 4 créditos."
 date: 2022-02-01T02:00:00
-draft: true
+draft: false
 weight: 10
 contributors: ["richard-avalos"]
 types: ["matemática"]
 ---
 
-{{< alert icon="📌" text="Los temas que se tocan en el curso Cálculo II está relacionado con el cálculo integral, donde se aprenderá distintas técnicas de integración." />}}
+{{< alert icon="👉" text="Requisitos: los conceptos de Cálculo I, sobre todo las derivadas." />}}
 
-{{< alert icon="👉" text="REQUISITOS: Para un mejor entendimiento del Curso de Cálculo II se necesitan comprender los conceptos vistos en el curso de Cálculo I, mas que nada los conceptos de derivadas." />}}
+El curso de Cálculo II trata el cálculo integral y sus técnicas de integración.
+Se divide en estos temas:
 
-## ¿Qué temas se ven en Cálculo II?
-
-El curso de Cálculo II se puede dividir en los siguientes temas de forma
-general:
-
-- Integrales Indefinidas
-- Integrales Definidas
-- Aplicaciones de las Integrales definidas
-- Integración Numérica
+- Integrales indefinidas
+- Integrales definidas
+- Aplicaciones de las integrales definidas
+- Integración numérica
 - Integrales impropias
 
-Explayándonos un poco más en los temas mencionados anteriormente:
+## Integrales indefinidas
 
-1. **Integrales Indefinidas**: En este apartado se ven los primeros conceptos
-   del Cálculo integral, como vendrían a ser el _concepto en si mismo de
-   integral_, a su vez se ven tanto las _integrales inmediatas_ como los
-   _métodos de integración_.
+Aquí se ven los primeros conceptos del cálculo integral: el concepto de
+integral, las integrales inmediatas y los métodos de integración.
 
-   - _Concepto de Integral_:
+### Concepto de integral
 
-     - El concepto matemático que se le suele atribuir a la definición de
-       integral es el siguiente: Una integral se trata de una _generalización de
-       la suma de infinitos sumandos extremadamente pequeños_.
-     - Y si lo vemos desde un punto de vista geométrico se suele mencionar a la
-       integral como el área bajo la curva de una función $f(x)$ que esta
-       acotada en el intervalo $[a,b]$.
+Una integral es una _generalización de la suma de infinitos sumandos
+extremadamente pequeños_. Desde el punto de vista geométrico, la integral es el
+área bajo la curva de una función $f(x)$ acotada en el intervalo $[a,b]$:
 
-     $$
-     \int_a^b f(x)dx=\text{Área bajo la curva}
-     $$
+$$
+\int_a^b f(x)\,dx = \text{área bajo la curva}
+$$
 
-   - _Integrales Inmediatas_: Las integrales inmediatas o directas están
-     referidas a aquellas integrales las cuales no se necesitan emplear ningún
-     método de integración para poder obtener su resultado.
-   - _Métodos de Integración_: Se entiende por métodos de integración a aquellas
-     técnicas para obtener la antiderivada o integral indefinida de una función,
-     de la cual ya mencionamos la integración directa y también se encuentran
-     los métodos de _cambio de variable_, _integración por partes_, desarrollo
-     en _fracciones parciales_ e integración por _sustitución trigonométrica_.
+### Integrales inmediatas
 
-     - Ejemplo de integración por _cambio de variable_:
+Las integrales inmediatas, o directas, son las que no necesitan ningún método de
+integración para obtener su resultado.
 
-       1. Teniendo la integral
+### Métodos de integración
 
-          $$
-          \int \dfrac{e^x}{\sqrt{1-e^{2x}}}dx
-          $$
+Los métodos de integración son técnicas para obtener la antiderivada, o integral
+indefinida, de una función. Además de la integración directa, están el _cambio
+de variable_, la _integración por partes_, las _fracciones parciales_ y la
+_sustitución trigonométrica_.
 
-       2. Haciendo el cambio de variable:
+#### Cambio de variable
 
-          $$
-          u=e^x \quad \rightarrow \quad du=e^x dx
-          $$
+Calcular:
 
-       3. Reemplazando en la integral:
+$$
+\int \frac{e^x}{\sqrt{1-e^{2x}}}\,dx
+$$
 
-          $$
-          \int \dfrac{e^x}{\sqrt{1-e^{2x}}}dx=\int \dfrac{du}{\sqrt{1-u^2}}
-          $$
+Con el cambio de variable $u = e^x$, $du = e^x\,dx$, queda una integral directa:
 
-       4. Nos queda una integral directa:
+$$
+\int \frac{e^x}{\sqrt{1-e^{2x}}}\,dx = \int \frac{du}{\sqrt{1-u^2}} = \arcsin u + C
+$$
 
-          $$
-          \int \dfrac{du}{\sqrt{1-u^2}}=\arcsin{u}+C
-          $$
+Volviendo a $u = e^x$:
 
-       5. Volviendo a reemplazar $u=e^x$, nos queda:
+$$
+\int \frac{e^x}{\sqrt{1-e^{2x}}}\,dx = \arcsin e^x + C
+$$
 
-          $$
-          \int \dfrac{e^x}{\sqrt{1-e^{2x}}}dx=\arcsin{e^x}+C
-          $$
+#### Integración por partes
 
-     - Ejemplo de integración por partes:
+Calcular:
 
-       1. Teniendo la integral
+$$
+\int x^2 \ln^2 x\,dx
+$$
 
-          $$
-          \int x^2 \ln^2x dx
-          $$
+El método de integración por partes dice que:
 
-          Recordando el método de integración por partes:
+$$
+\int u\,dv = uv - \int v\,du
+$$
 
-          $$
-          \int udv =uv-\int vdu
-          $$
+Con $u = \ln^2 x$, $du = \dfrac{2\ln x}{x}\,dx$, y $dv = x^2\,dx$, $v =
+\dfrac{x^3}{3}$:
 
-       2. Haciendo que:
+$$
+\int x^2 \ln^2 x\,dx = \frac{x^3}{3}\ln^2 x - \int \frac{x^3}{3}\,\frac{2\ln x}{x}\,dx
+= \frac{x^3}{3}\ln^2 x - \frac{2}{3}\int x^2 \ln x\,dx
+$$
 
-          $$u=ln^2 x \quad \rightarrow \quad du=2\dfrac{\ln x}{x}dx$$ $$dv=x^2 dx \quad \rightarrow \quad v=\dfrac{x^3}{3} $$
+Se aplica otra vez integración por partes a la segunda integral, con $u = \ln
+x$, $du = \dfrac{dx}{x}$, y $dv = x^2\,dx$, $v = \dfrac{x^3}{3}$:
 
-       3. Reemplazando utilizando el método de integración por partes:
+$$
+\int x^2 \ln x\,dx = \frac{x^3}{3}\ln x - \int \frac{x^3}{3}\,\frac{1}{x}\,dx
+= \frac{x^3}{3}\ln x - \frac{x^3}{9} + K
+$$
 
-          $$
-          \int x^2 \ln{x} dx=\ln^2{x} \left( \dfrac{x^3}{3}\right)-\int \dfrac{x^3}{3} 2 \dfrac{\ln{x}}{x}dx
-          $$
+Reemplazando en la primera integral:
 
-          $$
-          \int x^2\ln{x} dx=\dfrac{x^3}{3} \ln^2{x}-\dfrac{2}{3}\int x^2 \ln{x} dx
-          $$
+$$
+\int x^2 \ln^2 x\,dx = \frac{x^3}{3}\ln^2 x - \frac{2}{3}\left[\frac{x^3\ln x}{3} - \frac{x^3}{9}\right] + C
+$$
 
-       4. Volviendo a aplicar integración por partes a la otra integral:
+#### Fracciones parciales
 
-          $$u=\ln{x} \quad \rightarrow \quad du=\dfrac{1}{x}dx $$ $$dv=x^2dx \quad \rightarrow \quad v=\dfrac{x^3}{3} $$
+Calcular:
 
-       5. Por lo que la integral nos queda:
+$$
+\int \frac{x+4}{x^4-9x^2}\,dx
+$$
 
-          $$
-          \begin{aligned}
-          \int x^2 \ln{x}dx&=\dfrac{x^3}{3} \ln{x}-\int \dfrac{x^3}{3}\dfrac{1}{x}dx \newline \newline
-          \int x^2 \ln{x}dx&=\dfrac{x^3}{3} \ln{x}-\dfrac{x^3}{9}+K
-          \end{aligned}
-          $$
+El denominador se factoriza como $x^4 - 9x^2 = x^2(x-3)(x+3)$. Por fracciones
+parciales:
 
-       6. Reemplazando en la primer integral nos queda:
+$$
+\int \frac{x+4}{x^4-9x^2}\,dx
+= \int \left(\frac{A}{x-3} + \frac{B}{x+3} + \frac{C_1}{x} + \frac{C_2}{x^2}\right)dx
+$$
 
-          $$
-          \int x^2 \ln{x}dx=\dfrac{x^3}{3} \ln^2 x-\dfrac{2}{3}\left[\dfrac{x^3 \ln{x}}{3}-\dfrac{x^3}{9} \right]+C
-          $$
+Por el método de Heaviside:
 
-     - Ejemplo de Integración por _fracciones parciales_:
+$$
+\begin{aligned}
+A &= \lim_{x\rightarrow 3} \frac{x+4}{x^2(x+3)} = \frac{7}{54} \\
+B &= \lim_{x\rightarrow -3} \frac{x+4}{x^2(x-3)} = -\frac{1}{54} \\
+C_1 &= \lim_{x\rightarrow 0} \frac{1}{(2-1)!}\,\frac{d}{dx}\left[\frac{x+4}{(x-3)(x+3)}\right] = -\frac{1}{9} \\
+C_2 &= \lim_{x\rightarrow 0} \frac{1}{(2-2)!}\left[\frac{x+4}{(x-3)(x+3)}\right] = -\frac{4}{9}
+\end{aligned}
+$$
 
-       1. Teniendo la integral:
-          $$
-          \int \dfrac{x+4}{x^4-9x^2}dx
-          $$
-       2. Si factorizamos el denominador de nuestra integral:
+Reemplazando en la integral:
 
-          $$
-          x^4-9x^2=x^2(x-3)(x+3)
-          $$
+$$
+\begin{aligned}
+\int \frac{x+4}{x^4-9x^2}\,dx
+&= \int \left(\frac{7}{54(x-3)} - \frac{1}{54(x+3)} - \frac{1}{9x} - \frac{4}{9x^2}\right)dx \\
+&= \frac{7}{54}\ln|x-3| - \frac{1}{54}\ln|x+3| - \frac{1}{9}\ln|x| + \frac{4}{9x} + C
+\end{aligned}
+$$
 
-       3. Por el método de fracciones parciales nos queda:
+#### Sustitución trigonométrica
 
-          $$
-          \int \dfrac{x+4}{x^4-9x^2}dx=\int \left ( \dfrac{A}{x-3}+\dfrac{B}{x+3}+\dfrac{C_1}{x}+\dfrac{C_2}{x^2} \right)dx
-          $$
+Calcular:
 
-       4. Por el método de Heaviside:
+$$
+\int \frac{\sqrt{x^2-8}}{x^4}\,dx
+$$
 
-          $$
-          \begin{aligned}
-          A&=\lim_{x\rightarrow 3} \dfrac{x+4}{x^2(x+3)}=\dfrac{7}{54} \newline \newline
-          B&=\lim_{x\rightarrow -3}\dfrac{x+4}{x^2(x-3)}=-\dfrac{1}{54} \newline \newline
-          C_1&=\lim_{x\rightarrow0} \dfrac{1}{(2-1)!} \dfrac{d}{dx} \left [x^2 \dfrac{(x+4)}{x^2(x-3)(x+3)} \right]=-\dfrac{1}{9} \newline \newline
-          C_2&=\lim_{x\rightarrow0} \dfrac{1}{(2-2)!} \dfrac{d}{dx} \left [ \dfrac{(x+4)}{(x+3)(x-3)} \right]=-\dfrac{4}{9}
-          \end{aligned}
-          $$
+Con el cambio $x = \sqrt{8}\sec\theta$, $dx =
+\sqrt{8}\tan\theta\sec\theta\,d\theta$:
 
-       5. Reemplazando en la integral:
+$$
+\begin{aligned}
+\int \frac{\sqrt{x^2-8}}{x^4}\,dx
+&= \int \frac{\sqrt{8\sec^2\theta - 8}}{64\sec^4\theta}\,\sqrt{8}\tan\theta\sec\theta\,d\theta \\
+&= \frac{1}{8}\int \frac{\tan^2\theta}{\sec^3\theta}\,d\theta \\
+&= \frac{1}{8}\int \cos\theta\sin^2\theta\,d\theta
+\end{aligned}
+$$
 
-          $$
-          \begin{aligned}
-              \int \dfrac{x+4}{x^4-9x^2}dx&=\int \left ( \dfrac{7}{54(x-3)}-\dfrac{1}{54(x+3)}-\dfrac{1}{9x}-\dfrac{4}{9x^2} \right)dx \newline \newline
-              \int \dfrac{x+4}{x^4-9x^2}dx&=\dfrac{7}{54}\ln {|x+3|}-\dfrac{1}{9} \ln{|x|}-\dfrac{4}{9}\left(-\dfrac{1}{x} \right)+C
-          \end{aligned}
-          $$
+Con el cambio $u = \sin\theta$, $du = \cos\theta\,d\theta$:
 
-     - Ejemplo de integración por _sustitución Trigonométrica_:
+$$
+\frac{1}{8}\int \cos\theta\sin^2\theta\,d\theta = \frac{1}{8}\int u^2\,du
+= \frac{u^3}{24} + C = \frac{\sin^3\theta}{24} + C
+$$
 
-       1. Teniendo la integral:
+Del cambio inicial, $\sec\theta = x/\sqrt{8}$, así que $\sin\theta =
+\dfrac{\sqrt{x^2-8}}{x}$. Entonces:
 
-          $$
-          \int \dfrac{\sqrt{x^2-8}}{x^4}dx
-          $$
+$$
+\int \frac{\sqrt{x^2-8}}{x^4}\,dx = \frac{1}{24}\left(\frac{\sqrt{x^2-8}}{x}\right)^3 + C
+$$
 
-       2. Realizando los cambios:
+## Integrales definidas
 
-          $$
-          x= \sqrt{8} \sec{\theta} \quad \rightarrow \quad dx=\sqrt{8} \tan{\theta}\sec{\theta} d\theta
-          $$
+Si una función $f(x)$ está acotada en un intervalo $[a,b]$, el área bajo su
+curva es una integral definida. Se puede escribir como el límite de una
+sumatoria, la **suma de Riemann**:
 
-       3. Reemplazando en la integral nos queda:
+$$
+\int_a^b f(x)\,dx = \lim_{n\rightarrow\infty}\sum_{i=1}^n f(x_i)\,\Delta x
+$$
 
-          $$
-          \begin{aligned}
-          \int \dfrac{\sqrt{x^2-8}}{x^4}dx&=\int \dfrac{\sqrt{8\sec^2{\theta}-8}}{64\sec^4{\theta}}\sqrt{8}\tan{\theta}\sec{\theta}d\theta \newline \newline
-          \int \dfrac{\sqrt{x^2-8}}{x^4}dx&=\dfrac{1}{8} \int \dfrac{\tan^2{\theta}}{\sec^3{\theta}}d\theta \newline \newline
-          \int \dfrac{\sqrt{x^2-8}}{x^4}dx&=\dfrac{1}{8} \int \cos{\theta}\sin^2{\theta}d\theta
-          \end{aligned}
-          $$
+donde $\Delta x = \dfrac{b-a}{n}$ y $x_i = a + i\,\Delta x$.
 
-       4. Haciendo el cambio:
+Dos teoremas son fundamentales para resolver integrales definidas.
 
-          $$
-          u=\sin{\theta} \quad \rightarrow \quad du=\cos{\theta}d\theta
-          $$
+**Primer teorema fundamental del cálculo.** La derivación y la integración son
+operaciones inversas: la derivada de la integral de una función integrable es la
+misma función. Si
 
-       5. Reemplazando en la integral:
+$$
+F(x) = \int_a^x f(t)\,dt
+$$
 
-          $$
-          \begin{aligned}
-          \dfrac{1}{8} \int \cos{\theta}\sin^2{\theta}d\theta&=\dfrac{1}{8} \int u^2du  \newline \newline
-          \dfrac{1}{8} \int \cos{\theta}\sin^2{\theta}d\theta&=\dfrac{u^3}{24}+C \newline \newline
-          \dfrac{1}{8} \int \cos{\theta}\sin^2{\theta}d\theta&=\dfrac{\sin^3{\theta}}{24}+C
-          \end{aligned}
-          $$
+entonces $\dfrac{dF(x)}{dx} = f(x)$ para todo $x \in [a,b]$.
 
-       6. Recordando nuestro cambio inicial:
+**Segundo teorema fundamental del cálculo.** Una integral definida se calcula
+con una antiderivada de la función. Sea $f(x)$ integrable en $[a,b]$ y sea
+$\dfrac{dF(x)}{dx} = f(x)$. Entonces:
 
-          $$
-          x=\sqrt{8}\sec{\theta} \quad \rightarrow \quad \sec{\theta}=\dfrac{x}{\sqrt{8}}
-          $$
+$$
+\int_a^b f(x)\,dx = F(b) - F(a)
+$$
 
-       7. Por lo que $\rightarrow \sin{\theta}=\dfrac{\sqrt{x^2-8}}{x}$
-       8. Entonces nuestra respuesta nos queda:
+Los métodos de integración de la integral indefinida también se aplican a las
+integrales definidas.
 
-          $$
-          \int \dfrac{\sqrt{x^2-8}}{x^4}dx=\dfrac{1}{24} \left(\dfrac{\sqrt{x^2-8}}{x} \right)^3+C
-          $$
+## Aplicaciones de las integrales definidas
 
-2. **Integrales Definidas:** En el apartado anterior habíamos mencionado la
-   definición de integral, la cual esta relacionada con el área que se encuentra
-   debajo de una curva de una función $f(x)$, y si esta función esta acotada en
-   un intervalo $[a,b]$ entonces esta área esta denotada por una integral
-   definida y la cual puede ser representada por una sumatoria denominada **Suma
-   de Riemman**:
+Las integrales tienen muchas aplicaciones en ciencias e ingeniería, por ejemplo:
 
-   $$
-   \int_a^b f(x)=\lim_{n\rightarrow \infty}\sum_{i=1}^n \Delta x \cdot f(x_i)
-   $$
+- El cálculo de áreas y volúmenes.
+- El cálculo de la longitud de arco de una curva.
+- El cálculo del centro de gravedad de una región plana.
 
-   donde: $\Delta x=\dfrac{b-a}{n}$ y $x_i=a+\Delta x \cdot i$
+## Integración numérica
 
-   Para la resolución de las integrales definidas existen ciertos teoremas los
-   cuales son muy importantes a la hora de tratar con las integrales.
+La integración numérica reúne algoritmos que calculan el valor aproximado de una
+integral definida. Se usan cuando no se puede hallar la antiderivada de la
+función. Los métodos más conocidos son:
 
-   - Primer Teorema Fundamental del Cálculo: Este primer teorema nos expresa que
-     tanto la derivación como la integración son operaciones inversas, es decir
-     que si una función acotada es integrable esto también significa que la
-     derivada de su integral será la misma función:
+- El método del trapecio.
+- El método de Simpson.
+- El método de Romberg.
 
-   $$
-   F(x)=\int_a^x f(t) dt
-   $$
+## Integrales impropias
 
-   donde $\dfrac{dF(x)}{dx}=f(x)$, para todo $x \in [a,b]$.
+Las integrales impropias son integrales definidas cuyo intervalo de integración
+no está acotado. Hay tres casos, según los límites de la integral.
 
-   - _Segundo Teorema Fundamental del Cálculo_: Este teorema nos indica una
-     propiedad que tienen las funciones continuas con la cual se pueden calcular
-     las integrales definidas a partir de las antiderivadas de nuestra función,
-     esto se expresa de la forma:
+La integral impropia de $f$ de $a$ hasta $+\infty$:
 
-     Sea $f(x)$ una función integrable en el intervalo $[a,b]$ y sea
-     $\dfrac{dF(x)}{dx}=f(x)$ entonces:
+$$
+\int_a^{+\infty} f(x)\,dx = \lim_{t\rightarrow +\infty}\int_a^t f(x)\,dx
+$$
 
-   $$
-   \int_a^b f(x)dx=F(b)-F(a)
-   $$
+La integral impropia de $f$ de $-\infty$ hasta $b$:
 
-   ```plaintext
-   Los métodos de integración vistos en la integral indefinida
-   tambien se aplican para las integrales definidas.
-   ```
+$$
+\int_{-\infty}^b f(x)\,dx = \lim_{t\rightarrow -\infty}\int_t^b f(x)\,dx
+$$
 
-3. **Aplicaciones de las Integrales definidas:** Las integrales tienen diversas
-   aplicaciones tanto en el ámbito de las ciencias como en la ingeniería, siendo
-   unos cuantos ejemplos:
+La integral impropia de $f$ de $-\infty$ hasta $+\infty$, para cualquier $b$:
 
-   - Cálculo de Áreas y Volúmenes
-   - Cálculo de la longitud del arco de una curva
-   - Cálculo del centro de gravedad de una región plana
+$$
+\begin{aligned}
+\int_{-\infty}^{+\infty} f(x)\,dx
+&= \int_{-\infty}^b f(x)\,dx + \int_b^{+\infty} f(x)\,dx \\
+&= \lim_{t\rightarrow -\infty}\int_t^b f(x)\,dx + \lim_{t\rightarrow +\infty}\int_b^t f(x)\,dx
+\end{aligned}
+$$
 
-<p>
+En cada caso se estudia la convergencia: la integral impropia converge cuando
+los límites existen, y diverge cuando un límite no existe o es infinito.
 
-4. **Integración Numérica**: La integración numérica esta conformada por
-   algoritmos para calcular el valor aproximado de una integral definida y estos
-   son utilizados cuando no se puede hallar la antiderivada de la función que
-   esta dentro de la integral, hay distintos métodos para calcular estas
-   integrales siendo los mas conocidos:
+## Apuntes completos
 
-   - Método del Trapecio
-   - Método de Simpson
-   - Método de Romberg
-
-<p>
-
-5. **Integrales impropias**: Las integrales impropias son aquellas integrales
-   definidas donde los limites de la integral cubren un área que no esta
-   acotada. La integral impropia se puede denotar dependiendo de los limites de
-   la integral:
-
-   - _Primer caso_: La integral impropia de $f$ de $a$ hasta $+\infty$ se denota
-     y define como:
-
-     $$\int_a^{+\infty} f(x)dx=\lim_{t\rightarrow +\infty} \int_a^t f(x)dx$$
-
-   - _Segundo caso_: La integral impropia de $f$ de $-\infty$ hasta $b$ se
-     denota y define como:
-
-     $$\int_{-\infty} ^b f(x)dx=\lim_{t\rightarrow -\infty} \int_t^bf(x)dx $$
-
-   - _Tercer caso_: La integral impropia de $f$ de $-\infty$ hasta $+\infty$ se
-     denota y define como:
-
-     $$
-     \begin{aligned}
-         \int_{-\infty} ^{+\infty} f(x)dx&=\int_{-\infty}^b f(x)dx+\int_b^{+\infty} f(x)dx \newline \newline
-         \int_{-\infty} ^{+\infty} f(x)dx&=\lim_{t\rightarrow -\infty} \int_t^b f(x)dx+\lim_{t\rightarrow +\infty} \int_a^t f(x)dx
-     \end{aligned}
-     $$
-
-     Y en cada caso se va a estudiar la convergencia de la integral, la integral
-     impropia será convergente cuando los limites existan y será divergente si
-     el limite no existe o es infinito.
+{{< pdf file="Ap-C2.v1.pdf" title="Apuntes de Cálculo II" >}}

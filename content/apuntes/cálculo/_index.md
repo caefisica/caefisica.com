@@ -1,6 +1,6 @@
 ---
 title: "Cálculo"
-description: "Los apuntes de cálculo incluyen problemas resueltos."
+description: "Apuntes de cálculo integral y cálculo vectorial."
 cascade:
   - params:
       math: true
@@ -13,7 +13,7 @@ cascade:
       path: /apuntes/cálculo/**
 date: 2020-10-06T08:48:45+00:00
 lastmod: 2020-10-06T08:48:45+00:00
-draft: true
+draft: false
 images: []
 weight: 10
 ---
