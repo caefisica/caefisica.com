@@ -15,5 +15,8 @@
     "CHANGELOG.md",
     // The review bot writes these chunks; they are model output, not prose.
     "transcripts/**",
+    // Agent CLIs read skills linked here; they are not the site's prose.
+    ".agents/**",
+    ".devin/**",
   ],
 }
