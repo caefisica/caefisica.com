@@ -19,8 +19,8 @@ La primera suposición de Einstein fue
 
 $$R_{\mu\nu} = k T_{\mu\nu},$$
 
-que no funciona porque no cumple la identidad de Bianchi. Usando la identidad de
-Bianchi contraída:
+que no funciona, porque $R_{\mu\nu}$ no tiene divergencia nula, mientras que
+$T_{\mu\nu}$ sí. Usando la identidad de Bianchi contraída:
 
 $$\begin{aligned} 0 &= g^{\lambda\sigma} g^{\mu\rho} (\nabla_\lambda R_{\mu\nu\rho\sigma} + \nabla_\nu R_{\lambda\mu\rho\sigma} + \nabla_\mu R_{\nu\lambda\rho\sigma}) \\ &= \nabla^\sigma R_{\nu\sigma} - \nabla_\nu R + \nabla^\rho R_{\nu\rho}, \end{aligned}$$
 
@@ -28,8 +28,8 @@ de modo que
 
 $$\nabla^\mu R_{\mu\nu} = \frac{1}{2}\nabla_\nu R.$$
 
-Entonces $\nabla^\mu R_{\mu\nu} \neq 0$, lo cual sería inconsistente con
-$\nabla^\mu T_{\mu\nu} = 0$. Sin embargo, la ecuación anterior implica
+Entonces $\nabla^\mu R_{\mu\nu} \neq 0$ en general, lo cual sería inconsistente
+con $\nabla^\mu T_{\mu\nu} = 0$. Sin embargo, la identidad anterior implica
 
 $$0 = \nabla^\mu \left(R_{\mu\nu} - \frac{1}{2}g_{\mu\nu} R\right) = \nabla^\mu G_{\mu\nu},$$
 
@@ -49,7 +49,7 @@ En el límite newtoniano tenemos $T_{00} = \rho$ y $T = g^{00}T_{00} \approx
 -T_{00} = -\rho$, de donde $R_{00} = \frac{1}{2}k\rho$. Para $g_{\mu\nu} =
 \eta_{\mu\nu} + h_{\mu\nu}$:
 
-$$\begin{aligned} R_{00} = R^i_{0i0} &= \partial_i \Gamma^i_{00} - \partial_0 \Gamma^i_{i0} + \Gamma^i_{j\lambda} \Gamma^\lambda_{00} -\Gamma^i_{0\lambda} \Gamma^\lambda_{j0} \\ &= \partial_i \Gamma^i_{00}. \end{aligned}$$
+$$\begin{aligned} R_{00} = R^i_{0i0} &= \partial_i \Gamma^i_{00} - \partial_0 \Gamma^i_{i0} + \Gamma^i_{i\lambda} \Gamma^\lambda_{00} -\Gamma^i_{0\lambda} \Gamma^\lambda_{0i} \\ &= \partial_i \Gamma^i_{00}. \end{aligned}$$
 
 El símbolo de Christoffel relevante es
 
@@ -59,17 +59,19 @@ por lo que $R_{00} = -\frac{1}{2}\nabla^2 h_{00}$ y así $\nabla^2 h_{00} =
 -k\rho$. Recordando que $h_{00} = -2\Phi$ (por la ecuación geodésica, o el
 principio de equivalencia), reproducimos la ecuación de Poisson si $k = 8\pi G$:
 
-$$\nabla^2 \Phi = 4\pi G \rho \quad \text{(ley de Gauss para la gravedad)}.$$
+$$\nabla^2 \Phi = 4\pi G \rho \quad \text{(ecuación de Poisson)}.$$
 
 Las órbitas de partículas en caída libre satisfacen $\vec{a} = \vec{g} =
 -\vec{\nabla}\Phi(\vec{x}, t)$.
 
-_Demostración de la ley de Gauss._ Partimos de
+_De la forma integral a la diferencial de la ley de Gauss._ Partimos de la forma
+integral de la ley de Gauss para la gravedad, donde $\Sigma$ es una superficie
+cerrada que encierra la masa $M$:
 
-$$\oint_{\partial\mathcal{M}} \vec{g} \cdot \mathrm{d}\vec{A} = -4\pi G M.$$
+$$\oint_{\Sigma} \vec{g} \cdot \mathrm{d}\vec{A} = -4\pi G M.$$
 
-Asumiendo un campo radial $\vec{g}(r) = g(r)\hat{e}_r$ y una superficie
-$\Sigma = S^2$:
+Para un campo radial $\vec{g}(r) = g(r)\hat{e}_r$ y una esfera $\Sigma = S^2$ de
+radio $r$:
 
 $$g(r)\oint_\Sigma \hat{e}_r \cdot \mathrm{d}\vec{A} = -4\pi G M \quad\Rightarrow\quad g(r)(4\pi r^2) = -4\pi G M \quad\Rightarrow\quad g(r) = -\frac{GM}{r^2}.$$
 
@@ -95,16 +97,18 @@ hasta la expansión del universo y los agujeros negros:
 - Son 10 ecuaciones; las 4 ligaduras $\nabla^\mu G_{\mu\nu} = 0$ dejan 6
   ecuaciones independientes.
 - Son ecuaciones no lineales en $g_{\mu\nu}$: las soluciones no se superponen.
-- La curvatura proviene de $T_{\mu\nu}$: energía y momentum.
+- La curvatura proviene de $T_{\mu\nu}$: energía y momento lineal.
 
 ## Acción de Einstein-Hilbert
 
 Alternativamente, la ecuación de Einstein se deriva de una acción. La acción
 para la gravedad es la **acción de Einstein-Hilbert**:
 
-$$S = \int \mathrm{d}^4 x\, \sqrt{-g}\, R,$$
+$$S = \frac{1}{16\pi G}\int \mathrm{d}^4 x\, \sqrt{-g}\, R,$$
 
-donde $g = \det(g_{\mu\nu})$. Nótese que:
+donde $g = \det(g_{\mu\nu})$. El factor constante $\frac{1}{16\pi G}$ no afecta
+a las ecuaciones en el vacío; lo fijamos más abajo con el límite newtoniano.
+Nótese que:
 
 - $\mathrm{d}^4 x \to \mathrm{d}^4 x' = \det\left(\frac{\partial
   x^{\mu'}}{\partial x^\mu}\right) \mathrm{d}^4 x$.
@@ -115,9 +119,9 @@ Así que $\mathrm{d}^4 x \sqrt{-g}$ es invariante bajo transformaciones de
 coordenadas.
 
 **Ejemplo.** En coordenadas cartesianas, $\sqrt{-g}\, \mathrm{d}^4 x =
-\mathrm{d}t\, \mathrm{d}x\, \mathrm{d}y\, \mathrm{d}z$; en coordenadas polares,
-$\sqrt{-g}\, \mathrm{d}^4 x = r^2\sin\theta\, \mathrm{d}t\, \mathrm{d}\theta\,
-\mathrm{d}\varphi$.
+\mathrm{d}t\, \mathrm{d}x\, \mathrm{d}y\, \mathrm{d}z$; en coordenadas
+esféricas, $\sqrt{-g}\, \mathrm{d}^4 x = r^2\sin\theta\, \mathrm{d}t\,
+\mathrm{d}r\, \mathrm{d}\theta\, \mathrm{d}\varphi$.
 
 Escribimos $R = g^{\mu\nu}R_{\mu\nu}$ y variamos $S$ respecto a la métrica
 (inversa):
@@ -137,7 +141,7 @@ $$\delta S = \int \mathrm{d}^4 x \left[ (\delta\sqrt{-g}) g^{\mu\nu}R_{\mu\nu} +
 
 Sustituyendo en $\delta S$:
 
-$$\delta S = \int \mathrm{d}^4 x \sqrt{-g} \left(R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R\right) \delta g^{\mu\nu},$$
+$$\delta S = \frac{1}{16\pi G}\int \mathrm{d}^4 x \sqrt{-g} \left(R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R\right) \delta g^{\mu\nu},$$
 
 y $\delta S = 0$ implica la ecuación de Einstein en el vacío:
 
@@ -161,20 +165,23 @@ $$T_{\mu\nu} \equiv -\frac{2}{\sqrt{-g}} \frac{\delta S_M}{\delta g^{\mu\nu}}.$$
 Entonces $\delta S = 0$ implica $G_{\mu\nu} = kT_{\mu\nu}$, donde $k = 8\pi G$
 está fijado por el límite newtoniano.
 
-Recordemos que $x^\mu \to x^\mu - v^\mu$ implica $\delta g_{\mu\nu} = \nabla_\mu
-v_\nu + \nabla_\nu v_\mu$. Sustituyendo:
+Una transformación infinitesimal de coordenadas $x^\mu \to x^\mu - v^\mu$ cambia
+la métrica en $\delta g_{\mu\nu} = \nabla_\mu v_\nu + \nabla_\nu v_\mu$ (la
+derivada de Lie de $g$ a lo largo de $v$), de modo que $\delta g^{\mu\nu} =
+-(\nabla^\mu v^\nu + \nabla^\nu v^\mu)$. Sustituyendo, y usando que $G_{\mu\nu}$
+y $T_{\mu\nu}$ son simétricos:
 
-$$\begin{aligned} \delta S &= \int \mathrm{d}^4 x \sqrt{-g} \left(\frac{1}{k}G_{\mu\nu} - T_{\mu\nu}\right) \nabla^\mu v^\nu \\ &= -\int \mathrm{d}^4 x \sqrt{-g} \left(\frac{1}{k}\nabla^\mu G_{\mu\nu} - \nabla^\mu T_{\mu\nu}\right) v^\nu. \end{aligned}$$
+$$\begin{aligned} \delta S &= -\int \mathrm{d}^4 x \sqrt{-g} \left(\frac{1}{k}G_{\mu\nu} - T_{\mu\nu}\right) \nabla^\mu v^\nu \\ &= \int \mathrm{d}^4 x \sqrt{-g} \left(\frac{1}{k}\nabla^\mu G_{\mu\nu} - \nabla^\mu T_{\mu\nu}\right) v^\nu. \end{aligned}$$
 
-Como $\nabla^\mu G_{\mu\nu} = 0$ (Bianchi), $\delta S = 0$ (invariancia bajo
-difeomorfismos) exige
+Como $\nabla^\mu G_{\mu\nu} = 0$ (Bianchi), la invariancia de la acción bajo
+difeomorfismos, $\delta S = 0$ para todo $v^\nu$, exige
 
 $$\nabla^\mu T_{\mu\nu} = 0,$$
 
 es decir, $T_{\mu\nu}$ se conserva covariantemente. Sus componentes se
 interpretan como
 
-$$T_{\mu\nu} = \begin{pmatrix} T_{00} & T_{0j} \\ T_{i0} & T_{ij} \end{pmatrix} = \begin{pmatrix} \text{densidad de energía} & \text{densidad de momento} \\ \text{flujo de energía} & \text{tensor de estrés} \end{pmatrix}.$$
+$$T_{\mu\nu} = \begin{pmatrix} T_{00} & T_{0j} \\ T_{i0} & T_{ij} \end{pmatrix} = \begin{pmatrix} \text{densidad de energía} & \text{densidad de momento} \\ \text{flujo de energía} & \text{tensor de esfuerzos} \end{pmatrix}.$$
 
 **Ejemplo.**
 
@@ -217,10 +224,11 @@ Una solución no trivial es la de Schwarzschild:
 
 $$\mathrm{d}s^2 = -\left(1 - \frac{2GM}{r}\right)\mathrm{d}t^2 + \left(1 - \frac{2GM}{r}\right)^{-1}\mathrm{d}r^2 + r^2(\mathrm{d}\theta^2 + \sin^2\theta\, \mathrm{d}\varphi^2).$$
 
-Derivémosla. Comenzamos con el teorema de Birkhoff:
+Obtengámosla. Comenzamos con el teorema de Birkhoff:
 
-**Teorema (de Birkhoff).** Cualquier solución esféricamente simétrica de las
-ecuaciones de campo en el vacío debe ser estática.
+**Teorema (de Birkhoff).** Toda solución esféricamente simétrica de las
+ecuaciones de campo en el vacío es la de Schwarzschild (estática y
+asintóticamente plana).
 
 El ansatz más general para un elemento de línea estático y esféricamente
 simétrico es

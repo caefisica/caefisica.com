@@ -1,7 +1,11 @@
 ---
 title: "Cálculo vectorial"
-description: "Vectores, funciones vectoriales y funciones de varias variables."
-lead: "Vectores, funciones vectoriales y funciones de varias variables."
+description:
+  "Vectores en ℝⁿ, curvas en el espacio, longitud de arco y curvatura, y
+  derivadas de funciones de dos variables: gradiente y plano tangente."
+lead:
+  "Vectores en ℝⁿ, curvas en el espacio, longitud de arco y curvatura, y
+  derivadas de funciones de dos variables: gradiente y plano tangente."
 date: 2022-02-01T02:00:00
 draft: false
 weight: 20
@@ -9,7 +13,7 @@ contributors: ["richard-avalos"]
 types: ["matemática"]
 ---
 
-El cálculo vectorial lleva lo visto en el cálculo diferencial e integral a
+El cálculo vectorial lleva las derivadas y las integrales de una variable a
 funciones reales y vectoriales de una o más variables.
 
 {{< alert icon="👉" text="Requisitos: una buena base de derivadas e integrales de una variable." />}}
@@ -53,16 +57,16 @@ $$
 d(\vec{v},\vec{u})=|\vec{v}-\vec{u}|=\sqrt{(v_1-u_1)^2+\ldots+(v_n-u_n)^2}
 $$
 
-### Producto punto
+### Producto escalar
 
 Para los vectores $\vec{u}=(u_1,\ldots,u_n)$ y $\vec{v}=(v_1,\ldots,v_n)$ en
-$\mathbb{R}^n$, el producto punto o escalar es:
+$\mathbb{R}^n$, el producto escalar es:
 
 $$
 \vec{u} \cdot \vec{v}=u_1v_1+u_2v_2+\ldots+u_nv_n=\sum_{i=1}^n u_iv_i
 $$
 
-### Producto cruz
+### Producto vectorial
 
 Para los vectores $\vec{u}=(u_1,u_2,u_3)$ y $\vec{v}=(v_1,v_2,v_3)$ en
 $\mathbb{R}^3$, el producto vectorial es:
@@ -88,7 +92,8 @@ t & \mapsto f(t)=\left(x_1(t),x_2(t),\ldots,x_n(t)\right)
 \end{aligned}
 $$
 
-Las funciones vectoriales describen curvas y superficies en el espacio.
+Una función vectorial de una variable real describe una curva en el espacio. Una
+superficie necesita dos parámetros.
 
 ### Dominio
 

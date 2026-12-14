@@ -1,5 +1,5 @@
 ---
-title: "Análisis vectorial"
+title: "Notación indicial y campos vectoriales"
 description:
   "La notación indicial, el tensor delta de Kronecker, el producto vectorial con
   el tensor de Levi-Civita, la derivada direccional y el teorema de Helmholtz."
@@ -15,16 +15,16 @@ types: ["física"]
 
 ## Producto escalar de vectores
 
-Sea el vector $\vec{A} = A_x \hat{i} + A_y \hat{j} + A_z \hat{k} = A_x
-\hat{e}_x + A_y \hat{e}_y + A_z \hat{e}_z$ o también
+Sea el vector $\vec{A} = A_x \hat{e}_x + A_y \hat{e}_y + A_z \hat{e}_z$ o
+también
 
 $$
 \vec{A} = A_1 \hat{e}_1 + A_2 \hat{e}_2 + A_3 \hat{e}_3 = \underbrace{\sum_{i=1}^3 A_i \hat{e}_i}_{\text{notación indicial}}
 $$
 
 En la notación de Einstein, la suma está implícita en el índice repetido:
-$\vec{A} = A_i \hat{e}_i$. Por lo tanto el producto escalar lo podemos expresar
-como
+$\vec{A} = A_i \hat{e}_i$. En estos apuntes escribimos las sumas de forma
+explícita. El producto escalar se expresa como
 
 $$
 \vec{A} \cdot \vec{B} = A_1 B_1 + A_2 B_2 + A_3 B_3 = \sum_{i=1}^3 A_i B_i
@@ -54,7 +54,7 @@ $$
 
 $$
 \begin{aligned}
-\hat{i} \cdot \hat{i} = 1, \quad \hat{i} \cdot \hat{j} = 0 \quad &\rightarrow \quad \text{coordenadas cartesianas} \\
+\hat{e}_x \cdot \hat{e}_x = 1, \quad \hat{e}_x \cdot \hat{e}_y = 0 \quad &\rightarrow \quad \text{coordenadas cartesianas} \\
 \hat{e}_\rho \cdot \hat{e}_\rho = 1, \quad \hat{e}_\rho \cdot \hat{e}_\phi = 0 \quad &\rightarrow \quad \text{coordenadas cilíndricas} \\
 \hat{e}_r \cdot \hat{e}_r = 1, \quad \hat{e}_r \cdot \hat{e}_\phi = 0 \quad &\rightarrow \quad \text{coordenadas esféricas}
 \end{aligned}
@@ -73,8 +73,6 @@ $$
 \delta_{ij} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}
 $$
 
-La delta de Kronecker no está definida para números complejos.
-
 ### Propiedades
 
 $$
@@ -87,10 +85,6 @@ $$
 
 $$
 \sum_i a_i \delta_{ij} = a_j
-$$
-
-$$
-\delta_{nm} = \frac{1}{N} \sum_{k=1}^N e^{\frac{2\pi i k}{N} (n-m)}
 $$
 
 Sean:
@@ -119,19 +113,19 @@ $$
 **Coordenadas cartesianas:**
 
 $$
-\begin{cases} \hat{i} \times \hat{j} = \hat{k} \rightarrow \hat{j} \times \hat{i} = -\hat{k} \\ \hat{j} \times \hat{k} = \hat{i} \rightarrow \hat{k} \times \hat{j} = -\hat{i} \\ \hat{i} \times \hat{i} = 0 \end{cases}
+\begin{cases} \hat{e}_x \times \hat{e}_y = \hat{e}_z \rightarrow \hat{e}_y \times \hat{e}_x = -\hat{e}_z \\ \hat{e}_y \times \hat{e}_z = \hat{e}_x \rightarrow \hat{e}_z \times \hat{e}_y = -\hat{e}_x \\ \hat{e}_x \times \hat{e}_x = \vec{0} \end{cases}
 $$
 
 **Coordenadas esféricas:**
 
 $$
-\begin{cases} \hat{e}_r \times \hat{e}_\theta = \hat{e}_\varphi \rightarrow \hat{e}_\theta \times \hat{e}_r = -\hat{e}_\varphi \\ \hat{e}_\theta \times \hat{e}_\varphi = \hat{e}_r \rightarrow \hat{e}_\varphi \times \hat{e}_\theta = -\hat{e}_r \\ \hat{e}_r \times \hat{e}_r = 0 \end{cases}
+\begin{cases} \hat{e}_r \times \hat{e}_\theta = \hat{e}_\phi \rightarrow \hat{e}_\theta \times \hat{e}_r = -\hat{e}_\phi \\ \hat{e}_\theta \times \hat{e}_\phi = \hat{e}_r \rightarrow \hat{e}_\phi \times \hat{e}_\theta = -\hat{e}_r \\ \hat{e}_r \times \hat{e}_r = \vec{0} \end{cases}
 $$
 
 **Coordenadas cilíndricas:**
 
 $$
-\begin{cases} \hat{e}_\rho \times \hat{e}_\phi = \hat{e}_z \rightarrow \hat{e}_\phi \times \hat{e}_\rho = -\hat{e}_z \\ \hat{e}_\phi \times \hat{e}_z = \hat{e}_\rho \rightarrow \hat{e}_z \times \hat{e}_\phi = -\hat{e}_\rho \\ \hat{e}_\rho \times \hat{e}_\rho = 0 \end{cases}
+\begin{cases} \hat{e}_\rho \times \hat{e}_\phi = \hat{e}_z \rightarrow \hat{e}_\phi \times \hat{e}_\rho = -\hat{e}_z \\ \hat{e}_\phi \times \hat{e}_z = \hat{e}_\rho \rightarrow \hat{e}_z \times \hat{e}_\phi = -\hat{e}_\rho \\ \hat{e}_\rho \times \hat{e}_\rho = \vec{0} \end{cases}
 $$
 
 ## Tensor de Levi-Civita
@@ -152,19 +146,6 @@ o
 
 $$
 \varepsilon_{123} = \varepsilon_{231} = \varepsilon_{312} = 1, \qquad \varepsilon_{132} = \varepsilon_{321} = \varepsilon_{213} = -1
-$$
-
-**Nota.** El producto de dos tensores de Levi-Civita que comparten un índice se
-expresa con deltas de Kronecker:
-
-$$
-\varepsilon_{ijk} \varepsilon_{nmk} = \delta_{in} \delta_{jm} - \delta_{im} \delta_{nj}
-$$
-
-Si el segundo tensor tiene los índices $k$ y $m$ intercambiados:
-
-$$
-\varepsilon_{ijk} \varepsilon_{nkm} = \varepsilon_{ijk}(-\varepsilon_{nmk}) = \delta_{im} \delta_{nj} - \delta_{in} \delta_{jm}
 $$
 
 Analizando el producto vectorial componente a componente:
@@ -203,23 +184,18 @@ $$
 \vec{A} \times \vec{B} = \sum_{jk} \left[ \left( \varepsilon_{1jk} \hat{e}_1 + \varepsilon_{2jk} \hat{e}_2 + \varepsilon_{3jk} \hat{e}_3 \right) A_j B_k \right] = \sum_{ijk} \varepsilon_{ijk} \hat{e}_i A_j B_k
 $$
 
-**Nota.** A la delta de Kronecker se le llama también **operador de
-sustitución**:
+### Propiedades
+
+La delta de Kronecker también se llama **operador de sustitución**:
 
 $$
 \delta_{ij} V_i = V_j
 $$
 
-Otra forma de expresar el tensor de Levi-Civita es:
+Para el tensor de Levi-Civita:
 
 $$
-\varepsilon_{ijk} = \frac{1}{2}(i-j)(j-k)(k-i)
-$$
-
-Notar que:
-
-$$
-\varepsilon_{ijk} \delta_{li} = \varepsilon_{ljk}
+\varepsilon_{ijk} = \frac{1}{2}(i-j)(j-k)(k-i), \qquad \varepsilon_{ijk} \delta_{li} = \varepsilon_{ljk}
 $$
 
 El tensor de Levi-Civita también se puede escribir como un determinante de
@@ -258,6 +234,12 @@ $$
 \varepsilon_{ijk} \varepsilon_{pqk} = \delta_{ip} \delta_{jq} - \delta_{iq} \delta_{jp}
 $$
 
+Si se intercambian los dos últimos índices del segundo tensor cambia el signo:
+$\varepsilon_{ijk} \varepsilon_{pkq} = \delta_{iq} \delta_{jp} - \delta_{ip}
+\delta_{jq}$.
+
+## Problemas
+
 **Problema.** Demostrar que $\vec{A} \cdot (\vec{B} \times \vec{C}) = (\vec{A}
 \times \vec{B}) \cdot \vec{C} = \vec{B} \cdot (\vec{C} \times \vec{A})$.
 
@@ -265,8 +247,8 @@ $$
 
 $$
 \begin{aligned}
-\vec{A} \cdot (\vec{B} \times \vec{C}) &= A_m \hat{e}_m \cdot \sum_{ijk} \varepsilon_{ijk} B_j C_k \hat{e}_i \\
-&= A_m \sum_{ijk} \varepsilon_{ijk} B_j C_k (\hat{e}_m \cdot \hat{e}_i) \\
+\vec{A} \cdot (\vec{B} \times \vec{C}) &= \sum_m A_m \hat{e}_m \cdot \sum_{ijk} \varepsilon_{ijk} B_j C_k \hat{e}_i \\
+&= \sum_{m,i,j,k} \varepsilon_{ijk} A_m B_j C_k (\hat{e}_m \cdot \hat{e}_i) \\
 &= \sum_{ijk} \varepsilon_{ijk} A_i B_j C_k
 \end{aligned}
 $$
@@ -289,19 +271,18 @@ $$
 
 $$
 \begin{aligned}
-\vec{A} \times (\vec{B} \times \vec{C}) &= A_n \hat{e}_n \times \sum_{ijk} \varepsilon_{ijk} B_j C_k \hat{e}_i \\
-&= \sum_{ijk} \varepsilon_{ijk} B_j C_k A_n (\hat{e}_n \times \hat{e}_i) \\
-&= \sum_{ijk} \varepsilon_{ijk} B_j C_k A_n \sum_{sni} \varepsilon_{sni} \hat{e}_s \\
-&= \sum_{sni} \sum_{jki} \varepsilon_{sni} \varepsilon_{jki} B_j C_k A_n \hat{e}_s \\
-&= (\delta_{sj} \delta_{nk} - \delta_{sk} \delta_{nj}) B_j C_k A_n \hat{e}_s \\
-&= \delta_{sj} \delta_{nk} B_j C_k A_n \hat{e}_s - \delta_{sk} \delta_{nj} B_j C_k A_n \hat{e}_s \\
-&= B_j \hat{e}_j (A_k C_k) - C_k \hat{e}_k (A_j B_j) \\
+\vec{A} \times (\vec{B} \times \vec{C}) &= \sum_n A_n \hat{e}_n \times \sum_{ijk} \varepsilon_{ijk} B_j C_k \hat{e}_i \\
+&= \sum_{n,i,j,k} \varepsilon_{ijk} A_n B_j C_k (\hat{e}_n \times \hat{e}_i) \\
+&= \sum_{n,i,j,k} \varepsilon_{ijk} A_n B_j C_k \sum_s \varepsilon_{sni} \hat{e}_s \\
+&= \sum_{s,n,j,k} \left( \sum_i \varepsilon_{sni} \varepsilon_{jki} \right) A_n B_j C_k \hat{e}_s \\
+&= \sum_{s,n,j,k} (\delta_{sj} \delta_{nk} - \delta_{sk} \delta_{nj}) A_n B_j C_k \hat{e}_s \\
+&= \sum_j B_j \hat{e}_j \sum_k A_k C_k - \sum_k C_k \hat{e}_k \sum_j A_j B_j \\
 &= \vec{B}(\vec{A} \cdot \vec{C}) - \vec{C}(\vec{A} \cdot \vec{B})
 \end{aligned}
 $$
 
-donde se usó $\varepsilon_{ijk} = \varepsilon_{jki}$ y la contracción
-$\varepsilon_{sni}\varepsilon_{jki} = \delta_{sj}\delta_{nk} -
+donde se usó $\varepsilon_{ijk} = \varepsilon_{jki}$ y la contracción $\sum_i
+\varepsilon_{sni}\varepsilon_{jki} = \delta_{sj}\delta_{nk} -
 \delta_{sk}\delta_{nj}$.
 
 ## Derivada direccional
@@ -336,11 +317,12 @@ $$
 **Ejemplo.** La temperatura de cierta región está dada por la función
 
 $$
-f(x,y,z) = K\left( x^2 + \frac{y^2}{2} + z^2 \right) \; {}^\circ\mathrm{C}, \qquad K = \mathrm{cte}
+f(x,y,z) = K\left( x^2 + \frac{y^2}{2} + z^2 \right), \qquad K = \mathrm{cte}
 $$
 
-Encontrar la razón de cambio de la temperatura en el punto $(1,1,1)$ a lo largo
-de la dirección $(3/5, 0, 4/5)$.
+donde $f$ se mide en $^\circ\mathrm{C}$, las coordenadas en metros y $K$ en
+$^\circ\mathrm{C}/\mathrm{m}^2$. Encontrar la razón de cambio de la temperatura
+en el punto $(1,1,1)$ a lo largo de la dirección $(3/5, 0, 4/5)$.
 
 **Solución.** Calculamos $\nabla f = K(2x, y, 2z)$:
 
@@ -372,38 +354,42 @@ dirección es aquella en que se obtiene la máxima derivada direccional.
 
 ## Campo irrotacional
 
-Para que un campo $\vec{F}$ sea irrotacional en una región simplemente conexa
-debe cumplir:
+En una región simplemente conexa, las siguientes condiciones sobre un campo
+$\vec{F}$ son equivalentes, y un campo que las cumple se llama irrotacional:
 
 - $\nabla \times \vec{F} = \vec{0}$.
-- Si $\nabla \times \vec{F} = \vec{0}$, entonces $\vec{F}$ proviene del
-  gradiente de un campo escalar:
+- $\vec{F}$ proviene del gradiente de un campo escalar:
 
   $$
-  \vec{F} = \nabla \varphi
+  \vec{F} = -\nabla \varphi
   $$
 
-- $\displaystyle \oint_C \vec{F} \cdot d\vec{l} = 0$.
+- $\displaystyle \oint_C \vec{F} \cdot d\vec{l} = 0$ para toda curva cerrada
+  $C$.
+
+Sin la hipótesis de que la región sea simplemente conexa, la primera condición
+no implica las otras dos.
 
 ## Campo solenoidal
 
-El campo solenoidal $\vec{F}$ debe cumplir:
+En una región sin huecos, las siguientes condiciones sobre un campo $\vec{F}$
+son equivalentes, y un campo que las cumple se llama solenoidal:
 
 - $\nabla \cdot \vec{F} = 0$.
-- Si $\nabla \cdot \vec{F} = 0$, entonces $\vec{F}$ proviene del rotacional de
-  un campo vectorial:
+- $\vec{F}$ proviene del rotacional de un campo vectorial:
 
   $$
   \vec{F} = \nabla \times \vec{A}
   $$
 
-- $\displaystyle \oiint_C \vec{F} \cdot d\vec{s} = 0$.
+- $\displaystyle \oint_S \vec{F} \cdot d\vec{s} = 0$ para toda superficie
+  cerrada $S$.
 
 ## Teorema de Helmholtz
 
 Si la divergencia $\nabla \cdot \vec{F}$ y el rotacional $\nabla \times \vec{F}$
-de una función vectorial $\vec{F}(\vec{r})$ están especificados, si ambos
-tienden a cero más rápido que $1/r^2$ a medida que $r \rightarrow \infty$, y si
+de una función vectorial $\vec{F}(\vec{r})$ están dados, si ambos tienden a cero
+más rápido que $1/r^2$ a medida que $r \rightarrow \infty$, y si
 $\vec{F}(\vec{r})$ tiende a cero a medida que $r \rightarrow \infty$, entonces
 $\vec{F}$ está dado por
 
@@ -426,4 +412,4 @@ el punto fuente.
 
 Este teorema también se puede expresar así: cualquier campo vectorial que tiende
 más deprisa a cero que $1/r$ cuando $r \rightarrow \infty$ está determinado si
-su divergencia y su rotacional están especificados en todos los puntos.
+su divergencia y su rotacional están dados en todos los puntos.

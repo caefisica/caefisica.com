@@ -1,11 +1,11 @@
 ---
 title: "Radiación de cuerpo negro"
 description:
-  "Las leyes de Wien y de Stefan-Boltzmann, la distribución de Planck, el efecto
-  fotoeléctrico y el efecto Compton."
+  "Las leyes de Wien y de Stefan-Boltzmann, la distribución de Planck y el
+  límite de Rayleigh-Jeans."
 lead:
-  "Las leyes de Wien y de Stefan-Boltzmann, la distribución de Planck, el efecto
-  fotoeléctrico y el efecto Compton."
+  "Las leyes de Wien y de Stefan-Boltzmann, la distribución de Planck y el
+  límite de Rayleigh-Jeans."
 date: 2023-05-06T00:00:00
 draft: false
 weight: 20
@@ -48,7 +48,7 @@ La densidad de energía en el rango de $\lambda$ a $\lambda + d\lambda$ está da
 por la distribución de Planck:
 
 $$
-dE = \rho\, d\lambda, \qquad
+du = \rho\, d\lambda, \qquad
 \rho(\lambda, T) = \frac{8\pi hc}{\lambda^5}\left(\frac{1}{e^{hc/\lambda kT} - 1}\right)
 $$
 
@@ -70,6 +70,17 @@ e^{hc/\lambda kT} - 1 = \left[1 + \frac{hc}{\lambda kT} + \cdots\right] - 1
 \approx \frac{hc}{\lambda kT}
 $$
 
+Entonces:
+
+$$
+\rho \rightarrow \frac{8\pi kT}{\lambda^4}
+$$
+
+Esta es la ley de Rayleigh-Jeans, el resultado de la física clásica. Describe
+bien las longitudes de onda largas, pero crece sin límite cuando $\lambda
+\rightarrow 0$ y daría una energía total infinita: la _catástrofe ultravioleta_.
+La distribución de Planck la evita con $\rho \rightarrow 0$.
+
 ### Ejemplo: curva de Planck de una estrella
 
 Representar la curva de Planck para una estrella de tipo espectral B, con una
@@ -88,10 +99,15 @@ c_2 &= \frac{hc}{k_B} = 1{,}4388 \times 10^{8}\ \text{Å K}
 \end{aligned}
 $$
 
+Aquí $B_\lambda$ es la intensidad específica, en $\text{erg}\ \text{s}^{-1}\
+\text{Å}^{-3}\ \text{sr}^{-1}$, y se relaciona con la distribución de Planck por
+$B_\lambda = c\rho/4\pi$.
+
 | $\lambda$ (Å) | $B_\lambda(14\,000\ \text{K}) \times 10^{9}$ |
 | ------------- | -------------------------------------------- |
 | 1000          | 4,088                                        |
 | 2000          | 21,96                                        |
+| 2070 (máximo) | 22,02                                        |
 | 3000          | 16,46                                        |
 | 4000          | 9,668                                        |
 
@@ -104,10 +120,11 @@ $$
 
 ### Energía total radiada
 
-Integramos la distribución de Planck sobre todas las longitudes de onda:
+Integramos la distribución de Planck sobre todas las longitudes de onda para
+obtener la densidad de energía $u$:
 
 $$
-E = \int_0^\infty \rho\, d\lambda
+u = \int_0^\infty \rho\, d\lambda
 = 8\pi hc \int_0^\infty \frac{d\lambda}{\lambda^5\left(e^{hc/\lambda kT} - 1\right)}
 $$
 
@@ -115,7 +132,7 @@ Con el cambio de variable $x = hc/\lambda kT$, se tiene $d\lambda =
 -\dfrac{hc}{kT}\dfrac{dx}{x^2}$ y:
 
 $$
-E = \frac{8\pi (kT)^4}{(hc)^3} \int_0^\infty \frac{x^3\, dx}{e^x - 1}
+u = \frac{8\pi (kT)^4}{(hc)^3} \int_0^\infty \frac{x^3\, dx}{e^x - 1}
 = \frac{8\pi^5 k^4}{15\, h^3 c^3}\, T^4 \equiv aT^4
 $$
 
@@ -146,149 +163,6 @@ Esta ecuación se resuelve numéricamente por aproximaciones sucesivas. Su raíz
 $x \approx 4{,}965$, de donde $\lambda_{\text{máx}} T = hc/(4{,}965\, k) \approx
 2{,}898 \times 10^{-3}\ \text{m K}$, la ley de Wien.
 
-## Efecto fotoeléctrico
-
-Lo propuso A. Einstein en 1905. Un haz monocromático de pulsación $\omega$ que
-incide sobre la superficie de un metal puede arrancar electrones. Si
-$\hbar\omega$ es menor que un límite $W$, llamado _trabajo de extracción_, que
-depende del metal, no hay emisión en un amplio intervalo de intensidades del
-haz. Si $\hbar\omega > W$, los electrones salen con una energía cinética $T$ tal
-que:
-
-$$
-\hbar\omega = W + T
-$$
-
-El efecto fotoeléctrico confirma de forma directa la hipótesis de Planck, porque
-depende solo del mecanismo de intercambio de energía entre la radiación y los
-electrones, sin que intervengan otros efectos físicos. Con $W_0 = h\nu_0$:
-
-$$
-\begin{aligned}
-E &= T_{\text{máx}} + W_0 \\
-h\nu &= T_{\text{máx}} + h\nu_0 \\
-T_{\text{máx}} &= h\nu - h\nu_0
-\end{aligned}
-$$
-
-Además, $T_{\text{máx}} = eV$, donde $e$ es la carga del electrón y $V$ es el
-potencial de frenado. Entonces:
-
-$$
-V = \frac{h(\nu - \nu_0)}{e}
-$$
-
-### Ejemplo 1
-
-Un potencial retardador de $5\ \text{V}$ detiene a los fotoelectrones emitidos
-por el cesio. ¿Cuál es la longitud de onda de los fotones incidentes? Use $W =
-1{,}9\ \text{eV}$ para el cesio.
-
-$$
-\begin{aligned}
-h\nu &= T_{\text{máx}} + W_0 \\
-W_0 &= 1{,}9\ \text{eV} = 1{,}9 \times 1{,}6 \times 10^{-19}\ \text{J}
-= 3{,}04 \times 10^{-19}\ \text{J}
-\end{aligned}
-$$
-
-Como $\nu = c/\lambda$ y $T_{\text{máx}} = eV$:
-
-$$
-\lambda = \frac{hc}{eV + W_0} \approx 1800\ \text{Å}
-$$
-
-donde $e = 1{,}6 \times 10^{-19}\ \text{C}$.
-
-### Ejemplo 2
-
-El umbral fotoeléctrico del sodio es $5420\ \text{Å}$. Calcular la velocidad
-máxima de los fotoelectrones si se ilumina con $\lambda = 4000\ \text{Å}$.
-
-$$
-\begin{aligned}
-T_{\text{máx}} &= h\nu - W_0 \\
-\frac{1}{2}mv_{\text{máx}}^2 &= \frac{hc}{\lambda} - W_0 \\
-v^2 &= \frac{2}{m}\left(\frac{hc}{\lambda} - W_0\right)
-\end{aligned}
-$$
-
-El trabajo es $W_0 = h\nu_0 = hc/\lambda_0$, así que:
-
-$$
-v^2 = \frac{2hc}{m}\left(\frac{1}{\lambda} - \frac{1}{\lambda_0}\right)
-\quad\Longrightarrow\quad
-v \approx 5{,}35 \times 10^5\ \text{m/s}
-$$
-
-## Efecto Compton
-
-El efecto fotoeléctrico y la radiación del cuerpo negro solo muestran que la
-energía se intercambia en cuantos de valor $\hbar\omega$. La naturaleza
-corpuscular de la radiación se ve con más claridad en la difusión de los rayos X
-por los electrones: el _efecto Compton_ (1923).
-
-Un fotón de energía $E$ choca con un electrón en reposo y sale dispersado con
-energía $E'$, a un ángulo $\theta$. Por conservación del momento:
-
-$$
-\mathbf{p} + \mathbf{p}_e = \mathbf{p}' + \mathbf{p}'_e
-$$
-
-y por conservación de la energía relativista:
-
-$$
-E + E_e = E' + E'_e
-$$
-
-con $E^2 = E_0^2 + (pc)^2$. Como el electrón parte del reposo, $\mathbf{p}'_e =
-\mathbf{p} - \mathbf{p}'$ y:
-
-$$
-{p'_e}^2 = p^2 + {p'}^2 - 2pp'\cos\theta
-$$
-
-Con $E = pc$ para el fotón:
-
-$$
-\boxed{{p'_e}^2 = \frac{E^2}{c^2} + \frac{{E'}^2}{c^2} - \frac{2EE'}{c^2}\cos\theta}
-$$
-
-Por conservación de la energía:
-
-$$
-\underbrace{E'}_{\text{fotón dispersado}} + \underbrace{E'_e}_{\text{electrón}} = \underbrace{E}_{\text{fotón incidente}} + \underbrace{m_0c^2}_{\text{electrón en reposo}}
-$$
-
-Reemplazando $E'_e = \sqrt{m_0^2c^4 + {p'_e}^2c^2}$:
-
-$$
-E' + \sqrt{m_0^2c^4 + {p'_e}^2c^2} = E + m_0c^2
-$$
-
-Despejando, el cuadrado del momento del electrón dispersado es:
-
-$$
-\boxed{{p'_e}^2 = \frac{E^2}{c^2} + \frac{{E'}^2}{c^2} + 2m_0(E - E') - \frac{2EE'}{c^2}}
-$$
-
-Comparando ambos resultados:
-
-$$
-E - E' = \frac{EE'}{m_0c^2}(1 - \cos\theta)
-\quad\Longrightarrow\quad
-\frac{1}{E'} - \frac{1}{E} = \frac{1}{m_0c^2}(1 - \cos\theta)
-$$
-
-Con $E = h\nu_0 = hc/\lambda_0$ y $E' = h\nu' = hc/\lambda$, se obtiene la
-relación del efecto Compton:
-
-$$
-\lambda - \lambda_0 = \frac{h}{m_0c}(1 - \cos\theta)
-$$
-
-Para $\theta = \pi/2$:
-
-$$
-\Delta\lambda = \lambda - \lambda_0 = \frac{h}{m_0c} = \lambda_{\text{Compton}}
-$$
+La ley de Planck también se obtiene desde la física estadística, tratando la
+radiación como un gas de fotones. Esa deducción está en [Fotones y
+fonones]({{< relref "/apuntes/física-estadística/11-fotones-y-fonones" >}}).

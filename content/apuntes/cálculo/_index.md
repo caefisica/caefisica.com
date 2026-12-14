@@ -1,6 +1,8 @@
 ---
 title: "Cálculo"
-description: "Apuntes de cálculo integral y cálculo vectorial."
+description:
+  "Integrales de una variable, curvas en el espacio y funciones de varias
+  variables."
 cascade:
   - params:
       math: true

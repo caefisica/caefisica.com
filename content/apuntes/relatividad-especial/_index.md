@@ -1,6 +1,8 @@
 ---
 title: "Relatividad Especial"
-description: "Las transformaciones de Galileo y los postulados de Einstein."
+description:
+  "Los axiomas de Newton, las transformaciones de Galileo y los postulados de
+  Einstein."
 cascade:
   - params:
       math: true
@@ -15,5 +17,5 @@ date: 2023-05-06T00:00:00+00:00
 lastmod: 2023-08-13T00:00:00+00:00
 draft: false
 images: []
-weight: 60
+weight: 40
 ---

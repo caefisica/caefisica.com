@@ -24,15 +24,40 @@ $\mathcal{T}$ una colección de subconjuntos de $X$ que satisface las siguientes
 propiedades:
 
 - $\varnothing$ y $X$ están en $\mathcal{T}$.
-- Para una subcolección $\{u_i \in X \mid i \in I\}$, $\bigcup_i u_i \in
-  \mathcal{T}$.
-- Si $u_1, u_2 \in X$, entonces $u_1 \cap u_2 \in \mathcal{T}$.
+- Para toda subcolección $\{u_i \in \mathcal{T} \mid i \in I\}$, $\bigcup_i u_i
+  \in \mathcal{T}$.
+- Si $u_1, u_2 \in \mathcal{T}$, entonces $u_1 \cap u_2 \in \mathcal{T}$ (y, por
+  inducción, toda intersección finita de abiertos está en $\mathcal{T}$).
 
 Entonces $\mathcal{T}$ es llamada una **topología** y $(X, \mathcal{T})$ un
 **espacio topológico**.
 
 **Nota.** Usualmente denotamos $X$ como el espacio topológico por brevedad. Un
 elemento de $\mathcal{T}$ es llamado un conjunto abierto.
+
+**Recordatorio.** Una función mapea elementos de su dominio a elementos de su
+codominio. Dada una función $f : X \to Y$:
+
+- La función es **inyectiva** (uno a uno) si cada elemento del codominio se
+  asigna como máximo a un elemento del dominio, o equivalentemente, si elementos
+  distintos del dominio se asignan a elementos distintos del codominio:
+  $\forall\, x, x' \in X,\ f(x) = f(x') \Rightarrow x = x'$.
+
+  {{< svg src="inyectiva.typ" alt="Diagrama de una función inyectiva: cada elemento del codominio Y recibe a lo sumo una flecha desde el dominio X." caption="Función inyectiva: a cada elemento de $Y$ llega como máximo una flecha." >}}
+
+- La función es **sobreyectiva**, o sobre, si cada elemento del codominio está
+  mapeado por al menos un elemento del dominio. Es decir, la imagen y el
+  codominio de la función son iguales: $\forall\, y \in Y,\ \exists\, x \in X
+  \text{ tal que } y = f(x)$.
+
+  {{< svg src="sobreyectiva.typ" alt="Diagrama de una función sobreyectiva: cada elemento del codominio Y recibe al menos una flecha desde el dominio X." caption="Función sobreyectiva: a cada elemento de $Y$ llega al menos una flecha." >}}
+
+- La función es **biyectiva** (uno a uno y sobre) si cada elemento del codominio
+  está mapeado por exactamente un elemento del dominio. Es decir, la función es
+  tanto inyectiva como sobreyectiva: $\forall\, y \in Y,\ \exists!\, x \in X
+  \text{ tal que } y = f(x)$.
+
+  {{< svg src="biyectiva.typ" alt="Diagrama de una función biyectiva: cada elemento del codominio Y recibe exactamente una flecha desde el dominio X." caption="Función biyectiva: a cada elemento de $Y$ llega exactamente una flecha." >}}
 
 Sean $(X, \mathcal{T})$ y $(X', \mathcal{T}')$ dos espacios topológicos. Un mapa
 $f : X \to X'$ es llamado **continuo** si y solo si $f^{-1}(V) \in \mathcal{T}$
@@ -62,8 +87,8 @@ espacio euclidiano $\mathbb{R}^n$.
 
 **Definición (espacio conexo).** Un espacio topológico $X$ es **conexo** si no
 puede escribirse como $X = X_1 \cup X_2$, donde $X_1$ y $X_2$ son subconjuntos
-abiertos y $X_1 \cap X_2 = \varnothing$. De lo contrario $X$ es llamado
-disconexo.
+abiertos no vacíos y $X_1 \cap X_2 = \varnothing$. De lo contrario $X$ es
+llamado disconexo.
 
 **Definición (espacio arco-conexo).** Un espacio topológico es **arco-conexo**
 (_path-connected_) si para cada par de puntos $x$ y $x'$ en $X$ hay un camino en
@@ -88,35 +113,12 @@ En términos generales, dos puntos se pueden "separar" en un espacio de
 Hausdorff. Puede sonar obvio, pero existen espacios topológicos que no pueden
 separar dos puntos.
 
-**Recordatorio.** Una función mapea elementos de su dominio a elementos de su
-codominio. Dada una función $f : X \to Y$:
-
-- La función es **inyectiva** (uno a uno) si cada elemento del codominio se
-  asigna como máximo a un elemento del dominio, o equivalentemente, si elementos
-  distintos del dominio se asignan a elementos distintos del codominio:
-  $\forall\, x, x' \in X,\ f(x) = f(x') \Rightarrow x = x'$.
-
-  {{< img src="inyectiva.png" alt="Diagrama de una función inyectiva: cada elemento del codominio Y recibe a lo sumo una flecha desde el dominio X." caption="" class="mx-auto block w-1/3" >}}
-
-- La función es **sobreyectiva**, o sobre, si cada elemento del codominio está
-  mapeado por al menos un elemento del dominio. Es decir, la imagen y el
-  codominio de la función son iguales: $\forall\, y \in Y,\ \exists\, x \in X
-  \text{ tal que } y = f(x)$.
-
-  {{< img src="sobreyectiva.png" alt="Diagrama de una función sobreyectiva: cada elemento del codominio recibe al menos una flecha desde el dominio." caption="" class="mx-auto block w-1/3" >}}
-
-- La función es **biyectiva** (uno a uno y sobre) si cada elemento del codominio
-  está mapeado por exactamente un elemento del dominio. Es decir, la función es
-  tanto inyectiva como sobreyectiva: $\forall\, y \in Y,\ \exists!\, x \in X
-  \text{ tal que } y = f(x)$.
-
-  {{< img src="biyectiva.png" alt="Diagrama de una función biyectiva: cada elemento del codominio recibe exactamente una flecha desde el dominio." caption="" class="mx-auto block w-1/3" >}}
-
 ## Variedades diferenciables
 
 **Definición (variedad diferenciable).** Sea $\mathcal{M}$ un espacio de
-Hausdorff. $\mathcal{M}$ es llamada una variedad suave (diferenciable)
-$n$-dimensional si cumple:
+Hausdorff con base numerable (segundo numerable: su topología tiene una base
+formada por una cantidad numerable de abiertos). $\mathcal{M}$ es llamada una
+variedad suave (diferenciable) $n$-dimensional si cumple:
 
 - $\mathcal{M} = \bigcup_\alpha u_\alpha$ es un recubrimiento abierto.
 - Hay un mapa continuo e invertible $\phi_\alpha : u_\alpha \to
@@ -126,7 +128,7 @@ $n$-dimensional si cumple:
   $\mathbb{R}^n$ y las funciones de
   transición $$\phi_\alpha \circ \phi_\beta^{-1} : \phi_\beta(u_\alpha \cap u_\beta) \to \phi_\alpha(u_\alpha \cap u_\beta)$$
   son suaves.
-{{< img src="atlas.png" alt="Dos cartas coordenadas que recubren una variedad: las regiones u_alfa y u_beta se mapean a abiertos de R n, y en su intersección actúan las funciones de transición." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="atlas.typ" alt="Dos cartas coordenadas que recubren una variedad: los abiertos u_alfa y u_beta se mapean a abiertos de R n, y en su intersección actúa la función de transición." caption="Dos cartas de un atlas y la función de transición sobre la intersección de sus dominios." >}}
 
 $(u_\alpha, \phi_\alpha)$ es llamada una **carta de coordenadas** y
 $\{(u_\alpha, \phi_\alpha)\}_\alpha$ un **atlas**. Podemos escribir
@@ -162,7 +164,7 @@ $$\phi^+ \circ (\phi^-)^{-1}(x) = \frac{x}{\|x\|^2},\quad \phi^- \circ (\phi^+)^
 
 De hecho, la esfera $n$-dimensional es una variedad compacta.
 
-{{< img src="proyeccion-estereografica.png" alt="Proyección estereográfica de una esfera sobre un plano: rectas desde el polo norte llevan puntos de la esfera al plano." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="proyeccion-estereografica.typ" alt="Proyección estereográfica de una esfera sobre un plano: la recta desde el polo norte N que pasa por un punto x de la esfera corta al plano en phi menos de x." caption="Proyección estereográfica de la esfera sobre el plano ecuatorial desde el polo norte." >}}
 
 **Definición (subvariedad).** Sea $\mathcal{M}$ una variedad $n$-dimensional. Un
 subconjunto $\mathcal{M}' \subset \mathcal{M}$ es llamado **subvariedad** si
@@ -187,10 +189,15 @@ mapa
 
 $$\psi_\beta \circ f \circ \phi_\alpha^{-1} : \phi_\alpha\bigl(u_\alpha \cap f^{-1}(V_\beta)\bigr) \to \psi_\beta(V_\beta)$$
 
-es suave. Si $f$ tiene una inversa suave (en el caso $m = n$), es llamado un
-**difeomorfismo**.
+es suave.
 
-{{< img src="funcion-suave.png" alt="Un mapa f entre dos variedades M y N llevado a coordenadas: la composición psi f phi inversa conecta los abiertos de R m y R n." caption="" class="mx-auto block w-2/3" >}}
+Un mapa $f : \mathcal{M} \to \mathcal{N}$ es un **difeomorfismo** si $f$ es
+suave, biyectivo y su mapa inverso $f^{-1}$ también es suave (esto exige $m =
+n$). Además, $f$ es un **difeomorfismo local** en $p \in \mathcal{M}$ si existe
+una vecindad $U$ de $p$ y una vecindad $V$ de $f(p)$ tales que $f : U \to V$ es
+un difeomorfismo.
+
+{{< svg src="funcion-suave.typ" alt="Un mapa f entre dos variedades M y N llevado a coordenadas: la composición psi f phi inversa conecta los abiertos de R m y R n." caption="Lectura en coordenadas de un mapa $f$ entre variedades." >}}
 
 Equivalentemente, $f$ es suave en $p$ si $\psi \circ f \circ \phi^{-1}$ es suave
 en $\phi(p)$ para cualquier par de cartas $(u, \phi)$ y $(V, \psi)$.
@@ -228,7 +235,7 @@ $$\gamma_1(0) = p = \gamma_2(0),\quad \frac{d}{dt}\phi(\gamma_1(t))\Big|_{t=0} =
 
 donde $(u, \phi)$ es una carta alrededor de $p$.
 
-{{< img src="espacio-tangente.png" alt="Dos curvas sobre una variedad que pasan por el punto p y tienen la misma velocidad en coordenadas: definen el mismo vector tangente." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="espacio-tangente.typ" alt="Dos curvas sobre una variedad que pasan por el punto p y tienen la misma velocidad en coordenadas: definen el mismo vector tangente en el plano tangente." caption="Dos curvas con la misma velocidad en $p$ definen el mismo vector tangente." >}}
 
 Podemos escribir dos curvas tangentes como $\gamma_1 \sim \gamma_2$, las cuales
 forman una clase de equivalencia. Para toda $f \in
@@ -281,21 +288,12 @@ $\mathcal{P}$ variedades, y sean $f : \mathcal{M} \to \mathcal{N}$ y $g :
 
 $$\mathrm{d}(g \circ f) = \mathrm{d}g_{f(q)} \circ \mathrm{d}f_q : T_q\mathcal{M} \to T_{(g \circ f)(q)}\mathcal{P}.$$
 
-**Definición (difeomorfismo).** Sean $\mathcal{M}$, $\mathcal{N}$ dos variedades
-suaves:
-
-- Un mapa $f : \mathcal{M} \to \mathcal{N}$ es un **difeomorfismo** si $f$ es
-  suave, biyectivo y su mapa inverso $f^{-1}$ también es suave.
-- $f$ es un **difeomorfismo local** en $p \in \mathcal{M}$ si existe una
-  vecindad $U$ de $p$ y una vecindad $V$ de $f(p)$ tales que $f : U \to V$ es un
-  difeomorfismo.
-
 **Definición (rango).** Sea $f : \mathcal{M} \to \mathcal{N}$ un mapa suave. El
 **rango** de $f$ en el punto $p$ es el rango del mapa tangente $\mathrm{d}f_p :
 T_p\mathcal{M} \to T_{f(p)}\mathcal{N}$.
 
-**Definición (inmersión, sumersión, embedding y subvariedad).** Sea $f :
-\mathcal{M} \to \mathcal{N}$ un mapa suave y $\mathrm{d}f_p : T_p\mathcal{M} \to
+**Definición (inmersión, sumersión y encaje).** Sea $f : \mathcal{M} \to
+\mathcal{N}$ un mapa suave y $\mathrm{d}f_p : T_p\mathcal{M} \to
 T_{f(p)}\mathcal{N}$ su mapa tangente:
 
 - $f$ es una **inmersión** si $\mathrm{d}f_p$ es inyectivo
@@ -304,11 +302,12 @@ T_{f(p)}\mathcal{N}$ su mapa tangente:
 - $f$ es una **sumersión** si $\mathrm{d}f_p$ es sobreyectivo
   ($\operatorname{rank}(\mathrm{d}f_p) = \dim \mathcal{N}$) para todo $p \in
   \mathcal{M}$.
-- $f$ es un **embedding** si $f$ es una inmersión y $f : \mathcal{M} \to
+- $f$ es un **encaje** si $f$ es una inmersión y $f : \mathcal{M} \to
   f(\mathcal{M})$ es un homeomorfismo.
-- Si $\mathcal{M} \subset \mathcal{N}$ y el mapa de inclusión $i : \mathcal{M}
-  \to \mathcal{N}$ es un embedding, entonces $\mathcal{M}$ es una subvariedad de
-  $\mathcal{N}$.
+
+Si $\mathcal{M} \subset \mathcal{N}$ y el mapa de inclusión $i : \mathcal{M} \to
+\mathcal{N}$ es un encaje, entonces $\mathcal{M}$ es una subvariedad de
+$\mathcal{N}$, en el sentido de la definición de subvariedad dada arriba.
 
 **Nota.**
 
@@ -357,7 +356,7 @@ y es suave.
 Un mapa suave $X : \mathcal{M} \to T\mathcal{M}$ es llamado una **sección** de
 $\pi : T\mathcal{M} \to \mathcal{M}$ si $\pi \circ X = \mathrm{id}_\mathcal{M}$:
 
-{{< img src="seccion-campo-vectorial.png" alt="Diagrama conmutativo de una sección: el campo X lleva cada punto de la variedad a su espacio tangente y la proyección lo devuelve al punto." caption="" class="mx-auto block w-1/3" >}}
+{{< svg src="seccion-campo-vectorial.typ" alt="Diagrama de una sección: el campo X lleva cada punto de la variedad a su espacio tangente y la proyección pi lo devuelve al punto." caption="Un campo vectorial $X$ es una sección de la proyección $\pi$." >}}
 
 Como es una asignación suave $X : p \mapsto X(p)$, es llamado un **campo
 vectorial**.
@@ -376,7 +375,7 @@ Escribimos el conjunto de campos vectoriales como $\mathfrak{X}(\mathcal{M}) =
   \in \mathbb{R}$.
 - $X(fg) = gX(f) + fX(g)$.
 
-{{< img src="campos-vectoriales-esfera.png" alt="Campos vectoriales dibujados sobre esferas: flechas tangentes en cada punto ilustrando el fibrado tangente." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="campos-vectoriales-esfera.typ" alt="Cuatro esferas con campos vectoriales de rotación: un campo general X y los campos X1, X2 y X3 asociados a los ejes, cada uno con su matriz." caption="Campos vectoriales de rotación sobre la esfera y sus matrices." >}}
 
 Sean $X, Y \in \Gamma(T\mathcal{M})$ y $f \in \mathcal{C}^\infty(\mathcal{M})$.
 Entonces $X + Y$ y $fX$ están en $\Gamma(T\mathcal{M})$; por lo tanto
@@ -388,7 +387,7 @@ vectorial:
 $$\begin{aligned} XY(fg) &= X(Y(fg)) = X(fY(g) + gY(f)) \\ &= X(f)Y(g) + fXY(g) + X(g)Y(f) + gXY(f). \end{aligned}$$
 
 Sin embargo, $XY - YX$ sí es un campo vectorial, denotado $[X, Y]$ y llamado el
-**bracket de Lie**. De hecho, $\Gamma(T\mathcal{M})$ con el bracket de Lie
+**corchete de Lie**. De hecho, $\Gamma(T\mathcal{M})$ con el corchete de Lie
 satisface:
 
 - $[\cdot, \cdot]$ es bilineal.
@@ -463,7 +462,12 @@ $T_p^{\ast}\mathcal{M}$, tal que
 $$\mathrm{d}x^j\big|_p\left(\frac{\partial}{\partial x^i}\Big|_p\right) = \delta_i^j.$$
 
 Por lo tanto, en esta base, $\mathrm{d}f_p = \sum_{i=1}^n \frac{\partial
-f(p)}{\partial x^i}\, \mathrm{d}x^i\big|_p$.
+f(p)}{\partial x^i}\, \mathrm{d}x^i\big|_p$. A los elementos del espacio dual,
+mapas lineales de un espacio vectorial a $\mathbb{R}$, los llamamos
+**covectores**. En particular, $\mathrm{d}x^\mu$ es la base dual de la base
+coordenada $\partial_\mu$. En una base general $e_{(\nu)}$, la base dual
+satisface $e^{(\mu)}(e_{(\nu)}) = \delta_\nu^\mu$, y todo covector se escribe
+$\omega = \omega_\mu e^{(\mu)}$, de modo que $\omega(V) = \omega_\mu V^\mu$.
 
 Al igual que el fibrado tangente, podemos considerar la colección de espacios
 cotangentes:
@@ -484,10 +488,10 @@ coordenadas locales una 1-forma se escribe $\omega_p = \sum_{i=1}^n \beta_i\,
 $\mathrm{d}f \in \Omega^1(\mathcal{M})$, que emparejamos con todo $X \in
 \mathfrak{X}(\mathcal{M})$: $\mathrm{d}f(X) = X(f) \in \mathbb{R}$.
 
-### Push-forward y pull-back
+### Pushforward y pullback
 
 Sea $f : \mathcal{M} \to \mathcal{N}$ un mapa suave entre las variedades
-$\mathcal{M}$ y $\mathcal{N}$. $f$ induce un **push-forward** de vectores
+$\mathcal{M}$ y $\mathcal{N}$. $f$ induce un **pushforward** de vectores
 tangentes:
 
 $$f_* : T_p\mathcal{M} \to T_{f(p)}\mathcal{N},$$
@@ -496,9 +500,9 @@ definido por $f_*(X_p)(g) = X_p(g \circ f)$ para $g \in
 \mathcal{C}^\infty(\mathcal{N})$. $f_*$ es denotado $\mathrm{d}f_p$ en la
 literatura.
 
-{{< img src="push-forward.png" alt="El push-forward lleva el vector tangente a una curva en M al vector tangente de la curva imagen bajo f en N." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="push-forward.typ" alt="El pushforward de f lleva un vector tangente X_p en el plano tangente de M en p a un vector tangente en el plano tangente de N en f de p." caption="El pushforward lleva un vector tangente en $p$ a un vector tangente en $f(p)$." >}}
 
-Por otra parte, $f$ induce un **pull-back** del espacio cotangente:
+Por otra parte, $f$ induce un **pullback** del espacio cotangente:
 
 $$f^* : T_{f(p)}^*\mathcal{N} \to T_p^*\mathcal{M},$$
 
@@ -519,8 +523,8 @@ $f(p) \in \mathcal{N}$ es un **valor crítico** de $f$.
 \mathbb{R}^{n+1} \mid \|x\| = 1\}$. Entonces el polo norte y el polo sur ($x^n =
 \pm 1$) son puntos críticos de $f$, y un punto genérico es regular.
 
-**Definición (sumersión).** Si $f_*$ es regular para todo $p \in \mathcal{M}$,
-$f$ es llamada una **sumersión**. Para $q \in f(\mathcal{M})$, $f^{-1}(q)$ es
+Una sumersión, definida arriba, es un mapa $f$ para el cual $f_*$ es regular en
+todo $p \in \mathcal{M}$. Para $q \in f(\mathcal{M})$, $f^{-1}(q)$ es entonces
 una subvariedad de codimensión $\dim(\mathcal{N})$ en $\mathcal{M}$.
 
 **Ejemplo.** La proyección $f : \mathcal{M} \times \mathcal{N} \to \mathcal{M}$
@@ -538,7 +542,7 @@ $\left(\frac{\partial}{\partial \tilde{x}^i}\big|_p\right)$. ¿Cómo se relacion
 estas representaciones?
 
 Escribimos los mapas de transición $\psi \circ \phi^{-1}(x) = (\tilde{x}^1(x),
-\dots, \tilde{x}^n(x))$. Mediante el push-forward de $\psi \circ \phi^{-1}$
+\dots, \tilde{x}^n(x))$. Mediante el pushforward de $\psi \circ \phi^{-1}$
 tenemos
 
 $$(\psi \circ \phi^{-1})_* \frac{\partial}{\partial x^i}\Big|_{\phi(p)} = \frac{\partial \tilde{x}^j}{\partial x^i}(\phi(p))\, \frac{\partial}{\partial \tilde{x}^j}\Big|_{\psi(p)}.$$
@@ -566,7 +570,7 @@ sobre $\mathbb{R}$ que satisface
 
 $$\mathrm{d}x^i \wedge \mathrm{d}x^j = -\mathrm{d}x^j \wedge \mathrm{d}x^i,$$
 
-donde $\wedge$ es el **producto wedge**. Esta álgebra es llamada el **álgebra
+donde $\wedge$ es el **producto cuña**. Esta álgebra es llamada el **álgebra
 exterior**. Para una variedad $n$-dimensional tenemos la descomposición en suma
 directa
 
@@ -635,12 +639,12 @@ induce un homomorfismo de álgebras
 
 $$f^* : \Omega^\bullet(\mathcal{N}) \to \Omega^\bullet(\mathcal{M}),$$
 
-el pull-back de formas diferenciales asociado a $f$, definido por
+el pullback de formas diferenciales asociado a $f$, definido por
 
 $$(f^*\omega)(X_1, \dots, X_k) = \omega(f_*X_1, \dots, f_*X_k),$$
 
 para $\omega \in \Omega^k(\mathcal{N})$ y $X_i \in \mathfrak{X}(\mathcal{M})$.
-El pull-back $f^{\ast}$ tiene las siguientes propiedades:
+El pullback $f^{\ast}$ tiene las siguientes propiedades:
 
 - $f^{\ast} : \Omega^k(\mathcal{N}) \to \Omega^k(\mathcal{M})$ es un mapa
   lineal.
@@ -648,22 +652,6 @@ El pull-back $f^{\ast}$ tiene las siguientes propiedades:
 - Si $g : \mathcal{N} \to \mathcal{L}$ es un mapa entre variedades, $(g \circ
   f)^{\ast} = f^{\ast} \circ g^{\ast}$.
 - Conmuta con la derivada exterior: $\mathrm{d}f^{\ast} = f^{\ast}\mathrm{d}$.
-
-**Definición (covector).** Un **covector** es un mapa lineal de un espacio
-vectorial a $\mathbb{R}$: $\omega : \mathbb{V} \to \mathbb{R}$, $\omega(V) \in
-\mathbb{R}$. El covector $\omega$ vive en el espacio vectorial dual
-$\mathbb{V}^{\ast}$.
-
-Sea $f : \mathcal{M} \to \mathbb{R}$ una función suave. Definimos un covector
-$\mathrm{d}f$ por $\mathrm{d}f(V) := V(f)$ para $V \in T_p\mathcal{M}$. Si $V =
-\partial_\mu$ (base coordenada) y $f = x^\mu$ (función coordenada):
-
-$$\mathrm{d}x^\mu(\partial_\nu) := \partial_\nu(x^\mu) = \frac{\partial x^\mu}{\partial x^\nu} = \delta_\nu^\mu.$$
-
-Identificamos $\mathrm{d}x^\mu$ como la base dual de la base coordenada
-$\partial_\mu$. Las bases duales generales satisfacen $e^{(\mu)}(e_{(\nu)}) =
-\delta_\nu^\mu$, y cualquier vector dual se escribe $\omega = \omega_\mu
-e^{(\mu)}$, de modo que $\omega(V) = \omega_\mu V^\mu$.
 
 **Definición (tensor).** Un **tensor** de rango $(m, n)$ es un mapa multilineal
 
@@ -715,7 +703,7 @@ $$d(p, q) = \int_0^1 \mathrm{d}\lambda\, \sqrt{|g(V, V)|},$$
 
 donde $V$ es el vector tangente a la curva, con
 
-$$\begin{aligned} g(V, V) > 0 &\to \text{tipo espacio (spacelike)}, \\ g(V, V) = 0 &\to \text{nulo (null)}, \\ g(V, V) < 0 &\to \text{tipo tiempo (timelike)}. \end{aligned}$$
+$$\begin{aligned} g(V, V) > 0 &\to \text{tipo espacio}, \\ g(V, V) = 0 &\to \text{tipo luz (nulo)}, \\ g(V, V) < 0 &\to \text{tipo tiempo}. \end{aligned}$$
 
 Las partículas masivas viajan en trayectorias tipo tiempo; en este caso el
 tiempo propio satisface $\mathrm{d}\tau^2 = -g_{\mu\nu}\, \mathrm{d}x^\mu
@@ -748,9 +736,9 @@ Para que la derivada exista basta que $\{\phi_{-t*}Y\}$ sea una familia de
 campos vectoriales suaves sobre $\mathcal{M}$; la derivada de Lie es un campo
 vectorial.
 
-**Teorema (bracket de Lie).** Si $X$ e $Y$ son campos vectoriales
+**Teorema (corchete de Lie).** Si $X$ e $Y$ son campos vectoriales
 $\mathcal{C}^\infty$ sobre una variedad $\mathcal{M}$, entonces la derivada de
-Lie $\mathcal{L}_X Y$ coincide con el bracket $[X, Y]$.
+Lie $\mathcal{L}_X Y$ coincide con el corchete $[X, Y]$.
 
 **Definición (derivada de Lie de una forma diferencial).** Para $X$ un campo
 vectorial suave y $\omega$ una $k$-forma suave sobre $\mathcal{M}$, la derivada
@@ -874,22 +862,22 @@ alrededor de $\partial D$:
 
 $$\iint_D \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right) \mathrm{d}x\, \mathrm{d}y = \oint_{\partial D} P\, \mathrm{d}x + Q\, \mathrm{d}y.$$
 
-{{< img src="teorema-green.png" alt="Región plana D con su frontera orientada y campos vectoriales: ilustración del teorema de Green." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="teorema-green.typ" alt="Región plana D con su frontera orientada en sentido antihorario: ilustración del teorema de Green." caption="Región plana $D$ y su frontera $\partial D$ orientada." >}}
 
-**Teorema (fórmula de Stokes).** El flujo del rotacional a través de una
+**Teorema (de Kelvin-Stokes).** El flujo del rotacional a través de una
 superficie $\mathcal{M}$ es igual a la integral del campo vectorial sobre la
 curva cerrada $\partial\mathcal{M}$:
 
 $$\begin{aligned} \iint_{\mathcal{M}} \left(\frac{\partial B}{\partial x} - \frac{\partial A}{\partial y}\right) \mathrm{d}x\, \mathrm{d}y &+ \iint_{\mathcal{M}} \left(\frac{\partial C}{\partial y} - \frac{\partial B}{\partial z}\right) \mathrm{d}y\, \mathrm{d}z \\ &+ \iint_{\mathcal{M}} \left(\frac{\partial A}{\partial z} - \frac{\partial C}{\partial x}\right) \mathrm{d}z\, \mathrm{d}x = \int_{\partial\mathcal{M}} A\, \mathrm{d}x + B\, \mathrm{d}y + C\, \mathrm{d}z. \end{aligned}$$
 
-{{< img src="teorema-stokes.png" alt="Superficie orientada con curva frontera cerrada: ilustración de la fórmula de Stokes." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="teorema-stokes.typ" alt="Superficie orientada con su normal y su curva frontera cerrada orientada: ilustración de la fórmula de Stokes." caption="Superficie $\mathcal{M}$ y su frontera orientada $\partial\mathcal{M}$." >}}
 
 **Teorema (de la divergencia).** La integral del flujo local en el interior de
 una variedad es igual al flujo total hacia afuera a través de la superficie $S$:
 
 $$\iiint_{\mathcal{M}} \left(\frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} + \frac{\partial R}{\partial z}\right) \mathrm{d}x\, \mathrm{d}y\, \mathrm{d}z = \iint_S P\, \mathrm{d}y\, \mathrm{d}z + Q\, \mathrm{d}z\, \mathrm{d}x + R\, \mathrm{d}x\, \mathrm{d}y.$$
 
-{{< img src="teorema-divergencia.png" alt="Volumen con superficie frontera S y campo vectorial saliendo: ilustración del teorema de la divergencia." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="teorema-divergencia.typ" alt="Región M con superficie frontera S y flechas de flujo saliendo a través de ella: ilustración del teorema de la divergencia." caption="Región $\mathcal{M}$ con su superficie frontera $S$ y el flujo saliente." >}}
 
 **Teorema.** Si $\mathcal{M}$ es una variedad compacta y orientada sin borde,
 entonces para cualquier $\omega \in \Omega^{n-1}(\mathcal{M})$:
@@ -905,7 +893,7 @@ $$\int_{\partial\mathcal{M}} \omega = 0.$$
 ## Problemas
 
 1. **Variedades.** En este problema consideraremos varias variedades usando las
-   definiciones vistas en clase.
+   definiciones de este capítulo.
 
    1. Considere $\mathbb{R}^n$ como espacio topológico y construya
       explícitamente un atlas que muestre que es una variedad. _Sugerencia:_ una
@@ -933,18 +921,18 @@ $$\int_{\partial\mathcal{M}} \omega = 0.$$
       - Calcule las componentes del vector tangente a la curva tanto en
         coordenadas cartesianas como en esféricas.
 
-3. **Bracket de Lie.** Considere dos campos $X$ e $Y$ y el conmutador $[X, Y]$,
+3. **Corchete de Lie.** Considere dos campos $X$ e $Y$ y el conmutador $[X, Y]$,
    que actúa sobre funciones $f$ como $[X, Y]f \equiv X(Y(f)) - Y(X(f))$.
 
    1. Muestre que el producto de los dos campos vectoriales $XY$ no es un campo
       vectorial porque no satisface la regla de Leibniz, y que el conmutador
       $[X, Y]$ sí es un campo vectorial.
-   2. Muestre que las componentes del bracket de Lie en una base de coordenadas
+   2. Muestre que las componentes del corchete de Lie en una base de coordenadas
       son $$[X, Y]^\mu = X^\lambda \partial_\lambda Y^\mu - Y^\lambda \partial_\lambda X^\mu,$$
       y que $[Y, X]^\mu = -[X, Y]^\mu$.
    3. Muestre explícitamente que $[X, Y]^\mu$ transforma como un vector bajo
       transformaciones de coordenadas.
-   4. Confirme que el bracket de Lie obedece la identidad de
+   4. Confirme que el corchete de Lie obedece la identidad de
       Jacobi: $$[X, [Y, Z]] + [Y, [Z, X]] + [Z, [X, Y]] = 0.$$
 
 4. **Métrica.** Considere una variedad bidimensional $\mathcal{M}$ con
@@ -963,22 +951,64 @@ $$\int_{\partial\mathcal{M}} \omega = 0.$$
 5. **Pullback y métrica inducida.** Considere una variedad $\mathcal{M}$ con
    métrica $g$ y una segunda variedad $\mathcal{N}$. Si tenemos un mapa
    diferenciable $\varphi : \mathcal{N} \to \mathcal{M}$, podemos usarlo para
-   "jalar" la métrica $g$ hacia $\mathcal{N}$, obteniendo la **métrica
+   trasladar la métrica $g$ hacia $\mathcal{N}$, obteniendo la **métrica
    inducida** $\varphi^{\ast}g$. Con $g$ en coordenadas locales $\{y^\mu\}$
    sobre $\mathcal{N}$, la métrica inducida se
    lee: $$\varphi^*g = \left[g_{\alpha\beta} \frac{\partial\varphi^\alpha}{\partial y^\mu} \frac{\partial\varphi^\beta}{\partial y^\nu}\right] \mathrm{d}y^\mu \otimes \mathrm{d}y^\nu.$$
 
-   1. Para una 2-esfera $S^2$ embebida en
+   1. Para una 2-esfera $S^2$ encajada en
       $\mathbb{R}^3$: $$S^2 = \{R(\cos\varphi\sin\theta, \sin\varphi\sin\theta, \cos\theta) \mid \varphi \in [0, 2\pi),\ \theta \in [0, \pi],\ R > 0\},$$
       utilice el mapa de inclusión $(\theta, \varphi) \mapsto
       R(\cos\varphi\sin\theta, \sin\varphi\sin\theta, \cos\theta)$ para calcular
       la métrica inducida sobre $S^2$.
    2. En cosmología es importante el espacio de De Sitter, reconocible por su
-      embedding como un corte del espacio de Minkowski 4-dimensional
+      encaje como un corte del espacio de Minkowski 5-dimensional
       $\mathbb{R}^{1,4}$ con coordenadas $u, w, x, y, z$ ($u$ temporal) dado por
       el
-      hiperboloide $$-u^2 + w^2 + x^2 + y^2 + z^2 = \alpha^2,\quad \alpha \in \mathbb{R}.$$
+      hiperboloide $$-u^2 + w^2 + x^2 + y^2 + z^2 = \alpha^2,\quad \alpha > 0.$$
       Sobre el espacio de De Sitter introducimos las coordenadas $t, \chi,
       \theta, \varphi$ inducidas en $\mathbb{R}^{1,4}$
       por: $$\begin{aligned} u &= \alpha\sinh(t/\alpha), & w &= \alpha\cosh(t/\alpha)\cos\chi, \\ x &= \alpha\cosh(t/\alpha)\sin\chi\cos\theta, & y &= \alpha\cosh(t/\alpha)\sin\chi\sin\theta\cos\varphi, \\ z &= \alpha\cosh(t/\alpha)\sin\chi\sin\theta\sin\varphi. && \end{aligned}$$
       Calcule la métrica inducida sobre el espacio de De Sitter.
+
+6. **Derivada de Lie.**
+
+   1. Utilice la regla de Leibniz para derivar la fórmula de la derivada de Lie
+      de una 1-forma $\omega$, válida en cualquier base de
+      coordenadas: $$(\mathcal{L}_X \omega)_\mu = X^\nu \partial_\nu \omega_\mu + \omega_\nu \partial_\mu X^\nu.$$
+      _Sugerencia:_ considere $(\mathcal{L}_X \omega)(Y)$ para un campo
+      vectorial $Y$.
+   2. Muestre que la derivada de Lie de un tensor $(0,2)$, $g$,
+      es: $$(\mathcal{L}_X g)_{\mu\nu} = X^\rho \partial_\rho g_{\mu\nu} + g_{\mu\rho} \partial_\nu X^\rho + g_{\rho\nu} \partial_\mu X^\rho.$$
+
+7. **Formas.** Sea $\omega$ una $p$-forma y $\eta$ una $q$-forma. Demuestre que
+   la derivada exterior satisface:
+
+   - $\mathrm{d}(\mathrm{d}\omega) = 0$
+   - $\mathrm{d}(\omega \wedge \eta) = (\mathrm{d}\omega) \wedge \eta + (-1)^p\,
+     \omega \wedge \mathrm{d}\eta$
+   - $\mathrm{d}(\varphi^{\ast}\omega) = \varphi^{\ast}(\mathrm{d}\omega)$,
+     donde $\varphi : \mathcal{M} \to \mathcal{N}$ para variedades $\mathcal{M}$
+     y $\mathcal{N}$
+
+8. **Transformaciones de coordenadas infinitesimales.** Un campo vectorial puede
+   verse como una transformación de coordenadas infinitesimal. Considere la
+   familia de transformaciones $x^\mu \to y^\mu = y^\mu(x, \sigma)$, donde
+   $\sigma$ es un parámetro continuo que controla cuán infinitesimal es la
+   transformación. Tomamos $y^\mu(x, \sigma = 0) = x^\mu$ y
+   definimos $$v^\mu \equiv \frac{\partial y^\mu}{\partial \sigma}.$$ En el
+   límite de $\sigma$ pequeño: $$y^\mu = x^\mu + \sigma v^\mu + \cdots,$$ y
+   decimos que el vector $v^\mu$ genera esta transformación infinitesimal de
+   coordenadas.
+
+   1. Demuestre que $v^\mu$ se transforma como un vector.
+   2. Considere el espacio plano tridimensional en coordenadas cartesianas
+      $x^i$, $i = 1,2,3$. Muestre que los vectores $R = \partial_1$, $T =
+      \partial_2$, $S = \partial_3$ generan traslaciones infinitesimales en las
+      direcciones $x^1$, $x^2$ y $x^3$, respectivamente.
+   3. En el espacio tridimensional considere los tres
+      vectores $$v = x^2 \partial_3 - x^3 \partial_2,\quad \omega = x^3 \partial_1 - x^1 \partial_3,\quad q = x^1 \partial_2 - x^2 \partial_1.$$
+      Muestre que generan rotaciones infinitesimales alrededor de los ejes
+      $x^1$, $x^2$ y $x^3$, respectivamente. _Sugerencia:_ escriba primero una
+      rotación alrededor de un eje, digamos $x^1$, por un ángulo $\alpha$, y
+      expanda para ángulos pequeños.

@@ -19,16 +19,9 @@ en la naturaleza. La física busca dar forma matemática e interpretación a las
 leyes que rigen estos fenómenos, y aplicarlas a la solución de problemas y a
 proyectos de investigación.
 
-El curso de Física Moderna II trata estos temas:
-
-1. Estructura atómica
-2. Física estadística
-3. Estructura molecular
-4. Estado sólido
-5. Estructura nuclear
-6. Aplicaciones nucleares
-7. Partículas elementales
-8. Cosmología
+Estos apuntes de Física Moderna parten de los conceptos de la física clásica y
+de su insuficiencia. Siguen con la radiación de cuerpo negro, el efecto
+fotoeléctrico y el efecto Compton.
 
 ## Física clásica
 
@@ -42,7 +35,7 @@ F = \dot{p} = \frac{d}{dt}(mv) = \frac{dm}{dt}v + m\frac{dv}{dt}
 $$
 
 Cada partícula tiene una masa definida, y el movimiento de cada partícula libre
-está caracterizado por su energía $E$ y su impulso $\mathbf{p}$.
+está caracterizado por su energía $E$ y su momento lineal $\mathbf{p}$.
 
 ### Mecánica analítica
 
@@ -74,8 +67,8 @@ $$
 
 Estos campos se propagan en el espacio como ondas con una velocidad constante
 $c$. Conocemos muchas formas de estas ondas electromagnéticas: desde las ondas
-de muy baja frecuencia del radar y la radioastronomía, pasando por la luz, hasta
-las radiaciones de muy alta frecuencia de los rayos $X$ y los rayos $\gamma$.
+de radio y las microondas del radar, pasando por la luz, hasta las radiaciones
+de muy alta frecuencia de los rayos $X$ y los rayos $\gamma$.
 
 La óptica geométrica explica varias propiedades de la radiación sin el concepto
 de onda. En cambio, la interferencia y la difracción necesitan la descripción
@@ -88,7 +81,7 @@ $$
 donde $\omega$ es la pulsación y $\mathbf{k}$ es el vector de onda. Las dos
 características básicas de la onda son $\omega = 2\pi\nu$ y $k = 2\pi/\lambda$.
 La primera expresa la periodicidad temporal, y la segunda, la espacial. Como la
-velocidad de grupo es $c$, ambas se relacionan por:
+velocidad de fase de la onda es $c$, ambas se relacionan por:
 
 $$
 \omega = kc
@@ -123,24 +116,18 @@ foco luminoso podía ceder a la materia cualquier cantidad de energía, según s
 intensidad. En 1900, Planck mostró que la ecuación termodinámica que explicaba
 los experimentos incluía la hipótesis de que el intercambio era discreto. Planck
 postuló que la radiación de pulsación $\omega$ solo intercambia energía con la
-materia en cuantos de valor:
+materia en cuantos de energía:
 
 $$
-\hbar\omega = h\nu
+E = \hbar\omega = h\nu
 $$
 
-donde $\hbar = h/2\pi$.
+donde $\hbar = h/2\pi$ y $h = 6{,}62607015 \times
+10^{-34}\ \text{J}\cdot\text{s}$ es la _constante de Planck_.
 
 Esta hipótesis significa que la radiación, en su interacción con la materia, se
-comporta como un haz de partículas (fotones) que la materia emite o absorbe. La
-energía de cada fotón es:
-
-$$
-E = h\nu
-$$
-
-donde $h = 6{,}62608 \times 10^{-34}\ \text{J}\cdot\text{s}$ es la _constante de
-Planck_.
+comporta como un haz de partículas (fotones) que la materia emite o absorbe,
+cada uno con la energía $E$.
 
 Los fotones se desplazan a la velocidad de la luz, así que según la relatividad
 especial su masa en reposo debe ser nula. Con $E = mc^2$ y $E = h\nu$, la masa
@@ -174,5 +161,6 @@ $$
 
 Estas ecuaciones relacionan los parámetros corpusculares del fotón ($E$,
 $\mathbf{p}$) con los parámetros de la onda correspondiente ($\omega$,
-$\mathbf{k}$). La [radiación de cuerpo negro](../2-cuerpo-negro/) y el efecto
-fotoeléctrico son los primeros ejemplos de este comportamiento.
+$\mathbf{k}$). La [radiación de cuerpo negro](../2-cuerpo-negro/) y el
+[efecto fotoeléctrico](../3-efecto-fotoeléctrico/) son los primeros ejemplos de
+este comportamiento.

@@ -1,8 +1,8 @@
 ---
 title: "Electromagnetismo"
 description:
-  "Análisis vectorial, la carga eléctrica y la ley de Coulomb, y el campo
-  eléctrico y el potencial de la electrostática."
+  "Notación indicial y campos vectoriales, la carga eléctrica y la ley de
+  Coulomb, y el campo eléctrico con la función delta."
 cascade:
   - params:
       math: true
@@ -17,8 +17,8 @@ date: 2026-12-14T00:00:00-05:00
 lastmod: 2026-12-14T00:00:00-05:00
 draft: false
 images: []
-weight: 80
+weight: 60
 ---
 
 Estos apuntes están basados en «Introduction to Electrodynamics» de David J.
-Griffiths.
+Griffiths (en español, «Introducción a la electrodinámica»).
