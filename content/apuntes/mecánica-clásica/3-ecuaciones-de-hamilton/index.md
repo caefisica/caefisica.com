@@ -93,14 +93,14 @@ variable.
    \geq 0$ (estrictamente convexa si $> 0$). Función cóncava:
    $\dfrac{d^2F(u)}{du^2} \leq 0$ (estrictamente cóncava si $< 0$).
 
-2. **Para funciones de varias variables.** La matriz hessiana $\mathcal{H}$ de
+2. **Para funciones de varias variables.** La matriz hessiana $\mathbf{M}$ de
    una función de $n$ variables $F = F(u_1, \ldots, u_n)$ es la matriz cuadrada
    simétrica $n \times n$ formada por las segundas derivadas de $F$, cuyos
-   elementos vienen dados por $H_{ij} = \dfrac{\partial^2 F}{\partial u_i
+   elementos vienen dados por $M_{ij} = \dfrac{\partial^2 F}{\partial u_i
    \partial u_j}$:
 
    $$
-   \mathcal{H} = \begin{pmatrix} \dfrac{\partial^2 F}{\partial u_1^2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_2} & \cdots & \dfrac{\partial^2 F}{\partial u_1 \partial u_n} \\ \dfrac{\partial^2 F}{\partial u_2 \partial u_1} & \dfrac{\partial^2 F}{\partial u_2^2} & \cdots & \dfrac{\partial^2 F}{\partial u_2 \partial u_n} \\ \vdots & \vdots & \ddots & \vdots \\ \dfrac{\partial^2 F}{\partial u_n \partial u_1} & \dfrac{\partial^2 F}{\partial u_n \partial u_2} & \cdots & \dfrac{\partial^2 F}{\partial u_n^2} \end{pmatrix}
+   \mathbf{M} = \begin{pmatrix} \dfrac{\partial^2 F}{\partial u_1^2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_2} & \cdots & \dfrac{\partial^2 F}{\partial u_1 \partial u_n} \\ \dfrac{\partial^2 F}{\partial u_2 \partial u_1} & \dfrac{\partial^2 F}{\partial u_2^2} & \cdots & \dfrac{\partial^2 F}{\partial u_2 \partial u_n} \\ \vdots & \vdots & \ddots & \vdots \\ \dfrac{\partial^2 F}{\partial u_n \partial u_1} & \dfrac{\partial^2 F}{\partial u_n \partial u_2} & \cdots & \dfrac{\partial^2 F}{\partial u_n^2} \end{pmatrix}
    $$
 
    Se llaman **menores principales dominantes** $D_k$ a los $n$ determinantes
@@ -110,15 +110,15 @@ variable.
    $$
 
    y **menores principales** a todos los determinantes que se forman al
-   conservar las mismas filas y columnas de $\mathcal{H}$, no solo las primeras.
-   Si $\mathcal{H}$ cumple la condición en todo el dominio, $F$ es:
+   conservar las mismas filas y columnas de $\mathbf{M}$, no solo las primeras.
+   Si $\mathbf{M}$ cumple la condición en todo el dominio, $F$ es:
 
-   | $F(u_i)$              | $\mathcal{H}$         | Valores propios de $\mathcal{H}$ | Criterio                                                            |
-   | --------------------- | --------------------- | -------------------------------- | ------------------------------------------------------------------- |
-   | Estrictamente convexa | Definida positiva     | $> 0$                            | $D_k > 0$ para todo $k$                                             |
-   | Convexa               | Semidefinida positiva | $\geq 0$                         | todos los menores principales $\geq 0$                              |
-   | Cóncava               | Semidefinida negativa | $\leq 0$                         | menores principales de orden impar $\leq 0$ y de orden par $\geq 0$ |
-   | Estrictamente cóncava | Definida negativa     | $< 0$                            | $D_k < 0$ para $k$ impar y $D_k > 0$ para $k$ par                   |
+   | $F(u_i)$              | $\mathbf{M}$          | Valores propios de $\mathbf{M}$ | Criterio                                                            |
+   | --------------------- | --------------------- | ------------------------------- | ------------------------------------------------------------------- |
+   | Estrictamente convexa | Definida positiva     | $> 0$                           | $D_k > 0$ para todo $k$                                             |
+   | Convexa               | Semidefinida positiva | $\geq 0$                        | todos los menores principales $\geq 0$                              |
+   | Cóncava               | Semidefinida negativa | $\leq 0$                        | menores principales de orden impar $\leq 0$ y de orden par $\geq 0$ |
+   | Estrictamente cóncava | Definida negativa     | $< 0$                           | $D_k < 0$ para $k$ impar y $D_k > 0$ para $k$ par                   |
 
    Para las filas semidefinidas no basta con los menores dominantes $D_k$: hay
    que revisar todos los menores principales, o los valores propios. Si la
@@ -130,7 +130,7 @@ u_2) = u_1^4 + u_2^2$, es cóncava o convexa.
 **Solución.** Hallamos la matriz hessiana:
 
 $$
-\mathcal{H} = \begin{pmatrix} \dfrac{\partial^2 F}{\partial u_1^2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_2} \\ \dfrac{\partial^2 F}{\partial u_2 \partial u_1} & \dfrac{\partial^2 F}{\partial u_2^2} \end{pmatrix} = \begin{pmatrix} 12u_1^2 & 0 \\ 0 & 2 \end{pmatrix}
+\mathbf{M} = \begin{pmatrix} \dfrac{\partial^2 F}{\partial u_1^2} & \dfrac{\partial^2 F}{\partial u_1 \partial u_2} \\ \dfrac{\partial^2 F}{\partial u_2 \partial u_1} & \dfrac{\partial^2 F}{\partial u_2^2} \end{pmatrix} = \begin{pmatrix} 12u_1^2 & 0 \\ 0 & 2 \end{pmatrix}
 $$
 
 Hallando los menores principales:
@@ -139,7 +139,7 @@ $$
 12u_1^2 \geq 0, \qquad 2 > 0, \qquad \begin{vmatrix} 12u_1^2 & 0 \\ 0 & 2 \end{vmatrix} = 24u_1^2 \geq 0
 $$
 
-Todos los menores principales son no negativos, así que $\mathcal{H}$ es
+Todos los menores principales son no negativos, así que $\mathbf{M}$ es
 semidefinida positiva y, según la tabla, $F(u_1, u_2)$ es convexa.
 
 ### Transformada de Legendre para una variable independiente
@@ -298,7 +298,7 @@ $$
 
 ## Espacio de configuración y espacio de fase
 
-### Formulación lagrangiana
+### Espacio de configuración
 
 El espacio de configuración no caracteriza el estado del sistema. Para
 caracterizar la evolución de un sistema mecánico no es suficiente con
@@ -306,14 +306,15 @@ especificar la posición de las partículas, sino también su velocidad.
 
 {{< svg src="espacio-configuracion.typ" alt="Varias trayectorias en el plano de coordenadas q_1 y q_2 que pasan por un mismo punto con velocidades distintas" caption="En el espacio de configuración las trayectorias se pueden cortar." >}}
 
-### Formulación hamiltoniana
+### Espacio de fase
 
 La formulación hamiltoniana, en lugar del espacio de configuración, introduce el
 llamado **espacio de fase**. El espacio de fase es un espacio de dimensión $2n$
-en el cual las trayectorias no se cortan. Un punto en el espacio de fase
-especifica completamente el estado de un sistema mecánico.
+en el cual las trayectorias no se cortan, siempre que $H$ no dependa
+explícitamente del tiempo. Un punto en el espacio de fase especifica
+completamente el estado de un sistema mecánico.
 
-{{< svg src="espacio-fase.typ" alt="Tres trayectorias abiertas en el plano de fase de coordenadas q y p que no se cortan entre sí; un punto marca un estado sobre una de ellas" caption="En el espacio de fase las trayectorias no se cortan." >}}
+{{< svg src="espacio-fase.typ" alt="Tres trayectorias abiertas en el plano de fase de coordenadas q y p que no se cortan entre sí; un punto marca un estado sobre una de ellas" caption="En el espacio de fase las trayectorias no se cortan (si H no depende de t)." >}}
 
 Considerando que $L = T - V$, donde $V$ no depende de las velocidades y $T$ es
 función puramente cuadrática de las velocidades:
@@ -411,54 +412,63 @@ así:
 - $\dfrac{\partial H}{\partial t} = 0 \quad \rightarrow \quad H = \mathrm{cte}$.
 - $H \neq E = T$.
 
+**Ejemplo.** Para la segunda condición, sea un oscilador cuya constante elástica
+varía con el tiempo, $L = \dfrac{m}{2}\dot{x}^2 - \dfrac{1}{2}k(t)x^2$. Entonces
+$p = m\dot{x}$ y
+
+$$
+H = \frac{p^2}{2m} + \frac{1}{2}k(t)x^2 = T + V = E
+$$
+
+pero $\dfrac{dH}{dt} = \dfrac{\partial H}{\partial t} =
+\dfrac{1}{2}\dot{k}(t)x^2 \neq 0$, así que $H$ es la energía total y no es
+constante.
+
 ## Problemas
 
 1. Dada la lagrangiana $L = \dfrac{m\dot{q}^2}{2} - \dfrac{1}{2}kq^2 +
    \lambda\dot{q}q$:
 
-   - Hallar la hamiltoniana.
-   - Hallar las ecuaciones de Hamilton.
+   (a) Halle la hamiltoniana. (b) Halle las ecuaciones de Hamilton.
 
 2. Una partícula de masa $m$ se mueve bajo la influencia de la gravedad a lo
-   largo de la espiral $z = k\varphi$, como se muestra en la figura, donde $r$ y
-   $k$ son constantes. Hallar las ecuaciones de movimiento de Hamilton.
+   largo de una espiral (hélice) de radio $r$ y paso constante, descrita en
+   coordenadas cilíndricas por $\rho = r$ y $z = k\varphi$, con el eje $z$
+   vertical y $r$ y $k$ constantes. Halle las ecuaciones de movimiento de
+   Hamilton.
 
 3. Una partícula de masa $m$ se mueve en una dimensión bajo la influencia de la
    fuerza $F(x, t) = \dfrac{k}{x^2} e^{-t/\tau}$, donde $k$ y $\tau$ son
    constantes.
 
-   - Encuentre la función de Hamilton o hamiltoniana.
-   - Halle las ecuaciones de Hamilton.
-   - ¿Es la hamiltoniana igual a la energía total?
+   (a) Encuentre la función de Hamilton o hamiltoniana. (b) Halle las ecuaciones
+   de Hamilton. (c) ¿Es la hamiltoniana igual a la energía total?
 
 4. Obtenga el hamiltoniano y las ecuaciones de movimiento de una partícula de
    masa $m$ que desliza sin rozamiento por el interior de un casquete de radio
    $R$ de forma esférica. ¿Qué constantes de movimiento posee el sistema?
 
-## Problemas finales
+5. Una cuenta (una pequeña esfera con un orificio central) de masa $m$ puede
+   moverse libremente a lo largo de un aro de radio $R$ y masa despreciable. El
+   aro, a su vez, gira con frecuencia angular $\omega$ constante alrededor de un
+   eje vertical $z$ que pasa por un diámetro del aro. Sea $\theta$ el ángulo que
+   el vector posición de la cuenta, medido desde el centro del aro, hace con la
+   vertical descendente. La aceleración de la gravedad se denota por $\vec{g}$.
 
-1. La figura muestra una cuenta (una pequeña esfera con un orificio central) de
-   masa $m$ que puede moverse libremente a lo largo de un aro de radio $R$ y
-   masa despreciable. El aro, a su vez, gira con frecuencia angular $\omega$
-   constante alrededor del eje vertical $z$. Sea $\theta$ el ángulo que el
-   vector posición de la cuenta hace con la dirección vertical. La aceleración
-   de la gravedad se denota por $\vec{g}$.
+   (a) Calcule la lagrangiana $L(\theta, \dot{\theta})$ de la partícula. (b)
+   Demuestre que la hamiltoniana puede ser escrita en la forma
 
-   - Calcula la lagrangiana $L(\theta, \dot{\theta})$ de la partícula.
-   - Demuestre que la hamiltoniana puede ser escrita en la forma
+   $$
+   H(\theta, p) = \frac{p^2}{2mR^2} - \frac{mR^2\omega^2\sin^2\theta}{2} - mgR\cos\theta
+   $$
 
-     $$
-     H(\theta, p) = \frac{p^2}{2mR^2} - \frac{mR^2\omega^2\sin^2\theta}{2} - mgR\cos\theta
-     $$
+   (c) Partiendo de las ecuaciones de Hamilton, obtenga las ecuaciones de
+   movimiento del sistema. (d) Si $p$ es constante, demuestre que $\theta =
+   \arccos\left( g/R\omega^2 \right)$. (e) ¿Es posible afirmar que la
+   hamiltoniana del ítem (b) corresponde a la energía total del sistema?
+   Justifique su respuesta.
 
-   - Partiendo de las ecuaciones de Hamilton, obtenga las ecuaciones de
-     movimiento del sistema.
-   - Si $p$ es constante, demuestre que $\theta = \arccos\left( g/R\omega^2
-     \right)$.
-   - ¿Es posible afirmar que la hamiltoniana del ítem (b) corresponde a la
-     energía total del sistema? Justifique su respuesta.
-
-2. (a) Encuentre la transformación canónica generada por $F(q, Q) = \lambda q^2
+6. (a) Encuentre la transformación canónica generada por $F(q, Q) = \lambda q^2
    \cot Q$, donde $\lambda$ es una constante. (b) Si en la representación $(Q,
    P)$ la hamiltoniana es
 
@@ -471,45 +481,42 @@ así:
    P)$ sea independiente de $Q$ y describa el movimiento en las representaciones
    $(Q, P)$ y $(q, p)$.
 
-3. Considere un movimiento unidimensional de una partícula con coordenada
+7. Considere un movimiento unidimensional de una partícula con coordenada
    generalizada $q$, cuya lagrangiana es dada por $L(q, \dot{q}) =
    \dfrac{1}{2}\left( \dfrac{\dot{q}^2}{q^4} - \dfrac{1}{q^2} \right)$.
 
-   - Obtenga la hamiltoniana del sistema $H(q, p)$ en términos de la coordenada
-     $q$ y $p$.
-   - Utilizando la función generadora de primer tipo $F(q, Q) = -Q/q$, obtenga
-     la transformación $Q = pq^2$ y $P = 1/q$, donde $Q$ y $P$ representan
-     respectivamente la coordenada y el momento transformados. Verifique que esa
-     transformación es canónica.
-   - Calcule la hamiltoniana transformada $K = K(Q, P)$ y resuelva las
-     ecuaciones de Hamilton de movimiento para la coordenada $Q = Q(t)$ y el
-     momento $P = P(t)$; considere las condiciones iniciales $Q(0) = 1$ y
-     $P(0) = 0$.
-   - De los resultados anteriores calcule la expresión para $q = q(t)$ y $p =
-     p(t)$. Verifique explícitamente que esta solución satisface la ecuación de
-     Hamilton para $H(q, p)$.
+   (a) Obtenga la hamiltoniana del sistema $H(q, p)$ en términos de la
+   coordenada $q$ y $p$. (b) Utilizando la función generadora de primer tipo
+   $F(q, Q) = -Q/q$, obtenga la transformación $Q = pq^2$ y $P = 1/q$, donde $Q$
+   y $P$ representan respectivamente la coordenada y el momento transformados.
+   Verifique que esa transformación es canónica. (c) Calcule la hamiltoniana
+   transformada $K = K(Q, P)$ y resuelva las ecuaciones de Hamilton de
+   movimiento para la coordenada $Q = Q(t)$ y el momento $P = P(t)$; considere
+   las condiciones iniciales $Q(0) = 1$ y $P(0) = 0$. (d) De los resultados
+   anteriores calcule la expresión para $q = q(t)$ y $p = p(t)$. Verifique
+   explícitamente que esta solución satisface la ecuación de Hamilton para $H(q,
+   p)$.
 
-4. Considere una partícula descrita por la hamiltoniana $H = \dfrac{p^2}{2m} -
+8. Considere una partícula descrita por la hamiltoniana $H = \dfrac{p^2}{2m} -
    kxe^{-\lambda t}$, donde $m$ es la masa y $k$ y $\lambda$ son constantes
    positivas.
 
-   - Resuelva la ecuación de Hamilton-Jacobi $\dfrac{\partial S}{\partial t} +
-     H\left( x, p = \dfrac{\partial S}{\partial q}, t \right) = 0$.
-   - Obtenga la posición $x(t)$ y el momento lineal $p(t)$ de la partícula para
-     las condiciones iniciales $x(0) = 0 = p(0)$.
-   - Calcule la aceleración $a(t)$ y describa el movimiento de la partícula para
-     $t > 0$ y $t \gg 1/\lambda$.
+   (a) Resuelva la ecuación de Hamilton-Jacobi $\dfrac{\partial S}{\partial t} +
+   H\left( x, p = \dfrac{\partial S}{\partial x}, t \right) = 0$. (b) Obtenga la
+   posición $x(t)$ y el momento lineal $p(t)$ de la partícula para las
+   condiciones iniciales $x(0) = 0 = p(0)$. (c) Calcule la aceleración $a(t)$ y
+   describa el movimiento de la partícula para $t > 0$ y $t \gg 1/\lambda$.
 
-5. Se tiene un proyectil (partícula puntual de masa $m$) que es disparado en un
-   tiempo $t = 0$ desde el origen de coordenadas con una velocidad inicial $v_0$
-   y un ángulo $\alpha$ con la horizontal, en presencia de un campo de fuerzas
-   gravitatorio. Considerando el movimiento en dos dimensiones (plano $xy$),
-   calcular lo siguiente utilizando el formalismo de Hamilton-Jacobi. Considere
-   que la aceleración de la gravedad, de magnitud $g$, está en la dirección $y$
-   y que en la dirección $x$ actúa una aceleración $a_x = g/2$. Hallar:
+9. Un proyectil (partícula puntual de masa $m$) es disparado en el tiempo $t =
+   0$ desde el origen de coordenadas con una velocidad inicial $v_0$ y un ángulo
+   $\alpha$ con la horizontal, en presencia de un campo de fuerzas gravitatorio.
+   Considere el movimiento en dos dimensiones (plano $xy$) y use el formalismo
+   de Hamilton-Jacobi. La aceleración de la gravedad, de magnitud $g$, está en
+   la dirección $y$, y en la dirección $x$ actúa una aceleración $a_x = g/2$.
+   Halle:
 
-   - Las ecuaciones de movimiento para cada coordenada: $y(t)$ y $x(t)$.
-   - La ecuación de la trayectoria $y(x)$.
+   (a) Las ecuaciones de movimiento para cada coordenada: $y(t)$ y $x(t)$. (b)
+   La ecuación de la trayectoria $y(x)$.
 
-   Utilizar las condiciones iniciales para obtener el valor de las constantes
+   Use las condiciones iniciales para obtener el valor de las constantes
    obtenidas por el método.

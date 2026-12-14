@@ -32,9 +32,9 @@ $$\begin{aligned} \mathrm{d}\tau &= \sqrt{\mathrm{d}t^2 - \mathrm{d}\vec{x}^2} =
 
 y la acción, para $v \ll 1$, queda
 
-$$S = -m \int \mathrm{d}t \sqrt{1 - v^2} \simeq \int \mathrm{d}t \left(-m + \frac{1}{2}mv^2 + \Phi\right),$$
+$$S = -m \int \mathrm{d}t \sqrt{1 - v^2} \simeq \int \mathrm{d}t \left(-m + \frac{1}{2}mv^2\right),$$
 
-la acción newtoniana con energía en reposo.
+la acción newtoniana de una partícula libre, más la energía en reposo $-m$.
 
 **Verificación 2.** Usando la métrica de campo débil
 
@@ -42,14 +42,17 @@ $$\mathrm{d}s^2 = -(1 + 2\Phi(x))\, \mathrm{d}t^2 + (1 - 2\Phi)\, \mathrm{d}\vec
 
 tenemos
 
-$$S = -m \int \mathrm{d}t \sqrt{(1 + 2\Phi) - (1 - 2\Phi)V^2} \simeq \int \mathrm{d}t \left(-m + \frac{1}{2}mV^2 + m\Phi + O(\Phi^2) \right).$$
+$$S = -m \int \mathrm{d}t \sqrt{(1 + 2\Phi) - (1 - 2\Phi)v^2} \simeq \int \mathrm{d}t \left(-m + \frac{1}{2}mv^2 - m\Phi + O(\Phi^2, \Phi v^2) \right),$$
+
+donde $v = |\mathrm{d}\vec{x}/\mathrm{d}t|$. Es la acción newtoniana de una
+partícula de masa $m$ en el potencial $\Phi$, con energía potencial $m\Phi$.
 
 ## La ecuación geodésica
 
 Considere una curva $x^\mu(\lambda)$ en un espacio-tiempo general con métrica
 $g_{\mu\nu}(t, \vec{x})$:
 
-{{< img src="variacion-curva.png" alt="Una curva del espacio-tiempo entre dos eventos fijos y una variación de esa curva que comparten los extremos." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="variacion-curva.typ" alt="Una curva del espacio-tiempo entre dos eventos fijos y una variación de esa curva que comparten los extremos." caption="Curva x^μ(λ) entre los eventos p y q y una variación suya con los mismos extremos." >}}
 
 **Definición (geodésica).** La geodésica es la curva preferida para la cual la
 acción es un extremo ($\delta S = 0$):
@@ -85,13 +88,16 @@ $$\delta S = \int \mathrm{d}\lambda\, g_{\mu\nu} \left(\ddot{x}^\nu + \Gamma^\nu
 
 Para variaciones arbitrarias $\delta x^\mu$, $\delta S = 0$ exige
 
-$$\frac{d^2 x^\nu}{d\tau^2} + \Gamma^\nu_{\rho\lambda} \frac{dx^\rho}{d\tau} \frac{dx^\lambda}{d\tau} = 0,$$
+$$\frac{d^2 x^\nu}{d\lambda^2} + \Gamma^\nu_{\rho\lambda} \frac{dx^\rho}{d\lambda} \frac{dx^\lambda}{d\lambda} = 0,$$
 
 la ecuación geodésica.
 
-**Nota.** La misma ecuación geodésica se deriva del lagrangiano
+**Nota.** El lagrangiano cuadrático
 
-$$L = -g_{\mu\nu} \frac{dx^\mu}{d\lambda} \frac{dx^\nu}{d\lambda}.$$
+$$L = -g_{\mu\nu} \frac{dx^\mu}{d\lambda} \frac{dx^\nu}{d\lambda}$$
+
+da la misma ecuación geodésica que la acción $S = -m\int \mathrm{d}\tau$, cuando
+$\lambda$ es un parámetro afín (por ejemplo, el tiempo propio $\tau$).
 
 ## Cantidades conservadas
 
@@ -104,9 +110,12 @@ de donde
 
 $$0 = \frac{d}{d\lambda}\left(L - \frac{\partial L}{\partial \dot{x}^\mu} \dot{x}^\mu\right).$$
 
-De la conservación de la energía:
+Como $L$ es cuadrática en las velocidades, $\frac{\partial L}{\partial
+\dot{x}^\mu} \dot{x}^\mu = 2L$, y la cantidad conservada es
 
-$$H = L - \frac{\partial L}{\partial \dot{x}^\mu} \dot{x}^\mu \quad\Rightarrow\quad H = -g_{\mu\nu} \frac{dx^\mu}{d\lambda} \frac{dx^\nu}{d\lambda}.$$
+$$H = L - \frac{\partial L}{\partial \dot{x}^\mu} \dot{x}^\mu = -L = g_{\mu\nu} \frac{dx^\mu}{d\lambda} \frac{dx^\nu}{d\lambda}.$$
+
+Es decir, la norma de la velocidad se conserva a lo largo de la geodésica.
 
 Si $g_{\mu\nu}$ no depende de alguna coordenada $x^\alpha$ ($\partial_\alpha
 g_{\mu\nu} = 0$), las ecuaciones de Euler-Lagrange dan
@@ -115,6 +124,19 @@ $$\begin{aligned} \frac{d}{d\lambda}\left(\frac{\partial L}{\partial \dot{x}^\al
 
 La cantidad conservada $-2 g_{\alpha\nu} \frac{dx^\nu}{d\lambda}$ es el momento
 conjugado a la coordenada $x^\alpha$.
+
+Este resultado es un caso de un hecho más general. Un campo vectorial $\xi$ es
+un **vector de Killing** si su flujo preserva la métrica, es decir, si
+$\nabla_\mu \xi_\nu + \nabla_\nu \xi_\mu = 0$. Si $\partial_\alpha g_{\mu\nu} =
+0$, entonces $\partial_\alpha$ es un vector de Killing. Para una geodésica con
+vector tangente $P^\mu = \frac{dx^\mu}{d\lambda}$, la cantidad $Q = \xi_\mu
+P^\mu$ se conserva:
+
+$$\frac{d Q}{d\lambda} = P^\mu P^\nu \nabla_\mu \xi_\nu + \xi_\nu P^\mu \nabla_\mu P^\nu = \frac{1}{2}P^\mu P^\nu (\nabla_\mu \xi_\nu + \nabla_\nu \xi_\mu) = 0,$$
+
+porque $P^\mu \nabla_\mu P^\nu = 0$ en una geodésica. Las traslaciones
+temporales dan la energía, las traslaciones espaciales dan el momento y las
+rotaciones dan el momento angular.
 
 ## El límite newtoniano
 
@@ -180,10 +202,10 @@ $$\frac{1}{2}\dot{r}^2 + V(r) = \mathcal{E},$$
 
 donde $\mathcal{E} = E^2/2$ y $V(r)$ es el **potencial efectivo**:
 
-$$V(r) = \frac{\varepsilon c^2}{2} - \varepsilon \frac{GM}{r} + \frac{L_z^2}{2r^2} - \frac{L_z^2 GM}{c^2 r^3},$$
+$$V(r) = \frac{\varepsilon}{2} - \varepsilon \frac{GM}{r} + \frac{L_z^2}{2r^2} - \frac{L_z^2 GM}{r^3},$$
 
 con $-\varepsilon GM/r$ el potencial newtoniano, $L_z^2/2r^2$ el potencial
-centrífugo y $L_z^2 GM/c^2r^3$ la corrección de la relatividad general.
+centrífugo y $-L_z^2 GM/r^3$ la corrección de la relatividad general.
 
 ## Órbitas circulares
 
@@ -210,18 +232,19 @@ $\mathrm{d}V/\mathrm{d}r = 0$.
 
   Las soluciones dependen de $L_z^2$:
 
-  {{< img src="orbitas-circulares.png" alt="Gráfica del potencial efectivo en función de r: un pozo con máximo y mínimo que marcan las órbitas circulares inestable y estable." caption="" class="mx-auto block w-2/3" >}}
   - Para $L_z > \sqrt{12}\, GM$: órbitas estables en $r_c^+$ e inestables en
     $r_c^-$.
   - Para $L_z = \sqrt{12}\, GM$: las dos soluciones se reducen a una, $r_c =
     6GM$ (la órbita circular más interna).
-  - Para $L_z < \sqrt{12}\, GM$: no hay órbitas circulares estables.
+  - Para $L_z < \sqrt{12}\, GM$: no hay órbitas circulares.
+
+{{< svg src="orbitas-circulares.typ" alt="Radios de las órbitas circulares r_{c,+} (estable) y r_{c,-} (inestable) en función del momento angular L, que existen solo para L mayor que √12 GM." caption="Radios de las órbitas circulares de una partícula con masa en función de L." >}}
 
 ## Precesión de la órbita de Mercurio
 
 La Relatividad General explica la precesión del perihelio de Mercurio.
 
-{{< img src="precesion-mercurio.png" alt="Órbita elíptica de Mercurio alrededor del Sol cuyo perihelio avanza un ángulo pequeño en cada revolución." caption="" class="mx-auto block w-1/2" >}}
+{{< svg src="precesion-mercurio.typ" alt="Órbitas elípticas sucesivas de Mercurio alrededor del Sol, cada una con el perihelio girado respecto de la anterior (precesión exagerada)." caption="Precesión del perihelio: cada órbita gira un pequeño ángulo respecto de la anterior." >}}
 
 Para expresar $r$ en función de $\varphi$ usamos
 
@@ -235,8 +258,8 @@ la ecuación queda
 
 $$\left(\frac{dr}{d\varphi}\right)^2 + \frac{r^4}{L_z^2} - \frac{2GM}{L_z^2}r^3 + r^2 - 2GMr = \frac{2\mathcal{E} r^4}{L_z^2}.$$
 
-Cambiando variables a $u = \frac{L_z^2}{GMr}$ (donde $u = 1$ para una órbita
-circular):
+Cambiando variables a $u = \frac{L_z^2}{GMr}$, un radio inverso sin dimensiones
+(en el límite newtoniano, $u = 1$ para una órbita circular):
 
 $$\left(\frac{du}{d\varphi}\right)^2 + \frac{L_z^2}{(GM)^2} - 2u + u^2 - \frac{2(GM)^2 u^3}{L_z^2} = \frac{2\mathcal{E}L_z^2}{(GM)^2}.$$
 
@@ -262,7 +285,7 @@ $$\Delta\varphi = 2\pi\alpha = 6\pi \frac{(GM)^2}{L_z^2},$$
 
 y para una órbita elíptica $L_z^2 \simeq GM(1 - e^2)a$:
 
-$$\Delta\varphi = \frac{6\pi GM}{c^2(1 - e^2)a}.$$
+$$\Delta\varphi = \frac{6\pi GM}{(1 - e^2)a}.$$
 
 Para Mercurio, los parámetros relevantes son $GM_\odot =
 1{,}48\times10^3\ \mathrm{m}$, $a = 5{,}79\times10^{10}\
@@ -271,9 +294,10 @@ Para Mercurio, los parámetros relevantes son $GM_\odot =
 $$\Delta\varphi_{\text{Mercurio}} = 5{,}01\times10^{-7}\ \mathrm{rad}/\text{órbita} = 0{,}103''/\text{órbita}.$$
 
 Con el período $T = 88$ días, $\Delta\varphi_{\text{Mercurio}} =
-43{,}0''$/siglo. La precesión observada, restando las contribuciones
-gravitacionales de los demás planetas ($532''$/siglo), deja un exceso de
-$\approx 43''$/siglo.
+43{,}0''$/siglo. La precesión total observada es de $574''$/siglo; de ella,
+$532''$/siglo se debe a la atracción de los demás planetas. El exceso de
+$574'' - 532'' \approx 43''$/siglo coincide con la predicción de la Relatividad
+General.
 
 ## Desviación de la luz
 
@@ -284,7 +308,7 @@ Para Schwarzschild tenemos la ecuación radial
 
 $$\frac{1}{2}\dot{r}^2 + \frac{L_z^2}{2r^2}\left(1 - \frac{2GM}{r}\right) = \frac{E^2}{2}.$$
 
-{{< img src="deflexion-luz.png" alt="Geometría de la desviación de la luz: un rayo de una estrella lejana pasa a distancia b del Sol y llega desviado a un observador." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="deflexion-luz.typ" alt="Un rayo de luz llega desde la derecha a distancia b del Sol y se desvía hacia él; φ es el ángulo polar del fotón y φ∞ el ángulo de salida respecto del eje." caption="Geometría de la desviación de la luz por el Sol." >}}
 
 Cambiando variables a $u = 1/r$ obtenemos la ecuación diferencial no homogénea
 
@@ -297,11 +321,11 @@ $$u = \frac{1}{b}\sin\varphi + \frac{GM}{2b^2} (3 + 4\cos\varphi + \cos 2\varphi
 Para $\varphi = \varphi_\infty$ la luz escapa a $r = \infty$ ($u = 0$);
 asumiendo que la desviación es pequeña,
 
-$$\varphi_\infty \approx -\frac{4GM}{bc^2}\quad\text{para el Sol}\quad b \approx R_\odot,$$
+$$\varphi_\infty \approx -\frac{4GM}{b}\quad\text{para el Sol}\quad b \approx R_\odot,$$
 
 que corresponde a una desviación total de $\Delta\varphi \approx
-8{,}5\times10^{-6}\ \mathrm{rad} \simeq 1{,}75''$, la medida por Eddington
-en 1919.
+8{,}5\times10^{-6}\ \mathrm{rad} \simeq 1{,}75''$. Eddington la midió en 1919
+con una precisión baja: sus resultados iban de $1{,}6''$ a $2{,}0''$.
 
 ## Problemas
 
@@ -336,7 +360,8 @@ en 1919.
 2. **Tensor de Riemann.**
 
    1. Demuestre la expresión del tensor de Riemann en términos de los símbolos
-      de Christoffel usando los dos métodos vistos en clase.
+      de Christoffel usando dos métodos distintos (por ejemplo, el conmutador de
+      derivadas covariantes y la variación de la conexión).
    2. Demuestre las propiedades de simetría del tensor de curvatura de Riemann.
    3. Demuestre
       que $$R_{ijkl} = \frac{1}{2}\left( \frac{\partial^2 g_{jl}}{\partial x^i \partial x^k} + \frac{\partial^2 g_{ik}}{\partial x^j \partial x^l} - \frac{\partial^2 g_{il}}{\partial x^j \partial x^k} - \frac{\partial^2 g_{jk}}{\partial x^i \partial x^l}\right) + g_{pq}(\Gamma^p_{ik} \Gamma^q_{jl} - \Gamma^p_{il} \Gamma^q_{jk}).$$
@@ -351,7 +376,7 @@ en 1919.
    por $$g = \sum_{i,j=1}^n g_{ij}\, \mathrm{d}x^i \otimes \mathrm{d}x^j, \quad g_{ij} = \delta_{ij} + \frac{x_i x_j}{K^2 - \sum_{i=1}^n (x^i)^2},$$
    donde $K^2 - \sum_{i=1}^n (x^i)^2 > 0$ y $K$ es una constante. Calcule
    $\Gamma^k_{ij}$, $R_{ijkl}$, $R_{ij}$ y la curvatura escalar $R$ de $(M, g)$.
-   Nótese que $R_{ij} = g^{kl} R_{kijl}$ y $R = g^{ij} R_{ij}$.
+   Use $R_{ij} = R^k_{ikj} = g^{kl} R_{likj}$ y $R = g^{ij} R_{ij}$.
 
 4. **Geodésicas sobre $S^2$.** El tensor métrico sobre una 2-esfera de radio $R$
    es $$\mathrm{d}s^2 = R^2(\mathrm{d}\theta^2 + \sin^2\theta\, \mathrm{d}\varphi^2).$$
@@ -392,7 +417,7 @@ en 1919.
       asociadas a cada uno?
    4. Considere la métrica de
       Schwarzschild, $$g_{\mu\nu}\, \mathrm{d}x^\mu \mathrm{d}x^\nu = -\left(1 - \frac{2M}{r}\right)\mathrm{d}t^2 + \left(1 - \frac{2M}{r}\right)^{-1}\mathrm{d}r^2 + r^2(\mathrm{d}\theta^2 + \sin^2\theta\, \mathrm{d}\varphi^2),$$
-      donde $M$ es la masa del objeto central (en unidades $G = c = 1$).
+      donde $M$ es la masa del objeto central (en unidades con $G = 1$).
       Identifique por inspección al menos dos vectores de Killing, determine sus
       componentes covariantes $\xi_\mu$ y contravariantes $\xi^\mu$, calcule sus
       normas y explique a qué simetrías están asociados.

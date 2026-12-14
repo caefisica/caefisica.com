@@ -10,7 +10,7 @@
 {{- with $file -}}
 	<figure class="chart-figure{{ if $typst }} typst-figure{{ end }}">
 		<div role="img" aria-label="{{ $.Get "alt" }}">{{ .Content | safeHTML }}</div>
-		{{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+		{{ with $.Get "caption" }}<figcaption>{{ partial "math/text.html" (dict "page" $.Page "text" .) }}</figcaption>{{ end }}
 	</figure>
 {{- else -}}
 	{{- errorf "The %q shortcode found no file %q. See %s" .Name $src .Position -}}

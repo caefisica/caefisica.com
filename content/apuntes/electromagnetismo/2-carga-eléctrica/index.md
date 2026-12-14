@@ -25,16 +25,19 @@ cuales son:
   tradicionalmente se han llamado positiva y negativa. Elementos de una misma
   clase se repelen entre sí y se atraen miembros de otra clase.
 
-- **Conservación.** La carga total en un sistema aislado no varía. Se entiende
-  por sistema aislado aquel en el cual la materia no atraviesa sus límites.
+- **Conservación.** La carga total en un sistema cerrado no varía. Se entiende
+  por sistema cerrado aquel en el cual la materia no atraviesa sus límites. La
+  conservación también es local: la carga no desaparece en un punto para
+  aparecer en otro, y esto se expresa con la ecuación de continuidad
+  $\partial\rho/\partial t + \nabla \cdot \vec{J} = 0$.
 
 - **Cuantización.** La carga se presenta en cantidades que son múltiplos de una
-  magnitud. Esta magnitud es la carga del electrón. La razón por la cual no es
-  posible encontrar cargas menores que $e^-$ no la sabemos. Como la dualidad, la
-  cuantización es un hecho que presenta la naturaleza.
+  magnitud. Esta magnitud es la carga del electrón. Las cargas libres observadas
+  son múltiplos enteros de $e$. La razón de esto no la sabemos. Como la
+  dualidad, la cuantización es un hecho que presenta la naturaleza.
 
-- **Invariabilidad relativista.** Es el fenómeno por el cual la carga eléctrica
-  es independiente del sistema de referencia desde el que se mide. En otras
+- **Invariancia relativista.** Es el fenómeno por el cual la carga eléctrica es
+  independiente del sistema de referencia desde el que se mide. En otras
   palabras: la carga eléctrica de una partícula móvil es independiente de su
   velocidad.
 
@@ -50,10 +53,6 @@ $$
 
 $$
 \vec{F}_{21} = K \frac{q_1 q_2}{\|\vec{r}_2 - \vec{r}_1\|^3} (\vec{r}_2 - \vec{r}_1)
-$$
-
-$$
-\boxed{\vec{F}_{12} = -\vec{F}_{21}}
 $$
 
 Los puntos más importantes del significado de esta ley son:
@@ -73,7 +72,7 @@ Los puntos más importantes del significado de esta ley son:
   Internacional:
 
   $$
-  K = \frac{1}{4\pi\varepsilon_0} = 8{,}98 \times 10^9 \, \frac{\mathrm{N \cdot m^2}}{\mathrm{C^2}}
+  K = \frac{1}{4\pi\varepsilon_0} = 8{,}99 \times 10^9 \, \frac{\mathrm{N \cdot m^2}}{\mathrm{C^2}}
   $$
 
   donde $\varepsilon_0 = 8{,}85 \times 10^{-12}\ \mathrm{C^2/(N \cdot m^2)}$ es
@@ -83,17 +82,18 @@ Los puntos más importantes del significado de esta ley son:
   definir el principio de igualdad y suma.
 
 - La validez del exponente 2 de la distancia ha sido comprobada
-  experimentalmente. Las mediciones más recientes establecen que el 2 está dado
-  con una precisión del orden de $1$ parte en $10^9$.
+  experimentalmente. Los experimentos más precisos establecen que el 2 es exacto
+  con una incertidumbre menor que $1$ parte en $10^{15}$.
 
 - El dominio de distancias en el cual se cumple la ley de Coulomb es muy amplio
   y ha sido comprobado experimentalmente en muchos experimentos. Es válida en el
-  margen comprendido entre $10^{-13}\ \mathrm{cm}$ (tamaño nuclear) hasta varios
+  margen comprendido entre $10^{-15}\ \mathrm{m}$ (tamaño nuclear) hasta varios
   kilómetros.
 
 - Principio de superposición. Si se tienen varias cargas en reposo, se comprueba
   experimentalmente que la fuerza sobre la carga $Q$ debida a dichas cargas
-  $q_i$ viene dada por:
+  $q_i$ viene dada por, con $r_i$ la distancia de $q_i$ a $Q$ y $\hat{r}_i$ el
+  vector unitario que apunta de $q_i$ hacia $Q$:
 
   $$
   \boxed{\vec{F} = \frac{1}{4\pi\varepsilon_0} Q \sum_{i=1}^n \frac{q_i}{r_i^2} \hat{r}_i}

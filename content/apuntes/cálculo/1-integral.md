@@ -3,9 +3,6 @@ title: "Cálculo integral"
 description:
   "Integrales indefinidas y definidas, métodos de integración, aplicaciones,
   integración numérica e integrales impropias. Curso CBO204, 4 créditos."
-lead:
-  "Integrales indefinidas y definidas, métodos de integración, aplicaciones,
-  integración numérica e integrales impropias. Curso CBO204, 4 créditos."
 date: 2022-02-01T02:00:00
 draft: false
 weight: 10
@@ -13,10 +10,10 @@ contributors: ["richard-avalos"]
 types: ["matemática"]
 ---
 
-{{< alert icon="👉" text="Requisitos: los conceptos de Cálculo I, sobre todo las derivadas." />}}
+{{< alert icon="👉" text="Requisitos: los conceptos de cálculo diferencial, sobre todo las derivadas." />}}
 
-El curso de Cálculo II trata el cálculo integral y sus técnicas de integración.
-Se divide en estos temas:
+Este curso trata el cálculo integral y sus técnicas de integración. Se divide en
+estos temas:
 
 - Integrales indefinidas
 - Integrales definidas
@@ -32,17 +29,30 @@ integral, las integrales inmediatas y los métodos de integración.
 ### Concepto de integral
 
 Una integral es una _generalización de la suma de infinitos sumandos
-extremadamente pequeños_. Desde el punto de vista geométrico, la integral es el
-área bajo la curva de una función $f(x)$ acotada en el intervalo $[a,b]$:
+extremadamente pequeños_. Desde el punto de vista geométrico, la integral de una
+función continua $f(x)$ en el intervalo $[a,b]$ es el área con signo entre su
+gráfica y el eje $x$. El área cuenta como negativa donde $f(x)<0$, así que la
+integral puede ser negativa:
 
 $$
-\int_a^b f(x)\,dx = \text{área bajo la curva}
+\int_a^b f(x)\,dx = \text{área con signo bajo la curva}
 $$
 
 ### Integrales inmediatas
 
 Las integrales inmediatas, o directas, son las que no necesitan ningún método de
-integración para obtener su resultado.
+integración para obtener su resultado. Se leen de la tabla de derivadas:
+
+$$
+\int x^n\,dx = \frac{x^{n+1}}{n+1} + C \ (n \neq -1), \qquad
+\int \frac{dx}{x} = \ln|x| + C, \qquad
+\int e^x\,dx = e^x + C
+$$
+
+$$
+\int \sin x\,dx = -\cos x + C, \qquad
+\int \cos x\,dx = \sin x + C
+$$
 
 ### Métodos de integración
 
@@ -171,8 +181,8 @@ $$
 = \frac{u^3}{24} + C = \frac{\sin^3\theta}{24} + C
 $$
 
-Del cambio inicial, $\sec\theta = x/\sqrt{8}$, así que $\sin\theta =
-\dfrac{\sqrt{x^2-8}}{x}$. Entonces:
+Del cambio inicial, $\sec\theta = x/\sqrt{8}$, así que, para $x>\sqrt{8}$,
+$\sin\theta = \dfrac{\sqrt{x^2-8}}{x}$. Entonces:
 
 $$
 \int \frac{\sqrt{x^2-8}}{x^4}\,dx = \frac{1}{24}\left(\frac{\sqrt{x^2-8}}{x}\right)^3 + C
@@ -180,8 +190,8 @@ $$
 
 ## Integrales definidas
 
-Si una función $f(x)$ está acotada en un intervalo $[a,b]$, el área bajo su
-curva es una integral definida. Se puede escribir como el límite de una
+Si una función $f(x)$ es continua en un intervalo $[a,b]$, el área con signo
+bajo su curva es una integral definida. Se puede escribir como el límite de una
 sumatoria, la **suma de Riemann**:
 
 $$
@@ -193,18 +203,19 @@ donde $\Delta x = \dfrac{b-a}{n}$ y $x_i = a + i\,\Delta x$.
 Dos teoremas son fundamentales para resolver integrales definidas.
 
 **Primer teorema fundamental del cálculo.** La derivación y la integración son
-operaciones inversas: la derivada de la integral de una función integrable es la
-misma función. Si
+operaciones inversas: la derivada de la integral de una función continua es la
+misma función. Si $f$ es continua en $[a,b]$ y
 
 $$
 F(x) = \int_a^x f(t)\,dt
 $$
 
-entonces $\dfrac{dF(x)}{dx} = f(x)$ para todo $x \in [a,b]$.
+entonces $\dfrac{dF(x)}{dx} = f(x)$ para todo $x \in [a,b]$ (en los extremos,
+como derivada lateral).
 
 **Segundo teorema fundamental del cálculo.** Una integral definida se calcula
-con una antiderivada de la función. Sea $f(x)$ integrable en $[a,b]$ y sea
-$\dfrac{dF(x)}{dx} = f(x)$. Entonces:
+con una antiderivada de la función. Sea $f(x)$ continua en $[a,b]$ y sea $F$ una
+función con $\dfrac{dF(x)}{dx} = f(x)$. Entonces:
 
 $$
 \int_a^b f(x)\,dx = F(b) - F(a)
@@ -217,9 +228,12 @@ integrales definidas.
 
 Las integrales tienen muchas aplicaciones en ciencias e ingeniería, por ejemplo:
 
-- El cálculo de áreas y volúmenes.
-- El cálculo de la longitud de arco de una curva.
-- El cálculo del centro de gravedad de una región plana.
+- El área entre dos curvas, con $f(x)\geq g(x)$ en $[a,b]$: $A=\int_a^b
+  \left[f(x)-g(x)\right]dx$.
+- El volumen de un sólido de revolución alrededor del eje $x$: $V=\pi\int_a^b
+  f(x)^2\,dx$.
+- La longitud de arco de una curva $y=f(x)$: $L=\int_a^b \sqrt{1+f'(x)^2}\,dx$.
+- El centro de gravedad de una región plana.
 
 ## Integración numérica
 
@@ -227,14 +241,18 @@ La integración numérica reúne algoritmos que calculan el valor aproximado de 
 integral definida. Se usan cuando no se puede hallar la antiderivada de la
 función. Los métodos más conocidos son:
 
-- El método del trapecio.
-- El método de Simpson.
+- El método del trapecio. Con $\Delta x=\dfrac{b-a}{n}$ y $f_i=f(a+i\,\Delta
+  x)$: $\int_a^b f\,dx \approx \dfrac{\Delta
+  x}{2}\left(f_0+2f_1+\ldots+2f_{n-1}+f_n\right)$.
+- El método de Simpson, con $n$ par: $\int_a^b f\,dx \approx \dfrac{\Delta
+  x}{3}\left(f_0+4f_1+2f_2+\ldots+4f_{n-1}+f_n\right)$.
 - El método de Romberg.
 
 ## Integrales impropias
 
 Las integrales impropias son integrales definidas cuyo intervalo de integración
-no está acotado. Hay tres casos, según los límites de la integral.
+no está acotado, o cuyo integrando no está acotado en el intervalo. Para el
+intervalo no acotado hay tres casos, según los límites de la integral.
 
 La integral impropia de $f$ de $a$ hasta $+\infty$:
 
@@ -258,9 +276,17 @@ $$
 \end{aligned}
 $$
 
+Si el integrando no está acotado cerca de un extremo, se toma el límite hacia
+ese extremo. Por ejemplo:
+
+$$
+\int_0^1 \frac{dx}{\sqrt{x}} = \lim_{t\rightarrow 0^+}\int_t^1 \frac{dx}{\sqrt{x}}
+= \lim_{t\rightarrow 0^+}\left(2-2\sqrt{t}\right) = 2
+$$
+
 En cada caso se estudia la convergencia: la integral impropia converge cuando
 los límites existen, y diverge cuando un límite no existe o es infinito.
 
 ## Apuntes completos
 
-{{< pdf file="Ap-C2.v1.pdf" title="Apuntes de Cálculo II" >}}
+{{< pdf file="apuntes-calculo-2.pdf" title="Apuntes de Cálculo II" >}}

@@ -21,7 +21,7 @@ $$
 F(x, y, u, u_x, u_y, u_{xx}, u_{xy}, u_{yy}) = 0
 $$
 
-Un caso particular es la ecuación semilineal o cuasilineal:
+Un caso particular es la ecuación semilineal:
 
 $$
 a_{11} u_{xx} + 2 a_{12} u_{xy} + a_{22} u_{yy} + f(x, y, u, u_x, u_y) = 0
@@ -56,10 +56,10 @@ $$
 
 Una ecuación con coeficientes variables puede ser de distinto tipo en regiones
 diferentes de $\mathbb{R}^2$. Si cambiamos de coordenadas, $\xi = \xi(x,y)$ y
-$\eta = \eta(x,y)$, el tipo de ecuación no cambia.
+$\eta = \eta(x,y)$, con jacobiano no nulo, el tipo de ecuación no cambia (se
+demuestra al final del capítulo).
 
-**Definición.** Se denomina forma canónica de la ecuación diferencial (1), del
-tipo:
+**Definición.** Se denomina forma canónica de la ecuación (1), según su tipo, a:
 
 - **Hiperbólico**, a la expresión
 
@@ -116,11 +116,11 @@ tipo:
 
    - **Hiperbólico:** $\xi = \varphi(x,y)$, $\eta = \psi(x,y)$.
    - **Elíptico:** $\xi = \alpha(x,y)$, $\eta = \beta(x,y)$.
-   - **Parabólico:** $\xi = \delta(x,y)$, $\eta = \epsilon(x,y)$, donde
-     $\epsilon(x,y)$ es una función arbitraria de $C^1$ tal que
+   - **Parabólico:** $\xi = \delta(x,y)$, $\eta = \zeta(x,y)$, donde
+     $\zeta(x,y)$ es una función arbitraria de $C^1$ tal que
 
      $$
-     \begin{vmatrix} \delta_x & \delta_y \\ \epsilon_x & \epsilon_y \end{vmatrix} \neq 0
+     \begin{vmatrix} \delta_x & \delta_y \\ \zeta_x & \zeta_y \end{vmatrix} \neq 0
      $$
 
 ### Ejemplo
@@ -172,7 +172,8 @@ $$
 
   donde $\alpha(x,y) = x$ y $\beta(x,y) = \dfrac{2}{3} y^{3/2}$.
 
-- Si $y = 0$: $dx = 0$, entonces $x = c$ y $\delta(x,y) = x$.
+- Si $y = 0$: $dx = 0$, entonces $x = c$ y $\delta(x,y) = x$. Esta recta es
+  degenerada (parabólica) y no define un cambio de variables para el ejemplo.
 
 **Paso 3.** Cambio de variable para $y < 0$:
 
@@ -211,7 +212,32 @@ $$
 V_{\xi\eta} - \frac{V_\xi - V_\eta}{6(\xi - \eta)} = 0
 $$
 
-## Clasificación de las ecuaciones de la física matemática
+**Paso 3 bis.** Cambio de variable para $y > 0$:
+
+$$
+\xi = x, \qquad \eta = \frac{2}{3} y^{3/2}
+$$
+
+Con $V(\xi, \eta) = u(x,y)$ se tiene $\xi_x = 1$, $\xi_y = 0$, $\eta_x = 0$,
+$\eta_y = \sqrt{y}$, $\eta_{yy} = 1/(2\sqrt{y})$, de donde
+
+$$
+u_{xx} = V_{\xi\xi}, \qquad u_{yy} = y \, V_{\eta\eta} + \frac{V_\eta}{2\sqrt{y}}
+$$
+
+Reemplazamos en $y u_{xx} + u_{yy} = 0$ y dividimos entre $y$:
+
+$$
+V_{\xi\xi} + V_{\eta\eta} + \frac{V_\eta}{2 y^{3/2}} = 0
+$$
+
+Como $2 y^{3/2} = 3\eta$, la forma canónica elíptica es
+
+$$
+V_{\xi\xi} + V_{\eta\eta} + \frac{V_\eta}{3\eta} = 0
+$$
+
+## Cambio de variables en la forma general
 
 Sea
 
@@ -245,6 +271,40 @@ $$
 \bar{a}_{11} &= a_{11} \xi_x^2 + 2 a_{12} \xi_x \xi_y + a_{22} \xi_y^2 \\
 \bar{a}_{12} &= a_{11} \xi_x \eta_x + a_{12} (\xi_x \eta_y + \xi_y \eta_x) + a_{22} \xi_y \eta_y \\
 \bar{a}_{22} &= a_{11} \eta_x^2 + 2 a_{12} \eta_x \eta_y + a_{22} \eta_y^2 \\
-\bar{F}(\xi, \eta, V, V_\xi, V_\eta) &= \beta_1 V_\xi + \beta_2 V_\eta + \gamma V + \delta
+\bar{F}(\xi, \eta, V, V_\xi, V_\eta) &= \beta_1 V_\xi + \beta_2 V_\eta + \gamma V + \bar{f}
 \end{aligned}
 $$
+
+Los coeficientes $\beta_1$, $\beta_2$, $\gamma$ y $\bar{f}$ resultan de agrupar
+los términos de primer orden de (4) y los de (3).
+
+**El tipo no cambia.** Sea $J = \xi_x \eta_y - \xi_y \eta_x \neq 0$ el jacobiano
+del cambio. Las fórmulas de $\bar{a}_{ij}$ equivalen a $\bar{A} = M A M^T$, con
+
+$$
+A = \begin{pmatrix} a_{11} & a_{12} \\ a_{12} & a_{22} \end{pmatrix}, \qquad
+\bar{A} = \begin{pmatrix} \bar{a}_{11} & \bar{a}_{12} \\ \bar{a}_{12} & \bar{a}_{22} \end{pmatrix}, \qquad
+M = \begin{pmatrix} \xi_x & \xi_y \\ \eta_x & \eta_y \end{pmatrix}
+$$
+
+Como $\det M = J$, se cumple
+
+$$
+\bar{a}_{12}^2 - \bar{a}_{11} \bar{a}_{22} = J^2 (a_{12}^2 - a_{11} a_{22})
+$$
+
+y $\Delta$ conserva su signo.
+
+**Elección de $\xi$ y $\eta$.** El coeficiente $\bar{a}_{11}$ se anula si $\xi$
+cumple $a_{11} \xi_x^2 + 2 a_{12} \xi_x \xi_y + a_{22} \xi_y^2 = 0$, es decir,
+si las curvas $\xi = c$ son soluciones de la ecuación característica. Lo mismo
+vale para $\eta$ y $\bar{a}_{22}$. Por eso se toman como $\xi$ y $\eta$ las
+primeras integrales del algoritmo:
+
+- **Hiperbólico:** $\xi = \varphi$ y $\eta = \psi$ dan $\bar{a}_{11} =
+  \bar{a}_{22} = 0$ y $\bar{a}_{12} \neq 0$, que es la segunda forma canónica.
+- **Elíptico:** $\xi = \alpha$ y $\eta = \beta$ dan $\bar{a}_{11} =
+  \bar{a}_{22}$ y $\bar{a}_{12} = 0$, que es la forma canónica elíptica.
+- **Parabólico:** $\xi = \delta$ da $\bar{a}_{11} = 0$ y, como $\bar{a}_{12}^2 =
+  \bar{a}_{11} \bar{a}_{22} = 0$, también $\bar{a}_{12} = 0$. Queda solo
+  $\bar{a}_{22} V_{\eta\eta}$, la forma canónica parabólica.

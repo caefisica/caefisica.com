@@ -1,5 +1,5 @@
 ---
-title: "Electrostática"
+title: "Campo eléctrico y función delta"
 description:
   "El campo eléctrico de cargas puntuales y de distribuciones continuas, y la
   función delta de Dirac con sus propiedades."
@@ -15,30 +15,18 @@ types: ["física"]
 
 ## Campo eléctrico
 
-$$
-\boxed{d\vec{F} = \frac{1}{4\pi\varepsilon_0} \frac{dq \, dq'}{r^2} \hat{\mathbf{r}}}
-$$
-
-donde $\varepsilon_0 = 8{,}85 \times 10^{-12}\ \mathrm{C^2/(N \cdot m^2)}$ y
-$\mathbf{r} = \vec{r} - \vec{r}\,'$ es el vector separación, desde el punto
-fuente $\vec{r}\,'$ hasta el punto de observación $\vec{r}$.
-
-Si
+Sea $\mathbf{r} = \vec{r} - \vec{r}\,'$ el vector separación, desde el punto
+fuente $\vec{r}\,'$ hasta el punto de observación $\vec{r}$, con $r =
+\|\mathbf{r}\|$. La fuerza sobre una carga de prueba $Q$ en $\vec{r}$ debida a
+una carga $q$ en $\vec{r}\,'$ es
 
 $$
-\vec{F} = \frac{1}{4\pi\varepsilon_0} \frac{Q q}{r^2} \hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0} \frac{Q q}{r^3} \mathbf{r} = \frac{1}{4\pi\varepsilon_0} \frac{Q q}{\|\vec{r} - \vec{r}\,'\|^3} (\vec{r} - \vec{r}\,')
+\vec{F} = \frac{1}{4\pi\varepsilon_0} \frac{Q q}{r^2} \hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0} \frac{Q q}{\|\vec{r} - \vec{r}\,'\|^3} (\vec{r} - \vec{r}\,')
 $$
 
-y existieran varias cargas $q_i$, entonces
-
-$$
-\begin{aligned}
-\vec{F} &= \vec{F}_1 + \cdots = \frac{1}{4\pi\varepsilon_0} \left( \frac{q_1 Q}{r_1^2} \hat{\mathbf{r}}_1 + \frac{q_2 Q}{r_2^2} \hat{\mathbf{r}}_2 + \cdots \right) \\
-&= \frac{Q}{4\pi\varepsilon_0} \left( \frac{q_1}{r_1^2} \hat{\mathbf{r}}_1 + \frac{q_2}{r_2^2} \hat{\mathbf{r}}_2 + \cdots \right)
-\end{aligned}
-$$
-
-Definimos el campo eléctrico como
+con $\varepsilon_0$ la permitividad del vacío (capítulo anterior). Por el
+principio de superposición, con varias cargas $q_i$ la fuerza es la suma de las
+fuerzas individuales (capítulo anterior). Definimos el campo eléctrico como
 
 $$
 \vec{E}(\vec{r}) = \frac{1}{4\pi\varepsilon_0} \left( \frac{q_1}{r_1^2} \hat{\mathbf{r}}_1 + \frac{q_2}{r_2^2} \hat{\mathbf{r}}_2 + \cdots \right) = \frac{1}{4\pi\varepsilon_0} \sum_{i=1}^n \frac{q_i}{r_i^2} \hat{\mathbf{r}}_i
@@ -92,8 +80,8 @@ Según la geometría de la distribución:
 La función $\delta$ de Dirac no es propiamente una función, sino más bien una
 distribución. Fue introducida por Dirac, quien la denominó función impropia. La
 función delta de Dirac se introduce para representar cierto tipo de infinitos.
-Para manejar estos infinitos se introduce la cantidad $\delta$, que depende de
-un parámetro $x$:
+Para manejar estos infinitos se define $\delta(x)$ como un objeto que vale cero
+fuera del origen y diverge en él:
 
 $$
 \delta(x) = \begin{cases} 0 & \text{si } x \neq 0 \\ \infty & \text{si } x = 0 \end{cases}
@@ -123,7 +111,8 @@ $$
   H(x) = \begin{cases} 0 & \text{si } x < 0 \\ 1 & \text{si } x > 0 \end{cases}
   $$
 
-  o también
+  El valor $H(0)$ no importa para las integrales que siguen. Se suele tomar
+  $H(0) = 1/2$. También se escribe
 
   $$
   H(x - x_0) = \begin{cases} 0 & \text{si } x < x_0 \\ 1 & \text{si } x > x_0 \end{cases}
@@ -135,7 +124,7 @@ $$
   \delta(x - x_0) = \frac{d}{dx} H(x - x_0) = \begin{cases} 0 & \text{si } x \neq x_0 \\ \infty & \text{si } x = x_0 \end{cases}
   $$
 
-  Comprobando:
+  Comprobando, con $a, b > 0$ para que el intervalo contenga al origen:
 
   $$
   \int_{-a}^{b} f(x) \delta(x) \, dx = \int_{-a}^{b} f(x) H'(x) \, dx
@@ -151,7 +140,7 @@ $$
   \end{aligned}
   $$
 
-- $\delta(-x) = \delta(x)$ si la función es par:
+- $\delta(-x) = \delta(x)$, es decir, $\delta$ es siempre una función par:
 
   $$
   \begin{aligned}

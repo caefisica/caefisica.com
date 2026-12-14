@@ -2,10 +2,12 @@
 title: "Ondas gravitacionales"
 description:
   "Gravedad linealizada, el gauge de de Donder, las soluciones de onda plana con
-  sus dos polarizaciones, la desviación geodésica y la radiación por una fuente."
+  sus dos polarizaciones, la desviación geodésica, la radiación por una fuente,
+  la fórmula del cuadrupolo y la potencia radiada."
 lead:
   "Gravedad linealizada, el gauge de de Donder, las soluciones de onda plana con
-  sus dos polarizaciones, la desviación geodésica y la radiación por una fuente."
+  sus dos polarizaciones, la desviación geodésica, la radiación por una fuente,
+  la fórmula del cuadrupolo y la potencia radiada."
 date: 2023-05-06T00:00:00
 draft: false
 weight: 80
@@ -76,11 +78,11 @@ una ecuación de onda.
 
 ### Límite newtoniano
 
-En este límite $h_{\mu\nu}(\vec{x}, t) = h(\vec{x})$ (fuente estática):
+En este límite $h_{\mu\nu}(\vec{x}, t) = h_{\mu\nu}(\vec{x})$ (fuente estática):
 
 $$\square\bar{h}_{\mu\nu} = -16\pi G\, T_{\mu\nu} \quad\Rightarrow\quad \nabla^2\bar{h}_{\mu\nu} = -16\pi G\, T_{\mu\nu}.$$
 
-Escogiendo $\bar{h}_{00} = -4\Phi(\vec{x})$ y $\bar{h}_{0i} = h_{ij} = 0$:
+Escogiendo $\bar{h}_{00} = -4\Phi(\vec{x})$ y $\bar{h}_{0i} = \bar{h}_{ij} = 0$:
 
 $$-4\nabla^2\Phi(\vec{x}) = -16\pi G\rho \quad\Rightarrow\quad \nabla^2\Phi(\vec{x}) = 4\pi G\rho,$$
 
@@ -122,19 +124,20 @@ libertad de gauge
 
 $$\bar{h}_{\mu\nu} \to \bar{h}_{\mu\nu} + \partial_\mu\xi_\nu + \partial_\nu\xi_\mu,$$
 
-y para $\partial^\mu h_{\mu\nu} = 0$, $\xi_\mu$ satisface $\square\xi_\mu = 0$,
-con $\xi_\mu = \varepsilon_\mu e^{i\tilde{k}_\mu x^\mu}$. Entonces, para
-$\bar{h}_{\mu\nu} = A_{\mu\nu}e^{ik_\mu x^\mu}$, en el plano transverso:
+y para conservar $\partial^\mu\bar{h}_{\mu\nu} = 0$, $\xi_\mu$ satisface
+$\square\xi_\mu = 0$, con $\xi_\mu = \varepsilon_\mu e^{i\tilde{k}_\mu x^\mu}$.
+Entonces, para $\bar{h}_{\mu\nu} = A_{\mu\nu}e^{ik_\mu x^\mu}$, en el plano
+transverso:
 
 $$A_{\mu\nu} \to A_{\mu\nu} + i(\tilde{k}_\mu\varepsilon_\nu + \tilde{k}_\nu\varepsilon_\mu - \tilde{k}^\sigma\varepsilon_\sigma\eta_{\mu\nu}),$$
 
 por lo que podemos escoger $A_{0\mu} = 0$ y $A^\mu_\mu = 0$, condiciones que
 dejan a $A_{\mu\nu}$ en el **gauge transverso y sin traza** (TT).
 
-Las soluciones para $\bar{h}_{\mu\nu}$ en este gauge, en la dirección $\hat{z}$,
-se escriben como
+En este gauge $\bar{h}_{\mu\nu} = h_{\mu\nu}$, porque la traza es nula. Las
+soluciones en la dirección $\hat{z}$ se escriben como
 
-$$\bar{h}^{TT}_{\mu\nu}(t, z) = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & h_+ & h_\times & 0 \\ 0 & h_\times & -h_+ & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}\cos\bigl(\omega(t - z)\bigr).$$
+$$h^{TT}_{\mu\nu}(t, z) = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & h_+ & h_\times & 0 \\ 0 & h_\times & -h_+ & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}\cos\bigl(\omega(t - z)\bigr).$$
 
 En términos del elemento de línea $\mathrm{d}s^2$:
 
@@ -144,10 +147,10 @@ En general, podemos introducir el proyector $\Lambda_{ijkl}$ de la forma
 
 $$\Lambda_{ijkl}(\hat{n}) = P_{ik}P_{jl} - \frac{1}{2}P_{ij}P_{kl},\quad P_{il} = \delta_{il} - n_i n_l.$$
 
-Este proyector permite encontrar $\bar{h}^{TT}_{ij}$ en el gauge transverso sin
-traza dada una solución de onda plana $h_{\mu\nu}$ en el gauge de de Donder:
+Este proyector permite encontrar $h^{TT}_{ij}$ en el gauge transverso sin traza
+dada una solución de onda plana $\bar{h}_{\mu\nu}$ en el gauge de de Donder:
 
-$$h^{TT}_{ij} = \Lambda_{ijkl}h_{kl}.$$
+$$h^{TT}_{ij} = \Lambda_{ijkl}\bar{h}_{kl}.$$
 
 $\Lambda_{ijkl}$ satisface las siguientes propiedades:
 
@@ -158,7 +161,7 @@ $\Lambda_{ijkl}$ satisface las siguientes propiedades:
 Para estudiar el efecto de una onda gravitacional sobre varias partículas usamos
 la ecuación de la desviación geodésica:
 
-$$\frac{D^2 B^\mu}{D\tau^2} = -R^\mu_{\nu\rho\sigma}U^\nu U^\sigma B^\rho \quad\text{con}\quad \frac{D}{D\tau} = T^\alpha\nabla_\alpha,$$
+$$\frac{D^2 B^\mu}{D\tau^2} = -R^\mu_{\nu\rho\sigma}U^\nu U^\sigma B^\rho \quad\text{con}\quad \frac{D}{D\tau} = U^\alpha\nabla_\alpha,$$
 
 donde $B^\mu$ es el vector de separación entre geodésicas vecinas. A primer
 orden en $h$, aproximamos $U^\mu \simeq (1, 0, 0, 0)$ y $\mathrm{d}\tau \approx
@@ -176,7 +179,9 @@ $h_{\mu\nu}$:
 
 $$\frac{d^2 B^\mu}{dt^2} = \frac{1}{2}\frac{d^2 h^\mu_\rho}{dt^2}B^\rho.$$
 
-En el plano $z = 0$, para $h_{\mu\rho} = A^{(+)}_{\mu\rho}e^{i\omega t}$:
+En el plano $z = 0$, para $h_{\mu\rho} = A^{(+)}_{\mu\rho}e^{i\omega t}$, donde
+$A^{(+)}_{\mu\rho}$ es la amplitud de la polarización más: sus únicas
+componentes no nulas son $A^{(+)}_{11} = -A^{(+)}_{22} = h_+$:
 
 $$\begin{aligned} \frac{d^2 B^1}{dt^2} &= -\frac{\omega^2}{2}h_+ e^{i\omega t}B^1, \\ \frac{d^2 B^2}{dt^2} &= +\frac{\omega^2}{2}h_+ e^{i\omega t}B^2, \end{aligned}$$
 
@@ -190,7 +195,7 @@ $(B^1(0))^2 + (B^2(0))^2 = R^2$, entonces, como $B^1$ y $B^2$ son separables en
 la ecuación de la desviación geodésica, el modo $h_+$ corresponde a oscilaciones
 de estas geodésicas de la forma:
 
-{{< img src="polarizacion-onda.png" alt="Un anillo de partículas de prueba que se deforma en elipses alternadas cuando pasa una onda gravitacional de polarización más." caption="Oscilación de un anillo de partículas al pasar una onda gravitacional. (Sean Carroll)" class="mx-auto block w-2/3" >}}
+{{< svg src="polarizacion-onda.typ" alt="Un anillo de partículas de prueba que se deforma en elipses alternadas cuando pasa una onda gravitacional de polarización más." caption="Anillo de partículas de prueba en siete instantes sucesivos al pasar una onda gravitacional de polarización más." >}}
 
 Adicionalmente, como en electromagnetismo, es posible definir la polarización
 circular derecha o izquierda usando
@@ -204,90 +209,107 @@ homogénea de $h_{\mu\nu}$:
 
 $$\square\bar{h}_{\mu\nu} = -16\pi G\, T_{\mu\nu},\quad \bar{h}_{\mu\nu} = h_{\mu\nu} - \frac{1}{2}\eta_{\mu\nu}h.$$
 
-Para una fuente de materia moviéndose a velocidades no relativistas, la solución
-viene dada por
+La solución retardada viene dada por
 
 $$\bar{h}_{\mu\nu}(t, \vec{x}) = 4G\int_\Sigma \mathrm{d}^3 y\, \frac{T_{\mu\nu}(t_r, \vec{y})}{|\vec{x} - \vec{y}|},$$
 
-donde $\Sigma$ es la región donde $T_{\mu\nu}$ está definido y $t_r$ es el
-**tiempo retardado**, que aparece al encontrar la función de Green del problema
-homogéneo:
+donde $\Sigma$ es la región donde $T_{\mu\nu}$ no se anula y $t_r$ es el
+**tiempo retardado**, que aparece al encontrar la función de Green del operador
+$\square$:
 
 $$t_r = t - |\vec{x} - \vec{y}|.$$
 
-{{< img src="cono-retardado.png" alt="Geometría del cono de luz pasado del punto de observación: la fuente se integra sobre la sección del cono retardado." caption="Geometría del cono de luz en el pasado del punto de observación. (Michele Maggiore)" class="mx-auto block w-2/3" >}}
+{{< svg src="cono-retardado.typ" alt="Cono de luz pasado del punto de observación P: corta el cilindro de la región fuente Σ en el tiempo retardado t_r." caption="Cono de luz pasado del punto P y su corte con la región fuente en el tiempo retardado." >}}
 
-La función de Green del problema homogéneo es
+La función de Green retardada, con la convención $\square G(x - y) =
+\delta^4(x - y)$, es
 
-$$G(x - y) = -\frac{1}{4\pi}\frac{1}{|\vec{x} - \vec{y}|}\, \delta(t_r - t).$$
+$$G(x - y) = -\frac{1}{4\pi}\frac{\delta(t' - t_r)}{|\vec{x} - \vec{y}|},$$
 
-La cantidad $|\vec{x} - \vec{y}|$ se puede expandir:
+donde $t'$ es el tiempo de la fuente. Integrando $-16\pi G\, T_{\mu\nu}(t',
+\vec{y})$ contra $G$ sobre $t'$ y $\vec{y}$ se obtiene la solución anterior. (En
+el límite estático, $G \to -1/(4\pi|\vec{x} - \vec{y}|)$ y $\nabla^2 G =
+\delta^3$.)
 
-$$\begin{aligned} |\vec{x} - \vec{y}| &= r - \frac{\vec{x}\cdot\vec{y}}{r} \quad\text{con}\quad r = |\vec{x}| \gg d, \\ \frac{1}{|\vec{x} - \vec{y}|} &= \frac{1}{r} + \frac{\vec{x}\cdot\vec{y}}{r^3} + \mathcal{O}\left(\frac{d^2}{r}\right), \end{aligned}$$
+Sea $d$ el tamaño de la fuente y $r = |\vec{x}| \gg d$. Con $\hat{n} =
+\vec{x}/r$, la cantidad $|\vec{x} - \vec{y}|$ se puede expandir:
 
-donde $d$ es el tamaño de la fuente. Además,
+$$\begin{aligned} |\vec{x} - \vec{y}| &= r - \hat{n}\cdot\vec{y} + \mathcal{O}\left(\frac{d^2}{r}\right), \\ \frac{1}{|\vec{x} - \vec{y}|} &= \frac{1}{r}\left[1 + \mathcal{O}\left(\frac{d}{r}\right)\right]. \end{aligned}$$
 
-$$T_{\mu\nu}(t_r, \vec{y}) = T_{\mu\nu}(t - r, \vec{y}) + \frac{d}{dt}T_{\mu\nu}(t - r, \vec{y})\, \frac{\vec{x}\cdot\vec{y}}{r},$$
+Además, a primer orden en $d$,
 
-expansión válida si $\dot{T}_{\mu\nu} \ll T_{\mu\nu}$. A primer orden:
+$$T_{\mu\nu}(t_r, \vec{y}) = T_{\mu\nu}(t - r, \vec{y}) + \dot{T}_{\mu\nu}(t - r, \vec{y})\, \hat{n}\cdot\vec{y} + \cdots,$$
 
-$$\bar{h}_{\mu\nu}(t, \vec{x}) = \frac{4G}{r}\int_\Sigma \mathrm{d}^3 y\, T_{\mu\nu}(t - r, \vec{y}) + \mathcal{O}\left(\left(\frac{d}{r}\right)^2\right),$$
+expansión válida si $\dot{T}_{\mu\nu}\, d \ll T_{\mu\nu}$, es decir, si la
+fuente se mueve con velocidades $v \ll 1$. Al orden dominante en $d/r$ y en $v$:
+
+$$\bar{h}_{\mu\nu}(t, \vec{x}) = \frac{4G}{r}\int_\Sigma \mathrm{d}^3 y\, T_{\mu\nu}(t - r, \vec{y}),$$
 
 y las componentes espaciales de $\bar{h}_{\mu\nu}$ son
 
-$$\bar{h}_{ij}(t, \vec{x}) \approx \frac{4G}{r}\int_\Sigma \mathrm{d}^3 y\, T_{ij}(t - r, \vec{y}).$$
+$$\bar{h}_{ij}(t, \vec{x}) = \frac{4G}{r}\int_\Sigma \mathrm{d}^3 y\, T_{ij}(t - r, \vec{y}).$$
 
-Escribiendo $T_{ij}$ en términos de derivadas:
+Para escribir $\int T^{ij}$ en términos de la densidad de energía, derivamos
+respecto a $y^k$:
 
-$$\begin{aligned} T_{ij} &= T_{ik}\delta^k_j + \partial^k T_{ik}\, y_j - \partial^k T_{ik}\, y_j \\ &= T_{ik}\partial^k y_j + \partial^k T_{ik}\, y_j - \partial^k T_{ik}\, y_j \\ &= \partial^k(T_{ik}y_j) - \partial^k T_{ik}\, y_j. \end{aligned}$$
+$$\partial_k(T^{ik}y^j) = T^{ij} + y^j\partial_k T^{ik}.$$
+
+La conservación $\partial_\mu T^{\mu\nu} = 0$ da $\partial_k T^{ik} =
+-\partial_t T^{0i}$. Como la fuente es compacta, el término de superficie de
+$\partial_k(T^{ik}y^j)$ se anula al integrar sobre $\Sigma$ y
+
+$$\int_\Sigma T^{ij}\, \mathrm{d}^3 y = \int_\Sigma y^j\,\partial_t T^{0i}\, \mathrm{d}^3 y = \frac{d}{dt}\int_\Sigma T^{0i}y^j\, \mathrm{d}^3 y.$$
+
+Como $T^{ij}$ es simétrico, podemos simetrizar en $ij$. Repitiendo el argumento
+con $\partial_k(T^{0k}y^iy^j) = T^{0i}y^j + T^{0j}y^i + y^iy^j\partial_k T^{0k}$
+y $\partial_k T^{0k} = -\partial_t T^{00}$:
+
+$$\int_\Sigma T^{ij}\, \mathrm{d}^3 y = \frac{1}{2}\frac{d}{dt}\int_\Sigma\left(T^{0i}y^j + T^{0j}y^i\right)\mathrm{d}^3 y = \frac{1}{2}\frac{d^2}{dt^2}\int_\Sigma T^{00}y^iy^j\, \mathrm{d}^3 y.$$
+
+### Fórmula del cuadrupolo
+
+Definimos el segundo momento de la densidad de energía
+
+$$I_{ij}(t) = \int_\Sigma T^{00}(t, \vec{y})\, y^iy^j\, \mathrm{d}^3 y.$$
+
+Entonces
+
+$$\bar{h}_{ij}(t, \vec{x}) = \frac{2G}{r}\,\ddot{I}_{ij}(t_r), \qquad t_r = t - r.$$
+
+Proyectando con $\Lambda_{ijkl}(\hat{n})$, que elimina la traza, se obtiene la
+**fórmula del cuadrupolo**:
+
+$$h^{TT}_{ij}(t, \vec{x}) = \frac{2G}{r}\,\ddot{I}^{TT}_{ij}(t_r).$$
+
+La onda tiene amplitud $\propto 1/r$ y su fuente es la variación del cuadrupolo
+de masa. La conservación de la energía y del momento impide la radiación de
+monopolo y de dipolo.
+
+La potencia total radiada, promediada sobre varios periodos, es
+
+$$P = \frac{G}{5}\left\langle \frac{d^3Q_{ij}}{dt^3}\frac{d^3Q^{ij}}{dt^3}\right\rangle,$$
+
+con el cuadrupolo reducido $Q_{ij} = I_{ij} - \frac{1}{3}\delta_{ij}I$ e $I =
+I_{kk}$. Se obtiene integrando el flujo de energía de la onda sobre una esfera
+de radio $r$.
+
+### Evidencia observacional
+
+En 1974, Hulse y Taylor descubrieron el púlsar binario PSR B1913+16. El
+acortamiento de su período orbital, medido durante décadas, coincide con la
+pérdida de energía por ondas gravitacionales que predice la fórmula del
+cuadrupolo. En 2015, el observatorio LIGO detectó por primera vez una onda
+gravitacional directamente, la señal GW150914 de la fusión de dos agujeros
+negros.
 
 ## Problemas
 
-1. **Parámetros en inflación.** Derive algunas identidades útiles que involucran
-   los parámetros de desaceleración durante la inflación en tiempo conforme
-   $\tau$.
-
-   1. Demuestre que $\frac{d}{d\tau}\left(\frac{1}{aH}\right) = \varepsilon -
-      1$.
-   2. Muestre que el factor de Hubble satisface $4\pi G\dot{\varphi}^2 =
-      \varepsilon H^2$.
-   3. Usando las definiciones de $\varepsilon$ y $\delta$, demuestre que
-      $\frac{d\varepsilon}{dt} = -2aH\varepsilon(\varepsilon + \delta)$.
-   4. Exprese los parámetros de desaceleración $\varepsilon$ y $\delta$ en
-      términos del potencial $V$ y sus derivadas respecto a $\varphi$. Demuestre
-      que $$\varepsilon = \frac{1}{16\pi G}\left(\frac{V'}{V}\right)^2, \quad \delta = -\varepsilon + \frac{1}{8\pi G}\frac{V''}{V},$$
-      donde las primas denotan derivadas respecto a $\varphi$.
-
-2. **Usando el campo de Higgs como inflatón.** Estudiemos si el campo de Higgs
-   puede usarse para inflación.
-
-   1. Sea el potencial del bosón de
-      Higgs $$V(\varphi) = \lambda(\varphi^2 - v^2)^2,$$ donde $v =
-      246\ \mathrm{GeV}$. Dibuje el potencial e indique las regiones donde
-      podría ocurrir la inflación de lento decaimiento (_slow-roll_). Calcule
-      los parámetros de lento decaimiento $\varepsilon_V \equiv
-      \frac{1}{2}M_{pl}^2(V'/V)^2$ y $\eta_V \equiv M_{pl}^2(V''/V)$.
-   2. Considere la región $0 < \varphi < v$. Dibuje $\varepsilon_V(\varphi)$ y
-      $\eta_V(\varphi)$ entre $\varphi = 0$ y $\varphi = v$. ¿Existe una región
-      donde ambas condiciones de lento decaimiento se cumplen simultáneamente?
-   3. Ahora observe el régimen $\varphi \gg v$. Demuestre que
-      $\varepsilon_V(\varphi)$ y $\eta_V(\varphi)$ se vuelven independientes de
-      $v$. ¿Para qué valores de campo ocurre la inflación? Determine los valores
-      de campo al final de la inflación ($\varphi_E$) y $N_* \simeq 60$ e-dobles
-      antes ($\varphi_*$). Puede asumir que $\varphi_* \gg \varphi_E$.
-   4. Calcule la amplitud del espectro de potencia de las fluctuaciones
-      escalares en $\varphi_*$. Exprese su respuesta en términos de $N_*$ y la
-      masa del bosón de Higgs $m_H$.
-   5. Estime el valor de $m_H$ requerido para igualar la amplitud escalar
-      observada $\Delta_s^2 = 2\times10^{-9}$. Compárelo con la masa anunciada
-      del bosón de Higgs, $m_H = 125\ \mathrm{GeV}$.
-
-3. **Ondas gravitacionales en el vacío.** Para una descripción perturbativa de
-   la gravedad, considere un sistema de coordenadas $(U, x)$ del espacio-tiempo
+1. **Ondas gravitacionales en el vacío.** Para una descripción perturbativa de
+   la gravedad, considere un sistema de coordenadas $x^\mu$ del espacio-tiempo
    $M$ en el que la métrica toma la forma $g_{\mu\nu} = \eta_{\mu\nu} +
-   h_{\mu\nu}$, donde $\eta$ es la métrica plana de Minkowski, y limitemos
-   nuestro interés a un sistema de coordenadas donde el régimen de gravedad
-   débil se traduce en $\|h_{\mu\nu}\| \ll 1$.
+   h_{\mu\nu}$, donde $\eta$ es la métrica plana de Minkowski, y limite su
+   interés a un sistema de coordenadas donde el régimen de gravedad débil se
+   traduce en $\|h_{\mu\nu}\| \ll 1$.
 
    1. Muestre que $g^{\mu\nu} = \eta^{\mu\nu} - h^{\mu\nu}$.
    2. Muestre que los símbolos de Christoffel se
@@ -295,7 +317,7 @@ $$\begin{aligned} T_{ij} &= T_{ik}\delta^k_j + \partial^k T_{ik}\, y_j - \partia
    3. Muestre luego que, al orden en el que
       trabajamos, $$R_{\mu\nu} = \frac{1}{2}(\partial_\sigma\partial_\nu h^\sigma_\mu +\partial_\sigma\partial_\mu h^\sigma_\nu - \partial_\mu\partial_\nu h -\square h_{\mu\nu}),$$
       con $h = \eta^{\mu\nu}h_{\mu\nu} = h^\mu_\mu$ y $\square$ el
-      D'Alambertiano del espacio plano, $\square = -\partial_t^2 +
+      d'alembertiano del espacio plano, $\square = -\partial_t^2 +
       \partial_x^2 + \partial_y^2 + \partial_z^2$.
    4. Demuestre que esto puede reescribirse
       como $$R_{\mu\nu} = \frac{1}{2}(\partial_\mu\partial^\lambda \bar{h}_{\lambda\nu} + \partial_\nu\partial^\lambda \bar{h}_{\lambda\mu} - \square h_{\mu\nu}),$$
@@ -319,25 +341,24 @@ $$\begin{aligned} T_{ij} &= T_{ik}\delta^k_j + \partial^k T_{ik}\, y_j - \partia
       una solución de la ecuación de Einstein linealizada en el vacío si $k$ es
       tipo luz.
 
-4. **Radiación cuadrupolar en órbitas circulares.** Consideramos un sistema
-   binario con masas $m_1$ y $m_2$, donde la coordenada relativa realiza un
-   movimiento circular. Asumimos que el movimiento orbital está dado y
-   descuidamos la retroacción (_backreaction_) debida a la emisión de ondas
-   gravitacionales. Dadas las ecuaciones paramétricas de la órbita en el plano
-   $(x,
+2. **Radiación cuadrupolar en órbitas circulares.** Considere un sistema binario
+   con masas $m_1$ y $m_2$, donde la coordenada relativa realiza un movimiento
+   circular. Suponga que el movimiento orbital está dado y desprecie la reacción
+   de la emisión de ondas gravitacionales sobre la órbita. Dadas las ecuaciones
+   paramétricas de la órbita en el plano $(x,
    y)$: $$\begin{aligned} x_0(t) &= R\cos\left(\omega_s t + \frac{\pi}{2}\right), \\ y_0(t) &= R\sin\left(\omega_s t + \frac{\pi}{2}\right), \\ z_0(t) &= 0, \end{aligned}$$
    encuentre:
 
-5. Las componentes del tensor segundo momento de masa $M^{ij}$.
-6. Las amplitudes de polarización de las ondas gravitacionales $h_\times$,
-   $h_+$.
+   1. Las componentes del tensor segundo momento de masa $I_{ij}$.
+   2. Las amplitudes de polarización de las ondas gravitacionales $h_\times$,
+      $h_+$.
 
-7. **Momento angular de las ondas gravitacionales.** A partir de la acción de
+3. **Momento angular de las ondas gravitacionales.** A partir de la acción de
    Einstein-Hilbert, obtenga para una perturbación de la métrica $g_{\mu\nu} =
-   \eta_{\mu\nu} +
-   h_{\mu\nu}$: $$S_E = -\frac{c^3}{64\pi G}\int \mathrm{d}^4 x\, \bigl[\partial_\mu h_{\alpha\beta}\partial^\mu h^{\alpha\beta} - \partial_\mu h\, \partial^\mu h + 2\partial_\mu h^{\mu\nu}\partial_\nu h - 2\partial_\mu h^{\mu\nu}\partial_\rho h^\rho_\nu\bigr].$$
+   \eta_{\mu\nu} + h_{\mu\nu}$ (con $c =
+   1$): $$S_E = -\frac{1}{64\pi G}\int \mathrm{d}^4 x\, \bigl[\partial_\mu h_{\alpha\beta}\partial^\mu h^{\alpha\beta} - \partial_\mu h\, \partial^\mu h + 2\partial_\mu h^{\mu\nu}\partial_\nu h - 2\partial_\mu h^{\mu\nu}\partial_\rho h^\rho_\nu\bigr].$$
    Extraiga la siguiente expresión usando los grados de libertad
-   físicos: $$\mathcal{L} = -\frac{c^4}{64\pi G}\, \partial_\mu h^{TT}_{ij}\, \partial^\mu h^{TT}_{ij}.$$
+   físicos: $$\mathcal{L} = -\frac{1}{64\pi G}\, \partial_\mu h^{TT}_{ij}\, \partial^\mu h^{TT}_{ij}.$$
    Usando el teorema de Noether, derive la expresión para el momento angular de
    una onda
-   gravitacional: $$J^i = \frac{c^2}{32\pi G}\int \mathrm{d}^3 x \left[-\varepsilon^{ikl}h^{TT}_{ab}x^k\partial^l h^{TT}_{ab} + 2\varepsilon^{ikl}h^{TT}_{ak}\dot{h}^{TT}_{al}\right].$$
+   gravitacional: $$J^i = \frac{1}{32\pi G}\int \mathrm{d}^3 x \left[-\varepsilon^{ikl}h^{TT}_{ab}x^k\partial^l h^{TT}_{ab} + 2\varepsilon^{ikl}h^{TT}_{ak}\dot{h}^{TT}_{al}\right].$$

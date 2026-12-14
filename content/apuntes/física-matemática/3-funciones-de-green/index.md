@@ -1,11 +1,13 @@
 ---
-title: "Fórmulas y método de Green"
+title: "Funciones de Green"
 description:
   "Las tres fórmulas de Green, la solución fundamental de la ecuación de
-  Laplace, la función de Green y el método de las imágenes."
+  Laplace, la función de Green y el método de las imágenes en el semiplano y el
+  semiespacio."
 lead:
   "Las tres fórmulas de Green, la solución fundamental de la ecuación de
-  Laplace, la función de Green y el método de las imágenes."
+  Laplace, la función de Green y el método de las imágenes en el semiplano y el
+  semiespacio."
 date: 2026-12-14T00:00:00-05:00
 draft: false
 weight: 30
@@ -25,7 +27,7 @@ es, en el punto $M(x_1^0, \ldots, x_N^0)$, una ecuación del tipo elíptico si, 
 este punto, la forma cuadrática
 
 $$
-\sum_{i,j = 1}^N a_{ij}(x_1^0, \ldots, x_N^0) \xi_i \xi_j = 0
+\sum_{i,j = 1}^N a_{ij}(x_1^0, \ldots, x_N^0) \xi_i \xi_j
 $$
 
 tiene signo definido. La ecuación elíptica más simple es la ecuación de Laplace:
@@ -34,9 +36,8 @@ $$
 \nabla^2 u = \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2} = 0
 $$
 
-**Definición.** La función $u(M)$, continua en $\mathcal{D}$ junto con sus
-primeras derivadas hasta el segundo orden y que satisface la ecuación de
-Laplace, se denomina **armónica**.
+**Definición.** Una función $u(M)$ de clase $C^2(\Omega)$ que satisface la
+ecuación de Laplace en $\Omega$ se denomina **armónica**.
 
 **Ejemplo.** En coordenadas esféricas:
 
@@ -55,23 +56,23 @@ $$
 Dadas las condiciones para que se cumpla la fórmula de Gauss:
 
 $$
-\int_{\mathcal{D}} \operatorname{div} \vec{A} \, d\Omega = \oint_{\partial \mathcal{D}} \vec{n} \cdot \vec{A} \, d\sigma \tag{1}
+\int_{\Omega} \operatorname{div} \vec{A} \, dV = \oint_{\partial \Omega} \vec{n} \cdot \vec{A} \, d\sigma \tag{1}
 $$
 
-y que en $\mathcal{D}$ están definidas las funciones $u$, $v$ tales que $u, v
-\in C^{(1)}(\bar{\mathcal{D}}) \cap C^{(2)}(\mathcal{D})$. Además se tiene el
-operador diferencial
+y que en $\Omega$ están definidas las funciones $u$, $v$ tales que $u, v \in
+C^{(1)}(\bar{\Omega}) \cap C^{(2)}(\Omega)$. Además se tiene el operador
+diferencial
 
 $$
 \mathcal{L} u = \operatorname{div}(k \nabla u) - q u
 $$
 
-donde $k, q \in C(\bar{\mathcal{D}})$.
+donde $k, q \in C(\bar{\Omega})$.
 
 Veamos la integral
 
 $$
-\int_{\mathcal{D}} v \mathcal{L} u \, d\Omega = \int_{\mathcal{D}} v \operatorname{div}(k \nabla u) \, d\Omega - \int_{\mathcal{D}} q v u \, d\Omega
+\int_{\Omega} v \mathcal{L} u \, dV = \int_{\Omega} v \operatorname{div}(k \nabla u) \, dV - \int_{\Omega} q v u \, dV
 $$
 
 Considerando que
@@ -83,44 +84,44 @@ $$
 obtenemos la **primera fórmula de Green**, utilizando la ecuación (1):
 
 $$
-\begin{aligned}
-\int_{\mathcal{D}} v \mathcal{L} u \, d\Omega &= \oint_{\partial \mathcal{D}} k v \, \vec{n} \cdot \nabla u \, d\sigma - \int_{\mathcal{D}} (k \nabla u \cdot \nabla v - q v u) \, d\Omega \\
-\int_{\mathcal{D}} v \mathcal{L} u \, d\Omega &= \int_{\partial \mathcal{D}} k v \frac{\partial u}{\partial n} \, d\sigma - \int_{\mathcal{D}} (k \nabla u \cdot \nabla v - q v u) \, d\Omega
-\end{aligned} \tag{2}
+\int_{\Omega} v \mathcal{L} u \, dV = \oint_{\partial \Omega} k v \frac{\partial u}{\partial n} \, d\sigma - \int_{\Omega} (k \nabla u \cdot \nabla v + q v u) \, dV \tag{2}
 $$
 
 En (2), si reemplazamos $u$ por $v$ y $v$ por $u$, entonces:
 
 $$
-\int_{\mathcal{D}} u \mathcal{L} v \, d\Omega = \int_{\partial \mathcal{D}} k u \frac{\partial v}{\partial n} \, d\sigma - \int_{\mathcal{D}} (k \nabla u \cdot \nabla v - q v u) \, d\Omega \tag{3}
+\int_{\Omega} u \mathcal{L} v \, dV = \oint_{\partial \Omega} k u \frac{\partial v}{\partial n} \, d\sigma - \int_{\Omega} (k \nabla u \cdot \nabla v + q v u) \, dV \tag{3}
 $$
 
-Restamos las ecuaciones (3) y (2) para obtener la **segunda fórmula de Green**:
+Restamos la ecuación (3) de la (2) para obtener la **segunda fórmula de Green**:
 
 $$
-\int_{\mathcal{D}} (v \mathcal{L} u - u \mathcal{L} v) \, d\Omega = \int_{\partial \mathcal{D}} k \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
+\int_{\Omega} (v \mathcal{L} u - u \mathcal{L} v) \, dV = \oint_{\partial \Omega} k \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
 $$
 
 Para el operador de Laplace, cuando $k = 1$ y $q = 0$ tendremos lo siguiente:
 
 $$
-\int_{\mathcal{D}} v \nabla^2 u \, d\Omega = \int_{\partial \mathcal{D}} v \frac{\partial u}{\partial n} \, d\sigma - \int_{\mathcal{D}} \nabla u \cdot \nabla v \, d\Omega
+\int_{\Omega} v \nabla^2 u \, dV = \oint_{\partial \Omega} v \frac{\partial u}{\partial n} \, d\sigma - \int_{\Omega} \nabla u \cdot \nabla v \, dV
 $$
 
 $$
-\int_{\mathcal{D}} (v \nabla^2 u - u \nabla^2 v) \, d\Omega = \int_{\partial \mathcal{D}} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
+\int_{\Omega} (v \nabla^2 u - u \nabla^2 v) \, dV = \oint_{\partial \Omega} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
 $$
 
 ## Solución fundamental de la ecuación de Laplace
 
 **Definición.** Se denomina solución fundamental de la ecuación de Laplace en
-$\mathbb{R}^n$ a la función
+$\mathbb{R}^n$ a la función radial $E(x, \xi)$ que cumple $\nabla^2 E =
+\delta(x, \xi)$:
 
 $$
 E(x, \xi) = \begin{cases} \dfrac{1}{2\pi} \ln \|\xi - x\| & n = 2 \\ -\dfrac{1}{\omega_n (n - 2) \|\xi - x\|^{n-2}} & n \geq 3 \end{cases}
 $$
 
-donde $\omega_n$ es el área de la esfera $n$-dimensional.
+donde $\omega_n$ es el área de la esfera unidad de $\mathbb{R}^n$. En todo el
+capítulo se usa la convención $\nabla^2 E = \delta$, de modo que $E$ es negativa
+para $n = 3$.
 
 ### Tercera fórmula de Green
 
@@ -128,66 +129,64 @@ La solución fundamental de la ecuación de Laplace para $n = 3$, en el punto
 $M_0$, es
 
 $$
-v(M, M_0) = \frac{1}{4\pi R_{M M_0}}
+v(M, M_0) = -\frac{1}{4\pi R_{M M_0}}
 $$
 
-Consideremos que $M_0$ es un punto interior de $\mathcal{D}$:
+Consideremos que $M_0$ es un punto interior de $\Omega$:
 
 - $\Sigma_\varepsilon$ es la esfera de radio $\varepsilon$ con centro en $M_0$.
 - $K_\varepsilon^{M_0}$ es una bola con frontera $\Sigma_\varepsilon$.
 
-En $\mathcal{D} \setminus K_\varepsilon^{M_0}$, aplicamos la segunda fórmula de
-Green para $u \in C^{(2)}(\mathcal{D}) \cap C^{(1)}(\bar{\mathcal{D}})$ y la
-función $v(M, M_0)$:
+En $\Omega \setminus K_\varepsilon^{M_0}$ la función $v$ es armónica. Aplicamos
+la segunda fórmula de Green para $u \in C^{(2)}(\Omega) \cap
+C^{(1)}(\bar{\Omega})$ y la función $v(M, M_0)$:
 
 $$
-\int_{\mathcal{D} \setminus K_\varepsilon^{M_0}} (v \nabla^2 u - u \nabla^2 v) \, d\Omega = \int_{\partial \mathcal{D}} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma - \int_{\Sigma_\varepsilon} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
+\int_{\Omega \setminus K_\varepsilon^{M_0}} v \nabla^2 u \, dV = \oint_{\partial \Omega} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma - \oint_{\Sigma_\varepsilon} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
 $$
 
-En $\Sigma_\varepsilon$:
+En $\Sigma_\varepsilon$, con $\vec{n}$ radial y saliente de la bola (la normal
+exterior de la región es $-\vec{n}$, de ahí el signo menos):
 
 $$
-v|_{\Sigma_\varepsilon} = \frac{1}{4\pi\varepsilon}, \qquad \left. \frac{\partial v}{\partial n} \right|_{\Sigma_\varepsilon} = -\left. \frac{\partial}{\partial r} \left( \frac{1}{4\pi r} \right) \right|_{r = \varepsilon} = \frac{1}{4\pi\varepsilon^2}
+v|_{\Sigma_\varepsilon} = -\frac{1}{4\pi\varepsilon}, \qquad \left. \frac{\partial v}{\partial n} \right|_{\Sigma_\varepsilon} = \left. \frac{\partial}{\partial r} \left( -\frac{1}{4\pi r} \right) \right|_{r = \varepsilon} = \frac{1}{4\pi\varepsilon^2}
 $$
 
-Utilizando el teorema del valor medio, obtenemos
+Utilizando el teorema del valor medio para integrales, con $M^*, M^{**} \in
+\Sigma_\varepsilon$, obtenemos
 
 $$
 \begin{aligned}
-\oint_{\Sigma_\varepsilon} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma &= \frac{1}{4\pi} \oint_{\Sigma_\varepsilon} \left( \frac{1}{\varepsilon} \frac{\partial u}{\partial n} - u \frac{1}{\varepsilon^2} \right) d\sigma \\
-&= \frac{1}{4\pi} \left( \frac{1}{\varepsilon} \frac{\partial u}{\partial n}(M^*) - \frac{1}{\varepsilon^2} u(M^*) \right) 4\pi\varepsilon^2
+\oint_{\Sigma_\varepsilon} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma &= -\frac{1}{4\pi\varepsilon} \frac{\partial u}{\partial n}(M^*) \, 4\pi\varepsilon^2 - \frac{1}{4\pi\varepsilon^2} u(M^{**}) \, 4\pi\varepsilon^2 \\
+&= -\varepsilon \frac{\partial u}{\partial n}(M^*) - u(M^{**})
 \end{aligned}
 $$
 
-Hacemos $\varepsilon \rightarrow 0$:
+Hacemos $\varepsilon \rightarrow 0$. La derivada de $u$ está acotada y $v$ es
+integrable, así que
 
 $$
-\frac{1}{4\pi} \int_{\mathcal{D}} \frac{\nabla^2 u}{R_{M M_0}} \, d\Omega = \frac{1}{4\pi} \oint_{\partial \mathcal{D}} \left( \frac{1}{R_{M M_0}} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R_{M M_0}} \right) d\sigma - u(M_0), \qquad M_0 \in \mathcal{D}
+\int_{\Omega} v \nabla^2 u \, dV = \oint_{\partial \Omega} \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma + u(M_0), \qquad M_0 \in \Omega
 $$
 
 Por lo tanto, obtenemos la **tercera fórmula de Green**:
 
 $$
-u(M_0) = \frac{1}{4\pi} \oint_{\partial \mathcal{D}} \left( \frac{1}{R_{M M_0}} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R_{M M_0}} \right) d\sigma - \frac{1}{4\pi} \int_{\mathcal{D}} \frac{\nabla^2 u}{R_{M M_0}} \, d\Omega, \qquad M_0 \in \mathcal{D}
+u(M_0) = \frac{1}{4\pi} \oint_{\partial \Omega} \left( \frac{1}{R_{M M_0}} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R_{M M_0}} \right) d\sigma - \frac{1}{4\pi} \int_{\Omega} \frac{\nabla^2 u}{R_{M M_0}} \, dV, \qquad M_0 \in \Omega
 $$
 
-Si $M_0 \notin \bar{\mathcal{D}}$, la misma expresión vale $0$. Si $M_0 \in
-\partial \mathcal{D}$, vale $u(M_0)/2$. Por lo tanto:
+Si $M_0 \notin \bar{\Omega}$, la misma expresión vale $0$. Si $M_0 \in \partial
+\Omega$ y la frontera es suave en $M_0$, vale $u(M_0)/2$. Por lo tanto:
 
 $$
-\frac{1}{4\pi} \oint_{\partial \mathcal{D}} \left( \frac{1}{R} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R} \right) d\sigma - \frac{1}{4\pi} \int_{\mathcal{D}} \frac{\nabla^2 u}{R} \, d\Omega = \begin{cases} u(M_0) & M_0 \in \mathcal{D} \\ \dfrac{u(M_0)}{2} & M_0 \in \partial \mathcal{D} \\ 0 & M_0 \notin \bar{\mathcal{D}} \end{cases}
+\frac{1}{4\pi} \oint_{\partial \Omega} \left( \frac{1}{R} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R} \right) d\sigma - \frac{1}{4\pi} \int_{\Omega} \frac{\nabla^2 u}{R} \, dV = \begin{cases} u(M_0) & M_0 \in \Omega \\ \dfrac{u(M_0)}{2} & M_0 \in \partial \Omega \\ 0 & M_0 \notin \bar{\Omega} \end{cases}
 $$
 
-**Ejemplo.** Si $u = \varphi(M)$ (potencial eléctrico):
+Para el caso bidimensional, con $E = \dfrac{1}{2\pi} \ln R = -\dfrac{1}{2\pi}
+\ln \dfrac{1}{R}$, el mismo cálculo da:
 
 $$
-\nabla^2 \varphi = -\frac{\rho}{\varepsilon_0}, \qquad \frac{\partial \varphi}{\partial n} = \vec{n} \cdot \nabla \varphi = -E_n
-$$
-
-Para el caso bidimensional:
-
-$$
-\frac{1}{4\pi} \oint_{\partial \mathcal{D}} \left( \ln \frac{1}{R} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \ln \frac{1}{R} \right) d\sigma - \frac{1}{4\pi} \int_{\mathcal{D}} \nabla^2 u \ln \frac{1}{R} \, d\Omega = \begin{cases} u(M_0) & M_0 \in \mathcal{D} \\ \dfrac{u(M_0)}{2} & M_0 \in \partial \mathcal{D} \\ 0 & M_0 \notin \bar{\mathcal{D}} \end{cases}
+\frac{1}{2\pi} \oint_{\partial \Omega} \left( \ln \frac{1}{R} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \ln \frac{1}{R} \right) d\sigma - \frac{1}{2\pi} \int_{\Omega} \nabla^2 u \ln \frac{1}{R} \, dA = \begin{cases} u(M_0) & M_0 \in \Omega \\ \dfrac{u(M_0)}{2} & M_0 \in \partial \Omega \\ 0 & M_0 \notin \bar{\Omega} \end{cases}
 $$
 
 Se puede generalizar para $\mathcal{L} u = \operatorname{div}(k \nabla u) - qu$
@@ -195,40 +194,42 @@ si hallamos la solución fundamental del operador $\mathcal{L}$, resolviendo la
 ecuación
 
 $$
-\mathcal{L} u = -\delta(M, M_0)
+\mathcal{L} E = \delta(M, M_0)
 $$
 
 ## Principales propiedades de las funciones armónicas
 
-- Si $u$ es armónica en $\mathcal{D}$:
+- Si $u$ es armónica en $\Omega$:
 
   $$
-  \oint_{\partial \mathcal{D}} \frac{\partial u}{\partial n} \, d\sigma = 0
+  \oint_{\partial \Omega} \frac{\partial u}{\partial n} \, d\sigma = 0
   $$
 
   la cual se conoce como la fórmula de Gauss para las funciones armónicas.
   Tomamos en la primera fórmula de Green $v = 1$, entonces
 
   $$
-  \int_{\mathcal{D}} \nabla^2 u \, d\Omega = \oint_{\partial \mathcal{D}} \frac{\partial u}{\partial n} \, d\sigma
+  \int_{\Omega} \nabla^2 u \, dV = \oint_{\partial \Omega} \frac{\partial u}{\partial n} \, d\sigma
   $$
 
   Si $\nabla^2 u = -f(M)$, entonces
 
   $$
-  \oint_{\partial \mathcal{D}} \frac{\partial u}{\partial n} \, d\sigma = -\int_{\mathcal{D}} f(M) \, d\Omega
+  \oint_{\partial \Omega} \frac{\partial u}{\partial n} \, d\sigma = -\int_{\Omega} f(M) \, dV
   $$
 
-- **Teorema del valor medio.** Sea $u(M)$ armónica en $\mathcal{D}$, entonces
+- **Teorema del valor medio.** Sea $u(M)$ armónica en $\Omega$ y
+  $\bar{K}_a^{M_0} \subset \Omega$, entonces
 
   $$
   u(M_0) = \frac{1}{4\pi a^2} \oint_{\Sigma_a} u(M) \, d\sigma
   $$
 
-  **Prueba.** Usemos la tercera fórmula de Green en la bola $K_a^{M_0}$:
+  **Prueba.** Usemos la tercera fórmula de Green en la bola $K_a^{M_0}$, con
+  $\nabla^2 u = 0$:
 
   $$
-  u(M_0) = -\frac{1}{4\pi} \oint_{\Sigma_a} \left( \frac{1}{R} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R} \right) d\sigma
+  u(M_0) = \frac{1}{4\pi} \oint_{\Sigma_a} \left( \frac{1}{R} \frac{\partial u}{\partial n} - u \frac{\partial}{\partial n} \frac{1}{R} \right) d\sigma
   $$
 
   Dado que
@@ -237,20 +238,22 @@ $$
   \left. \frac{1}{R_{M M_0}} \right|_{M \in \Sigma_a} = \frac{1}{a}, \qquad \left. \frac{\partial}{\partial n} \frac{1}{R_{M M_0}} \right|_{\Sigma_a} = \left. \frac{\partial}{\partial r} \frac{1}{r} \right|_{r = a} = -\frac{1}{a^2}
   $$
 
-  usando (1), obtenemos
+  y que, por la fórmula de Gauss para las funciones armónicas, $\oint_{\Sigma_a}
+  \partial u / \partial n \, d\sigma = 0$, obtenemos
 
   $$
   u(M_0) = \frac{1}{4\pi a^2} \oint_{\Sigma_a} u(M) \, d\sigma
   $$
 
-- Una función armónica en $\mathcal{D}$ tiene, dentro de $\mathcal{D}$,
-  derivadas de todos los órdenes.
+- Una función armónica en $\Omega$ tiene, dentro de $\Omega$, derivadas de todos
+  los órdenes.
 
-- **Principio del máximo.** Una función armónica en la región $\mathcal{D}$,
-  continua en $\bar{\mathcal{D}}$, alcanza sus valores máximos y mínimos en la
-  frontera $\partial \mathcal{D}$ de la región $\mathcal{D}$.
+- **Principio del máximo.** Una función armónica en la región $\Omega$ (abierta
+  y conexa), continua en $\bar{\Omega}$, alcanza sus valores máximos y mínimos
+  en la frontera $\partial \Omega$ de la región $\Omega$.
 
-  **Prueba.** Sea $u_0 = \max_{\bar{\mathcal{D}}} u(M) = u(M_0) \geq u(M)$:
+  **Prueba.** Sea $u_0 = \max_{\bar{\Omega}} u(M) = u(M_0) \geq u(M)$ con $M_0
+  \in \Omega$. Para $\rho$ pequeño:
 
   $$
   \begin{aligned}
@@ -259,7 +262,12 @@ $$
   \end{aligned}
   $$
 
-  Entonces $u(p)|_{\Sigma_\rho^{M_0}} \equiv u(M_0)$.
+  La igualdad exige que $u(p) = u(M_0)$ en $\Sigma_\rho^{M_0}$, porque $u$ es
+  continua. Entonces $u \equiv u_0$ en una bola alrededor de $M_0$. El conjunto
+  donde $u = u_0$ es abierto, por lo anterior, y cerrado en $\Omega$, por la
+  continuidad. Como $\Omega$ es conexa, $u \equiv u_0$ en $\Omega$ y, por
+  continuidad, también en $\partial \Omega$. Así el máximo se alcanza en la
+  frontera. Para el mínimo se aplica el resultado a $-u$.
 
 ## Método de la función de Green
 
@@ -269,12 +277,13 @@ $$
 \begin{cases} \mathcal{L} u = f & \text{en } \Omega \\ \left. \left( \alpha_1 u + \alpha_2 \dfrac{\partial u}{\partial n} \right) \right|_{\partial \Omega} = g & \text{en } \partial \Omega \end{cases} \tag{4}
 $$
 
-Consideremos que $u(x)$ es continua con sus primeras derivadas en $\bar{\Omega}
-\subset \mathbb{R}^n$, delimitada por la superficie $\partial \Omega$, lo
-suficientemente suave junto a sus segundas derivadas en $\Omega$ e integrables
-en $\Omega$. Denotando que $\vec{n}$ es la normal externa a $\partial \Omega$,
-$\alpha_1, \alpha_2 \in \mathbb{R}$ tales que $\alpha_1^2 + \alpha_2^2 \neq 0$,
-$x = (x_1, \ldots, x_n)$.
+Consideremos que $u \in C^{(2)}(\Omega) \cap C^{(1)}(\bar{\Omega})$, con $\Omega
+\subset \mathbb{R}^n$ acotado, delimitado por la superficie $\partial \Omega$
+suficientemente suave, y con $\mathcal{L} u$ integrable en $\Omega$. Denotando
+que $\vec{n}$ es la normal externa a $\partial \Omega$, $\alpha_1, \alpha_2 \in
+\mathbb{R}$ tales que $\alpha_1^2 + \alpha_2^2 \neq 0$ y $\alpha_1 \alpha_2 \geq
+0$, $x = (x_1, \ldots, x_n)$. La condición $\alpha_1 \alpha_2 \geq 0$ (con $q
+\geq 0$) asegura que el problema tiene solución única.
 
 El método de la función de Green consiste en resolver el problema auxiliar
 
@@ -285,34 +294,34 @@ $$
 **Definición.** La solución del problema (5) se denomina función de Green del
 problema (4).
 
-Se exige que la función de Green $G(x, x_0)$ sea continua (finita, a sus
-primeras derivadas) en $\bar{\Omega}$, excepto en $x_0$, en el cual puede tener
-una discontinuidad.
+Se exige que la función de Green $G(x, x_0)$ sea continua, con sus primeras
+derivadas, en $\bar{\Omega}$ excepto en $x_0$, donde tiene una singularidad del
+tipo de la solución fundamental.
 
 Si hemos resuelto (5), entonces la solución de (4) se halla usando la segunda
-fórmula de Green
+fórmula de Green con $v = G$
 
 $$
-\int_\Omega (v \mathcal{L} u - u \mathcal{L} v) \, d\Omega = \int_{\partial \Omega} k \left( v \frac{\partial u}{\partial n} - u \frac{\partial v}{\partial n} \right) d\sigma
+\int_\Omega (G \mathcal{L} u - u \mathcal{L} G) \, dV = \oint_{\partial \Omega} k \left( G \frac{\partial u}{\partial n} - u \frac{\partial G}{\partial n} \right) d\sigma
 $$
 
 Dado que
 
 $$
-\int_\Omega u(x) \delta(x, x_0) \, d\Omega = u(x_0)
+\int_\Omega u(x) \delta(x, x_0) \, dV = u(x_0)
 $$
 
 obtenemos
 
 $$
-u(x_0) = \int_{\partial \Omega} k \left( G \frac{\partial u}{\partial n} - u \frac{\partial G}{\partial n} \right) d\sigma - \int_\Omega f(x) G(x, x_0) \, d\Omega
+u(x_0) = \int_\Omega f(x) G(x, x_0) \, dV + \oint_{\partial \Omega} k \left( u \frac{\partial G}{\partial n} - G \frac{\partial u}{\partial n} \right) d\sigma
 $$
 
 - Si $\alpha_1 = 1$, $\alpha_2 = 0$, $G|_{\partial \Omega} = 0$ y $u|_{\partial
   \Omega} = g$ (problema de Dirichlet):
 
   $$
-  u(x_0) = -\int_{\partial \Omega} k g \frac{\partial G}{\partial n} \, d\sigma - \int_\Omega f(x) G(x, x_0) \, d\Omega
+  u(x_0) = \oint_{\partial \Omega} k g \frac{\partial G}{\partial n} \, d\sigma + \int_\Omega f(x) G(x, x_0) \, dV
   $$
 
 - Si $\alpha_1 = 0$, $\alpha_2 = 1$, $\left. \partial G / \partial n
@@ -320,8 +329,16 @@ $$
   \right|_{\partial \Omega} = g$ (problema de Neumann):
 
   $$
-  u(x_0) = \int_{\partial \Omega} k G g \, d\sigma - \int_\Omega G(x, x_0) f(x) \, d\Omega
+  u(x_0) = \int_\Omega f(x) G(x, x_0) \, dV - \oint_{\partial \Omega} k G g \, d\sigma
   $$
+
+  Para $q = 0$ esta función de Green no existe, porque integrar $\mathcal{L} G =
+  \delta$ sobre $\Omega$ da $\oint_{\partial \Omega} k \, \partial G / \partial
+  n \, d\sigma = 1$, que contradice $\partial G / \partial n = 0$. En ese caso
+  se pide $\partial G / \partial n = $ constante en $\partial \Omega$ (función
+  de Green generalizada), y el problema de Neumann tiene solución sólo si
+  $\oint_{\partial \Omega} k g \, d\sigma = \int_\Omega f \, dV$, y es única
+  salvo una constante.
 
 ## Función de Green para el problema de Dirichlet de la ecuación de Laplace
 
@@ -371,7 +388,7 @@ $$
 entonces la solución de (7) se puede expresar de la forma
 
 $$
-u(x) = \int_{\partial \Omega} \frac{\partial G(x, \xi)}{\partial n_\xi} \varphi(\xi) \, d\sigma_\xi
+u(x) = \oint_{\partial \Omega} \frac{\partial G(x, \xi)}{\partial n_\xi} \varphi(\xi) \, d\sigma_\xi
 $$
 
 donde $\dfrac{\partial G(x, \xi)}{\partial n_\xi}$ es la derivada en la
@@ -379,6 +396,10 @@ dirección de la normal externa a $\partial \Omega$ en el punto $\xi \in \partia
 \Omega$.
 
 ## Método de las imágenes
+
+El método de las imágenes construye la función de Green sólo para dominios con
+simetría: el semiespacio y la bola. En ellos hay un punto simétrico $\xi^*$ a
+$\xi$ respecto de la frontera.
 
 Se tiene el potencial de Newton en 3D
 
@@ -392,8 +413,10 @@ $$
 G(x, \xi) = -\frac{1}{4\pi} \frac{1}{\|x - \xi\|} + g(x, \xi)
 $$
 
-donde $G(x, \xi)$ es el potencial en $\xi$, $\frac{1}{4\pi} \frac{1}{\|x -
-\xi\|}$ es el potencial en $\xi$ creado por la carga en $x$ y $g(x, \xi)$ es el
+Con la convención $\nabla^2 G = \delta$, la función $-G(x, \xi)$ es el potencial
+en $\xi$ de una carga unitaria en $x$ con la frontera conectada a tierra, en
+unidades donde $\varepsilon_0 = 1$. El término $\frac{1}{4\pi} \frac{1}{\|x -
+\xi\|}$ es el potencial en $\xi$ creado por la carga en $x$ y $-g(x, \xi)$ es el
 potencial en $\xi$ creado por las cargas inducidas.
 
 Del principio de reciprocidad del potencial se tiene que
@@ -413,11 +436,15 @@ $$
 
 ### Para el caso n-dimensional
 
+Los pasos valen cuando el factor $q$ del paso 3 no depende de $x \in \partial
+\Omega$, lo que ocurre en el semiespacio ($q = 1$) y en la bola de radio $R$
+($q = \|\xi\| / R$ y $\xi^* = R^2 \xi / \|\xi\|^2$).
+
 - **Paso 1.** Construimos la solución fundamental de la ecuación de Laplace (6).
 
 - **Paso 2.** Colocamos en $\xi \in \Omega$ una carga unitaria y denotamos
   $\xi^_$ el punto simétrico a $\xi$ con respecto a la superficie $\partial
-  \Omega$, y colocamos en $\xi^_$ una carga negativa $-q(\xi)$.
+  \Omega$, y colocamos en $\xi^_$ una carga negativa $-q(\xi)$, con $q > 0$.
 
 - **Paso 3.** Buscamos la solución del problema (8) de la forma
 
@@ -425,7 +452,7 @@ $$
   g = -E(qx, q\xi^*) = \begin{cases} -\dfrac{1}{2\pi} \ln(q \|\xi^* - x\|) & n = 2 \\ \dfrac{1}{\omega_n (n - 2) q^{n-2} \|\xi^* - x\|^{n-2}} & n > 2 \end{cases}
   $$
 
-  Se debe hallar $(q, \xi, \xi^*)$.
+  Se debe hallar $(q, \xi^*)$ en función de $\xi$.
 
 - **Paso 4.** Construimos la función de Green de la forma $G(x, \xi) = E(x,
   \xi) + g(x, \xi)$.
@@ -440,7 +467,7 @@ $$
 
 - **Paso 2.** Colocamos en $\xi \in \Omega$ una carga unitaria positiva.
   Denotamos por $\xi^_$ el punto simétrico a $\xi$ con respecto a $\partial
-  \Omega$ y colocamos en $\xi^_$ la carga $q(\xi)$.
+  \Omega$ y colocamos en $\xi^_$ la carga $-q(\xi)$.
 
 - **Paso 3.** Buscamos la solución de (8) de la forma
 

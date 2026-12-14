@@ -1,8 +1,8 @@
 ---
 title: "Termodinámica"
 description:
-  "Ecuaciones de estado, energía interna y primera ley, con los apuntes y los
-  exámenes del curso."
+  "Ecuaciones de estado, las tres leyes, los potenciales termodinámicos y el
+  equilibrio de fases, con los apuntes y los exámenes de 2022."
 cascade:
   - params:
       math: true

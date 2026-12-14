@@ -2,10 +2,12 @@
 title: "Principios fundamentales"
 description:
   "La mecánica de una partícula y de un sistema de partículas, las ligaduras,
-  las coordenadas generalizadas y las ecuaciones de Lagrange."
+  las coordenadas generalizadas, el principio de D'Alembert, las ecuaciones de
+  Lagrange, los potenciales generalizados y la disipación de Rayleigh."
 lead:
   "La mecánica de una partícula y de un sistema de partículas, las ligaduras,
-  las coordenadas generalizadas y las ecuaciones de Lagrange."
+  las coordenadas generalizadas, el principio de D'Alembert, las ecuaciones de
+  Lagrange, los potenciales generalizados y la disipación de Rayleigh."
 date: 2026-12-14T00:00:00-05:00
 draft: false
 weight: 10
@@ -45,18 +47,18 @@ $$
 \vec{L} = \vec{r} \times \vec{p}
 $$
 
-Y el torque (pseudo vector) $\vec{N} = \vec{r} \times \vec{F}$, tendremos que
+Y el torque (pseudovector) $\vec{\tau} = \vec{r} \times \vec{F}$, tendremos que
 
 $$
 \begin{aligned}
-\vec{N} &= \vec{r} \times \frac{d\vec{p}}{dt} = \vec{r} \times \frac{d(m\vec{v})}{dt} = m\vec{r} \times \frac{d\vec{v}}{dt} \\
-\vec{N} &= \vec{r} \times \frac{d(m\vec{v})}{dt} + \vec{0} = \vec{r} \times \frac{d(m\vec{v})}{dt} + \vec{v} \times m\vec{v} \\
-\vec{N} &= \frac{d(\vec{r} \times m\vec{v})}{dt} = \frac{d(\vec{r} \times \vec{p})}{dt} = \frac{d\vec{L}}{dt} \\
-\vec{N}_{ext} &= \frac{d\vec{L}}{dt}
+\vec{\tau} &= \vec{r} \times \frac{d\vec{p}}{dt} = \vec{r} \times \frac{d(m\vec{v})}{dt} = m\vec{r} \times \frac{d\vec{v}}{dt} \\
+\vec{\tau} &= \vec{r} \times \frac{d(m\vec{v})}{dt} + \vec{0} = \vec{r} \times \frac{d(m\vec{v})}{dt} + \vec{v} \times m\vec{v} \\
+\vec{\tau} &= \frac{d(\vec{r} \times m\vec{v})}{dt} = \frac{d(\vec{r} \times \vec{p})}{dt} = \frac{d\vec{L}}{dt} \\
+\vec{\tau}_{ext} &= \frac{d\vec{L}}{dt}
 \end{aligned}
 $$
 
-Si $\vec{N}_{ext} = 0$ entonces $\dfrac{d\vec{L}}{dt} = 0$ y $\vec{L} =
+Si $\vec{\tau}_{ext} = 0$ entonces $\dfrac{d\vec{L}}{dt} = 0$ y $\vec{L} =
 \mathrm{cte}$.
 
 ### Trabajo
@@ -98,8 +100,9 @@ $$
 
 la cual se conoce como la **conservación de la energía**.
 
-Si $\vec{F} = -\nabla V(\vec{r}, t)$, donde el potencial es no conservativo, es
-decir disipa energía, entonces
+Si $\vec{F} = -\nabla V(\vec{r}, t)$, donde el potencial depende explícitamente
+del tiempo, la fuerza no es conservativa y no se conserva la energía mecánica.
+Entonces
 
 $$
 W_{12} = -\int_1^2 \frac{\partial V}{\partial s} \, ds \neq V_1 - V_2
@@ -111,13 +114,13 @@ Actúan fuerzas externas denotadas por $\vec{F}^{(e)}$ y fuerzas internas
 denotadas por $\vec{F}_{ij}$. De modo que la fuerza total que actúa sobre $i$:
 
 $$
-\sum_j \vec{F}_{ij} + F_i^{(e)} = \vec{F}_{tot} = \frac{d(m_i \vec{v}_i)}{dt} = \dot{\vec{p}}_i
+\sum_j \vec{F}_{ij} + \vec{F}_i^{(e)} = \vec{F}_{tot} = \frac{d(m_i \vec{v}_i)}{dt} = \dot{\vec{p}}_i
 $$
 
 La fuerza total de todo el sistema será
 
 $$
-\sum_i \left( \sum_j \vec{F}_{ij} + F_i^{(e)} \right) = \underbrace{\sum_i \sum_{i \neq j} F_{ij}}_{0} + \sum_i \vec{F}_i^{(e)} = \sum_i \vec{F}_i^{(e)} = \frac{d^2}{dt^2} \left( \sum_i m_i \vec{r}_i \right)
+\sum_i \left( \sum_j \vec{F}_{ij} + F_i^{(e)} \right) = \underbrace{\sum_i \sum_{j \neq i} \vec{F}_{ij}}_{0} + \sum_i \vec{F}_i^{(e)} = \sum_i \vec{F}_i^{(e)} = \frac{d^2}{dt^2} \left( \sum_i m_i \vec{r}_i \right)
 $$
 
 Notar que $\sum_i \vec{F}_i^{(e)} = \vec{F}^{(e)}$ es la fuerza total.
@@ -150,44 +153,46 @@ Si $\vec{F}^{(e)} = 0$ entonces $\vec{p} = \mathrm{cte}$ y esto se conoce como
 la **conservación de la cantidad de movimiento de un sistema de partículas**.
 
 Por otra parte, sobre $i$ tenemos $\vec{r}_i \times \left( \sum_j \vec{F}_{ij} +
-\vec{F}_i^{(e)} \right) = \dot{\vec{L}}_i$, y sobre todo el sistema
+\vec{F}_i^{(e)} \right) = \dot{\vec{L}}*i$. Suponemos la ley de acción y
+reacción en su forma fuerte: $\vec{F}*{ij} = -\vec{F}_{ji}$ y ambas fuerzas
+actúan sobre la recta que une las partículas. Así los torques internos se
+cancelan por pares y, sobre todo el sistema,
 
 $$
 \begin{aligned}
 \sum_i \vec{r}_i \times \left( \sum_j \vec{F}_{ij} + \vec{F}_i^{(e)} \right) &= \sum_i \vec{r}_i \times \dot{\vec{p}}_i \\
-\underbrace{\sum_i \sum_{i \neq j} \vec{r}_i \times \vec{F}_{ij}}_{0} + \underbrace{\sum_i \vec{r}_i \times \vec{F}_i^{(e)}}_{\vec{N}^{(e)}} &= \sum_i \frac{d}{dt} \underbrace{(\vec{r}_i \times \vec{p}_i)}_{\vec{L}_i}
+\underbrace{\sum_i \sum_{j \neq i} \vec{r}_i \times \vec{F}_{ij}}_{0} + \underbrace{\sum_i \vec{r}_i \times \vec{F}_i^{(e)}}_{\vec{\tau}^{(e)}} &= \sum_i \frac{d}{dt} \underbrace{(\vec{r}_i \times \vec{p}_i)}_{\vec{L}_i}
 \end{aligned}
 $$
 
 obtenemos que
 
 $$
-\vec{N}^{(e)} = \sum_i \frac{d\vec{L}_i}{dt} = \frac{d}{dt} \sum_i \vec{L}_i = \frac{d\vec{L}}{dt}
+\vec{\tau}^{(e)} = \sum_i \frac{d\vec{L}_i}{dt} = \frac{d}{dt} \sum_i \vec{L}_i = \frac{d\vec{L}}{dt}
 $$
 
-si $\vec{N}^{(e)} = 0$ entonces $\vec{L} = \mathrm{cte}$, lo cual se conoce como
-la **conservación del momento angular de un sistema de partículas**.
+si $\vec{\tau}^{(e)} = 0$ entonces $\vec{L} = \mathrm{cte}$, lo cual se conoce
+como la **conservación del momento angular de un sistema de partículas**.
 
 ## Ligaduras
 
-Son restricciones sobre las coordenadas de un sistema. Se expresan mediante
+Son condiciones que limitan las coordenadas de un sistema. Se expresan mediante
 ecuaciones de ligadura, por ejemplo:
 
 $$
 z = 0, \qquad \tan\theta = \frac{b - y}{x} \quad \Rightarrow \quad y = b - x\tan\theta
 $$
 
-### Ligadura unilateral
+### Ligaduras unilaterales
 
 Se expresan mediante una desigualdad. Ejemplo: un gas confinado en un
-recipiente. Sea $f$ una función que expresa una variable, entonces la ligadura
-será
+recipiente. Sea $f$ una función de las coordenadas, entonces la ligadura será
 
 $$
-f(\vec{r}_1, \vec{r}_2, \ldots, \vec{r}_n, t) \geq 0, \qquad R - \|\vec{r}_i\| \geq 0
+f(\vec{r}_1, \vec{r}_2, \ldots, \vec{r}_N, t) \geq 0, \qquad R - \|\vec{r}_i\| \geq 0
 $$
 
-### Ligadura bilateral
+### Ligaduras bilaterales
 
 Se expresan mediante igualdades:
 
@@ -198,7 +203,7 @@ $$
 ### Ligaduras reónomas
 
 Dependen explícitamente del tiempo; se denominan ligaduras dinámicas o
-cinémáticas. Ejemplos:
+cinemáticas. Ejemplos:
 
 - **Gas confinado en un recipiente elástico:** $R(t) \geq \|\vec{r}_i\|$.
 
@@ -208,15 +213,16 @@ cinémáticas. Ejemplos:
   z = 0, \qquad y = b - x\tan\theta, \qquad y = b - x\tan(\omega t)
   $$
 
-### Ligadura esclerónoma
+### Ligaduras esclerónomas
 
-No dependen explícitamente del tiempo. También se denominan fijas o
-estacionarias.
+No dependen explícitamente del tiempo: $f(\vec{r}_i) = 0$. También se denominan
+fijas o estacionarias.
 
-### Ligadura holónoma
+### Ligaduras holónomas
 
-Son ligaduras bilaterales que no dependen de las velocidades y dependen
-exclusivamente de las coordenadas (esclerónomas) o del tiempo (reónomas):
+Son ligaduras bilaterales que no dependen de las velocidades. Dependen de las
+coordenadas y, a lo sumo, del tiempo. Son esclerónomas si no dependen del tiempo
+y reónomas si dependen de él:
 
 $$
 f_l^h(\vec{r}_i, t) = 0 \qquad \begin{cases} i = 1, 2, \ldots, N \\ l = 1, 2, \ldots, K \end{cases}
@@ -228,7 +234,7 @@ En un sistema holónomo todas las ligaduras deben ser holónomas. El número de
 grados de libertad viene dado por
 
 $$
-S = 3N - K \qquad \begin{cases} N = \text{número de coordenadas} \\ K = \text{número de ecuaciones de ligadura} \end{cases}
+S = 3N - K \qquad \begin{cases} N = \text{número de partículas} \\ K = \text{número de ecuaciones de ligadura} \end{cases}
 $$
 
 ### Grados de libertad configuracionales
@@ -251,7 +257,7 @@ ligadura permiten especificar la configuración del sistema. Ejemplos:
 ### Ligaduras holónomas y no holónomas
 
 $$
-f(\vec{r}, t) \rightarrow \text{Holónoma}, \qquad f(\vec{r}, \vec{v}, t) \rightarrow \text{No holónoma}
+f(\vec{r}, t) = 0 \rightarrow \text{Holónoma}, \qquad f(\vec{r}, \vec{v}, t) = 0 \rightarrow \text{No holónoma (si no es integrable)}
 $$
 
 **Ejemplo.** Considerando un cilindro que rueda sin deslizar, $x$ y $\varphi$
@@ -277,12 +283,12 @@ $$
 
 la cual es una ecuación de ligadura holónoma.
 
-#### Integrabilidad de constricciones
+#### Integrabilidad de las ligaduras
 
 El matemático alemán Johann Friedrich Pfaff postuló una metodología de
-integrabilidad de ecuaciones de ligadura o constricciones.
+integrabilidad de ecuaciones de ligadura.
 
-Toda restricción puede escribirse como
+Toda ligadura lineal en las velocidades puede escribirse como
 
 $$
 \sum_{j=1}^n C_{ij} \, dq_j + C_i \, dt = 0
@@ -315,6 +321,11 @@ donde
 $$
 \begin{cases} \dfrac{\partial C_{ij}}{\partial q_k} = \dfrac{\partial C_{ik}}{\partial q_j} \\ \dfrac{\partial C_i}{\partial q_j} = \dfrac{\partial C_{ij}}{\partial t} \end{cases} \text{condiciones de integrabilidad}
 $$
+
+Si estas condiciones no se cumplen, la forma diferencial todavía puede volverse
+integrable al multiplicarla por un factor integrante $\mu(q, t)$. Hay que
+aplicar las condiciones a la forma multiplicada por $\mu$ antes de concluir que
+la ligadura es no holónoma.
 
 **Problema.** Sea la ecuación de ligadura
 
@@ -356,27 +367,27 @@ Entonces la ecuación de ligadura es holónoma.
 ## Coordenadas generalizadas
 
 Se denominan coordenadas generalizadas a un conjunto cualquiera de parámetros
-$\{q_i, \; i = 1, 2, \ldots, N\}$ que sirven para determinar de manera unívoca
+$\{q_j, \; j = 1, 2, \ldots, n\}$ que sirven para determinar de manera unívoca
 la configuración de un sistema. El número de coordenadas generalizadas es el
 número de grados de libertad del sistema.
 
-Sea $\vec{r}_v = x_v \hat{i} + y_v \hat{j} + z_v \hat{k}$ la posición de la
-$v$-ésima partícula, las coordenadas de posición están dadas por
+Sea $\vec{r}_i = x_i \hat{i} + y_i \hat{j} + z_i \hat{k}$ la posición de la
+$i$-ésima partícula, las coordenadas de posición están dadas por
 
 $$
-x_v = x_v(q_1, q_2, \ldots, q_n, t) = x_v(q_i, t), \qquad y_v = y_v(q_i, t), \qquad z_v = z_v(q_i, t)
+x_i = x_i(q_1, q_2, \ldots, q_n, t) = x_i(q_j, t), \qquad y_i = y_i(q_j, t), \qquad z_i = z_i(q_j, t)
 $$
 
 En general:
 
 $$
-\vec{r}_v = \vec{r}_v(q_1, q_2, \ldots, q_n, t) \Rightarrow \vec{r}_i = \vec{r}_i(q_j, t)
+\vec{r}_i = \vec{r}_i(q_1, q_2, \ldots, q_n, t) = \vec{r}_i(q_j, t)
 $$
 
 con $i = 1, 2, \ldots, N$ y $j = 1, 2, \ldots, n$. También se puede expresar
 como $q_j = q_j(\vec{r}_i, t)$.
 
-### Espacio de configuraciones
+### Espacio de configuración
 
 Es un espacio abstracto constituido por cualquier conjunto de $n$ coordenadas
 generalizadas $q_i$. Algunas magnitudes físicas en coordenadas generalizadas:
@@ -411,14 +422,14 @@ generalizadas $q_i$. Algunas magnitudes físicas en coordenadas generalizadas:
   Reemplazando:
 
   $$
-  \ddot{\vec{r}}_i = \sum_{j,k=1}^n \frac{\partial^2 \vec{r}_i}{\partial q_k \partial q_j} \dot{q}_k \dot{q}_j + \sum_{j=1}^n \left( \frac{\partial \vec{r}_i}{\partial q_j} \ddot{q}_j + \frac{\partial^2 \vec{r}_i}{\partial q_j \partial t} \dot{q}_j \right) + \frac{\partial^2 \vec{r}_i}{\partial t^2}
+  \ddot{\vec{r}}_i = \sum_{j,k=1}^n \frac{\partial^2 \vec{r}_i}{\partial q_k \partial q_j} \dot{q}_k \dot{q}_j + \sum_{j=1}^n \frac{\partial \vec{r}_i}{\partial q_j} \ddot{q}_j + 2\sum_{j=1}^n \frac{\partial^2 \vec{r}_i}{\partial q_j \partial t} \dot{q}_j + \frac{\partial^2 \vec{r}_i}{\partial t^2}
   $$
 
-## Restricciones
+## Ligaduras en coordenadas generalizadas
 
-- **Sistemas holónomos:** $f(\vec{r}_i, t) = 0 \leftrightarrow f(q_i, t) = 0$.
-- **Sistemas no holónomos:** $f(\vec{r}_i, \vec{v}_i, t) = 0 \leftrightarrow
-  f(q_i, \dot{q}_i, t) = 0$.
+- **Sistemas holónomos:** $f(\vec{r}_i, t) = 0 \leftrightarrow f(q_j, t) = 0$.
+- **Sistemas no holónomos:** $f(\vec{r}_i, \dot{\vec{r}}_i, t) = 0
+  \leftrightarrow f(q_j, \dot{q}_j, t) = 0$.
 
 ## Fuerza generalizada
 
@@ -462,17 +473,17 @@ Mecánica independiente del tiempo:
 - $\delta \vec{r}$: siempre es tangente a la superficie.
 - $d\vec{r}$: no siempre es tangente a la superficie.
 
-El trabajo virtual de fuerzas de vínculo es nulo.
+El trabajo virtual de las fuerzas de ligadura es nulo.
 
 ### Principio del trabajo virtual
 
 **Caso 1 (estático):** $\sum_i \vec{F}_i = 0$. Sea $\vec{F}_i =
 \vec{F}_i^{(a)} + \vec{f}_i$, donde $\vec{F}_i^{(a)}$ es la fuerza externa
-aplicada y $\vec{f}_i$ es la fuerza de vínculo.
+aplicada y $\vec{f}_i$ es la fuerza de ligadura.
 
-Para un vínculo ideal el trabajo de las fuerzas de vínculo es nulo. Sean $\delta
-\vec{r}_1, \delta \vec{r}_2, \ldots, \delta \vec{r}_n$ los desplazamientos
-virtuales. El trabajo de la fuerza de vínculo es nulo:
+Para una ligadura ideal el trabajo de las fuerzas de ligadura es nulo. Sean
+$\delta \vec{r}_1, \delta \vec{r}_2, \ldots, \delta \vec{r}_N$ los
+desplazamientos virtuales. El trabajo de la fuerza de ligadura es nulo:
 
 $$
 \sum_{i=1}^N \vec{f}_i \cdot \delta \vec{r}_i = 0
@@ -519,7 +530,7 @@ Si $\theta = f(t)$, entonces $d\theta = f'(t) dt = \omega(t) dt$ pero
 $\delta\theta = 0$:
 
 $$
-d\vec{r} = \frac{\partial \vec{r}}{\partial r} dr + \frac{\partial \vec{r}}{\partial \theta} \omega(t) dt, \qquad \delta \vec{r} = \frac{\partial \vec{r}}{\partial r} dr \qquad \text{(no coinciden)}
+d\vec{r} = \frac{\partial \vec{r}}{\partial r} dr + \frac{\partial \vec{r}}{\partial \theta} \omega(t) dt, \qquad \delta \vec{r} = \frac{\partial \vec{r}}{\partial r} \delta r \qquad \text{(no coinciden)}
 $$
 
 En general:
@@ -529,7 +540,7 @@ d\vec{r}_i = \sum_{j=1}^n \frac{\partial \vec{r}_i}{\partial q_j} dq_j + \frac{\
 $$
 
 **Problema. Máquina de Atwood.** Sean $\vec{r}_1 = x_1 \hat{x}$ y $\vec{r}_2 =
-x_2 \hat{x}$. Se tiene el vínculo
+x_2 \hat{x}$. Se tiene la ligadura
 
 $$
 x_1 + x_2 = l \quad \Rightarrow \quad \ddot{x}_1 + \ddot{x}_2 = 0
@@ -566,13 +577,8 @@ $$
 
 ## Ecuaciones de Lagrange
 
-$$
-d\vec{r}_i = \sum_{j=1}^n \frac{\partial \vec{r}_i}{\partial q_j} dq_j + \frac{\partial \vec{r}_i}{\partial t} dt, \qquad \dot{\vec{r}}_i = \sum_{j=1}^n \frac{\partial \vec{r}_i}{\partial q_j} \dot{q}_j + \frac{\partial \vec{r}_i}{\partial t}
-$$
-
-$$
-\ddot{\vec{r}}_i = \sum_{j,k=1}^n \frac{\partial^2 \vec{r}_i}{\partial q_k \partial q_j} \dot{q}_k \dot{q}_j + \sum_{j=1}^n \left( \frac{\partial \vec{r}_i}{\partial q_j} \ddot{q}_j + \frac{\partial^2 \vec{r}_i}{\partial q_j \partial t} \dot{q}_j \right) + \frac{\partial^2 \vec{r}_i}{\partial t^2}, \qquad Q_j = \sum_{i=1}^n \vec{F}_i \cdot \frac{\partial \vec{r}_i}{\partial q_j}
-$$
+Usamos el desplazamiento, la velocidad y la aceleración en coordenadas
+generalizadas y la fuerza generalizada $Q_j$ de las secciones anteriores.
 
 De la velocidad se obtiene la identidad importante:
 
@@ -583,7 +589,7 @@ $$
 Partiendo del principio de D'Alembert:
 
 $$
-\sum_{i=1}^n (m_i \dot{\vec{v}}_i - \vec{F}_i^{(a)}) \cdot \delta \vec{r}_i = 0 \quad \Rightarrow \quad \sum_i m_i \dot{\vec{v}}_i \cdot \delta \vec{r}_i = \sum_i \vec{F}_i^{(a)} \cdot \delta \vec{r}_i
+\sum_{i=1}^N (m_i \dot{\vec{v}}_i - \vec{F}_i^{(a)}) \cdot \delta \vec{r}_i = 0 \quad \Rightarrow \quad \sum_i m_i \dot{\vec{v}}_i \cdot \delta \vec{r}_i = \sum_i \vec{F}_i^{(a)} \cdot \delta \vec{r}_i
 $$
 
 Pero $\delta \vec{r}_i = \sum_k \dfrac{\partial \vec{r}_i}{\partial q_k} \delta
@@ -640,13 +646,14 @@ $$
 \sum_k \left[ \frac{d}{dt} \frac{\partial T}{\partial \dot{q}_k} - \frac{\partial T}{\partial q_k} - Q_k \right] \delta q_k = 0
 $$
 
-Como $\delta q_k$ es arbitrario:
+Como las $q_k$ son independientes, los $\delta q_k$ son arbitrarios e
+independientes:
 
 $$
 \frac{d}{dt} \frac{\partial T}{\partial \dot{q}_k} - \frac{\partial T}{\partial q_k} = Q_k, \qquad k = 1, 2, \ldots, n \tag{β}
 $$
 
-Si existe un potencial conservativo $V = V(\vec{r}_1, \ldots, \vec{r}_n)$,
+Si existe un potencial conservativo $V = V(\vec{r}_1, \ldots, \vec{r}_N)$,
 entonces $\vec{F}_i = -\nabla_i V(\vec{r})$. Entonces
 
 $$
@@ -713,15 +720,15 @@ $$
 
 ### Condiciones de validez de las ecuaciones de Lagrange
 
-- Todos los vínculos deben ser holónomos: $f_l(\vec{r}_1, \ldots, \vec{r}_n,
+- Todas las ligaduras deben ser holónomas: $f_l(\vec{r}_1, \ldots, \vec{r}_N,
   t) = 0$, $l = 1, \ldots, p$.
-- Los vínculos deben ser ideales: $\sum_{i=1}^n \vec{f}_i \cdot \delta
+- Las ligaduras deben ser ideales: $\sum_{i=1}^N \vec{f}_i \cdot \delta
   \vec{r}_i = 0$.
-- Como los vínculos son holónomos podemos introducir coordenadas generalizadas
+- Como las ligaduras son holónomas podemos introducir coordenadas generalizadas
   $q_1, \ldots, q_n$, donde $n = 3N - p$ y $\vec{r}_i = \vec{r}_i(q_1, \ldots,
   q_n, t)$.
 - Las fuerzas aplicadas deben ser conservativas: $\vec{F}_i = -\nabla_i V$, $V =
-  V(\vec{r}_1, \ldots, \vec{r}_n)$.
+  V(\vec{r}_1, \ldots, \vec{r}_N)$.
 
 **Problema. Péndulo con soporte libre.** La energía cinética será
 
@@ -729,7 +736,8 @@ $$
 T = \frac{M}{2} \dot{x}^2 + \frac{m}{2} (\dot{X}^2 + \dot{Y}^2)
 $$
 
-La energía potencial será $V = -mgY$. Notar que
+La energía potencial será $V = -mgY$, con el eje $Y$ vertical hacia abajo. Notar
+que
 
 $$
 X = x + l\sin\theta \rightarrow \dot{X} = \dot{x} + l\dot{\theta}\cos\theta, \qquad Y = l\cos\theta \rightarrow \dot{Y} = -l\dot{\theta}\sin\theta
@@ -775,7 +783,7 @@ $$
 ml^2\ddot{\theta} + ml\ddot{x}\cos\theta + mgl\sin\theta = 0
 $$
 
-Si $x = 0 \rightarrow \ddot{x} = 0$ (ignorando el cuerpo $M$):
+Si el soporte está fijo ($M \to \infty$, $x = 0$ y $\ddot{x} = 0$):
 
 $$
 ml^2\ddot{\theta} + mgl\sin\theta = 0 \quad \rightarrow \quad \ddot{\theta} + \frac{g}{l} \sin\theta = 0
@@ -815,10 +823,10 @@ $$
 \end{aligned}
 $$
 
-**Problema.** Resolver el problema del péndulo elástico de constante $k$. Se
-hace oscilar desde la posición inicial $r_0$ con velocidad inicial $\dot{r}_0$,
-desplazamiento angular inicial $\theta_0$ y velocidad angular inicial
-$\dot{\theta}_0$.
+**Problema.** Resolver el problema del péndulo elástico de constante $k$ y
+longitud natural $l_0$. Se hace oscilar desde la posición inicial $r(0)$ con
+velocidad inicial $\dot{r}(0)$, desplazamiento angular inicial $\theta(0)$ y
+velocidad angular inicial $\dot{\theta}(0)$.
 
 Tenemos
 
@@ -835,13 +843,13 @@ $$
 También la energía potencial
 
 $$
-V = mgy + \frac{1}{2}k\Delta r^2 = -mgr\cos\theta + \frac{1}{2}k(r - r_0)^2
+V = mgy + \frac{1}{2}k\Delta r^2 = -mgr\cos\theta + \frac{1}{2}k(r - l_0)^2
 $$
 
 El lagrangiano será
 
 $$
-L = T - V = \frac{m}{2} (\dot{r}^2 + r^2\dot{\theta}^2) + mgr\cos\theta - \frac{k}{2}(r - r_0)^2
+L = T - V = \frac{m}{2} (\dot{r}^2 + r^2\dot{\theta}^2) + mgr\cos\theta - \frac{k}{2}(r - l_0)^2
 $$
 
 Tenemos dos coordenadas generalizadas $q_1 = r$ y $q_2 = \theta$. Aplicando la
@@ -854,7 +862,7 @@ $$
 Para $q_1 = r$:
 
 $$
-m\ddot{r} - mr\dot{\theta}^2 - mg\cos\theta + k(r - r_0) = 0
+m\ddot{r} - mr\dot{\theta}^2 - mg\cos\theta + k(r - l_0) = 0
 $$
 
 Para $q_2 = \theta$:
@@ -934,9 +942,9 @@ $$
 \nabla \times \vec{E} = -\frac{1}{c} \frac{\partial}{\partial t} (\nabla \times \vec{A}) = -\frac{1}{c} \nabla \times \frac{\partial \vec{A}}{\partial t}
 $$
 
-Si $\nabla \times \left( \vec{E} + \dfrac{1}{c} \dfrac{\partial
-\vec{A}}{\partial t} \right) = 0$, el cual proviene del gradiente de un
-potencial escalar, entonces
+Por la ley de Faraday, $\nabla \times \left( \vec{E} + \dfrac{1}{c}
+\dfrac{\partial \vec{A}}{\partial t} \right) = 0$. Por lo tanto el campo entre
+paréntesis proviene del gradiente de un potencial escalar:
 
 $$
 \vec{E} + \frac{1}{c} \frac{\partial \vec{A}}{\partial t} = -\nabla \varphi
@@ -969,7 +977,7 @@ El $\vec{A}$ se puede escribir $\vec{A} = \nabla_v(\vec{v} \cdot \vec{A})$,
 donde $\vec{A}$ no depende de velocidades. Así
 
 $$
-\vec{F} = e\left[ -\nabla \varphi + \frac{1}{c} \frac{d}{dt} \nabla_v (\vec{v} \cdot \vec{A}) - \frac{1}{c} (\vec{v} \cdot \nabla)\vec{A} + \frac{1}{c} \vec{v} \times (\nabla \times \vec{A}) \right]
+\vec{F} = e\left[ -\nabla \varphi - \frac{1}{c} \frac{d}{dt} \nabla_v (\vec{v} \cdot \vec{A}) + \frac{1}{c} (\vec{v} \cdot \nabla)\vec{A} + \frac{1}{c} \vec{v} \times (\nabla \times \vec{A}) \right]
 $$
 
 Usando la identidad
@@ -994,7 +1002,7 @@ $$
 donde
 
 $$
--\nabla \varphi + \frac{1}{c} \nabla (\vec{v} \cdot \vec{A}) = -\nabla \left( \varphi - \frac{1}{c} \vec{v} \cdot \vec{A} \right), \qquad \frac{1}{c} \frac{d}{dt} \nabla_v (\vec{v} \cdot \vec{A}) = \frac{d}{dt} \nabla_v \left( \varphi - \frac{1}{c} \vec{v} \cdot \vec{A} \right)
+-\nabla \varphi + \frac{1}{c} \nabla (\vec{v} \cdot \vec{A}) = -\nabla \left( \varphi - \frac{1}{c} \vec{v} \cdot \vec{A} \right), \qquad -\frac{1}{c} \frac{d}{dt} \nabla_v (\vec{v} \cdot \vec{A}) = \frac{d}{dt} \nabla_v \left( \varphi - \frac{1}{c} \vec{v} \cdot \vec{A} \right)
 $$
 
 notamos que esto tiene la forma de $Q_k = -\dfrac{\partial U}{\partial q_k} +
@@ -1094,95 +1102,67 @@ $$
 
 ## Problemas
 
-1. Hallar los extremales del funcional
+1. Indicar si la siguiente ecuación de ligadura es holónoma o no holónoma:
 
    $$
-   J = \int_{x_1}^{x_2} (y'^2 + y^2 + 2ye^x) \, dx
+   \left( 3x\sin y + \frac{y^2}{x} + 2 \right) dx + (x^2 \cos y + 2y) \, dy = 0
    $$
 
-   **Solución.** Sabemos que $J = \int f(y, y', x) \, dx$, entonces $f = y'^2 +
-   y^2 + 2ye^x$. Los extremales de un funcional se obtienen de la ecuación
-
-   $$
-   \frac{\partial f}{\partial y} - \frac{d}{dx} \frac{\partial f}{\partial y'} = 0
-   $$
-
-   Se obtiene $y'' - y = e^x$, así $y = c_1 e^x + c_2 e^{-x} + \frac{1}{2}xe^x$.
-
-2. Hallar el extremal del funcional $J = \displaystyle\int_1^2 \frac{y'^2}{4x}
-   \, dx$ que satisfaga la condición $y(1) = 5$ y $y(2) = 11$. ¿La extremal
-   encontrada es máxima o mínima?
-
-   **Solución.** Tenemos que $f = \dfrac{y'^2}{4x}$, usando Euler:
-
-   $$
-   \frac{\partial}{\partial y} \frac{y'^2}{4x} - \frac{d}{dx} \frac{\partial}{\partial y'} \frac{y'^2}{4x} = 0 \quad \rightarrow \quad \frac{d}{dx} \frac{y'}{2x} = 0 \quad \rightarrow \quad y' = c_1 x
-   $$
-
-   obtenemos $y = c_1 x^2 + c_2$. Utilizando las condiciones, obtenemos $y =
-   2x^2 + 3$.
-
-3. Indicar si la siguiente ecuación de ligadura es holónoma o no holónoma:
-
-   $$
-   f(x,y) = \left( 3x\sin y + \frac{y^2}{x} + 2 \right) dx + (x^2 \cos y + 2y) \, dy = 0
-   $$
-
-4. Indicar si la siguiente ecuación de ligadura es holónoma o no holónoma:
+2. Indicar si la siguiente ecuación de ligadura es holónoma o no holónoma:
 
    $$
    f(q_1, q_2, \dot{q}_1, \dot{q}_2) = (3q_1^2 + 2q_2^2)\dot{q}_1 + 4q_1 q_2 \dot{q}_2 = 0
    $$
 
-5. Haciendo uso del principio de D'Alembert, determine la ecuación de un péndulo
+3. Haciendo uso del principio de D'Alembert, determine la ecuación de un péndulo
    de masa $m$ y longitud $l$.
 
-6. Una escalera AB de longitud $l$ y masa $m$ tiene sus extremos apoyados sobre
+4. Una escalera AB de longitud $l$ y masa $m$ tiene sus extremos apoyados sobre
    una pared vertical y sobre el piso. El pie de la escalera está sujeto
    mediante una cuerda indeformable de peso despreciable al punto $C$ de la
    pared. Haciendo uso del principio del trabajo virtual, calcule la tensión de
    la cuerda.
 
-7. Una esferita de masa $m$ está ensartada en un alambre parabólico cuya
+5. Una esferita de masa $m$ está ensartada en un alambre parabólico cuya
    ecuación es $y = 2ax^2$ y gira con velocidad constante $\omega$ alrededor de
    su eje vertical de simetría. Usando el principio del trabajo virtual,
-   demuestre que el valor de $\omega$ para que la esferita esté en la posición
-   de equilibrio en cualquier posición es $\omega = \sqrt{2ag}$.
+   demuestre que el valor de $\omega$ para que la esferita esté en equilibrio en
+   cualquier posición es $\omega = 2\sqrt{ag}$.
 
-8. Una partícula de masa $m$ se mueve en el interior de un cono invertido liso.
+6. Una partícula de masa $m$ se mueve en el interior de un cono invertido liso.
    Obtener para este sistema: (a) las ligaduras presentes; (b) el número de
    grados de libertad y el número mínimo de coordenadas generalizadas necesarias
    para fijar la configuración del sistema; (c) las coordenadas generalizadas
    propias, así como la expresión de las coordenadas cartesianas en función de
    ellas (las ecuaciones de transformación).
 
-9. Dos masas están conectadas a través de una cuerda de longitud $L$. Una masa
+7. Dos masas están conectadas a través de una cuerda de longitud $L$. Una masa
    está colocada en una mesa donde puede moverse sin rozamiento y la otra cuelga
    de la cuerda que pasa por un agujero en la mesa y solo puede moverse
    verticalmente. (a) Calcule el lagrangiano del sistema. (b) Determine las
    ecuaciones de movimiento del sistema.
 
-10. Una partícula de masa $m$ se mueve por una trayectoria helicoidal dada por
-    las ecuaciones $\rho = az$ y $\varphi = -bz$ en un campo gravitatorio.
-    Hallar (a) la lagrangiana; (b) las ecuaciones del movimiento.
+8. Una partícula de masa $m$ se mueve por una trayectoria helicoidal dada por
+   las ecuaciones $\rho = az$ y $\varphi = -bz$ en un campo gravitatorio. Hallar
+   (a) la lagrangiana; (b) las ecuaciones del movimiento.
 
-11. En un sistema dinámico con dos grados de libertad, la energía cinética es
+9. En un sistema dinámico con dos grados de libertad, la energía cinética es
 
-    $$
-    T = \frac{\dot{q}_1^2}{2(a + bq_2)} + \frac{1}{2} q_2^2 \dot{q}_2^2
-    $$
+   $$
+   T = \frac{\dot{q}_1^2}{2(a + bq_2)} + \frac{1}{2} q_2^2 \dot{q}_2^2
+   $$
 
-    y la energía potencial es $V = c + q_2 d$, donde $a$, $b$, $c$, $d$ son
-    constantes. Demostrar que el valor de $q_2$ como función del tiempo está
-    dado por una ecuación de la forma
+   y la energía potencial es $V = c + q_2 d$, donde $a$, $b$, $c$, $d$ son
+   constantes. Demostrar que el valor de $q_2$ como función del tiempo está dado
+   por una ecuación de la forma
 
-    $$
-    (q_2 - k)(q_2 + 2k)^2 = h(t - t_0)^2
-    $$
+   $$
+   (q_2 - k)(q_2 + 2k)^2 = h(t - t_0)^2
+   $$
 
-    donde $h$, $k$, $t_0$ son constantes.
+   donde $h$, $k$, $t_0$ son constantes.
 
-12. Considere el sistema donde la masa $m_1 = 20\ \mathrm{kg}$ está obligada a
+10. Considere el sistema donde la masa $m_1 = 20\ \mathrm{kg}$ está obligada a
     moverse verticalmente según el eje $y$, mientras que $m_2 = 1\ \mathrm{kg}$
     está obligada a moverse según el eje $x$, ambas bajo la acción de dos
     resortes de constantes elásticas $k_1 = 4\ \mathrm{N/m}$ y $k_2 =
@@ -1191,24 +1171,24 @@ $$
     ecuaciones del movimiento para las masas. (c) Obtenga la solución general de
     las mismas y la posición de equilibrio.
 
-13. Considere una partícula restringida a moverse sobre la superficie de una
-    esfera de radio $R$ en un campo gravitacional constante. Escriba las
-    ecuaciones de movimiento de la partícula.
+11. Considere una partícula obligada a moverse sobre la superficie de una esfera
+    de radio $R$ en un campo gravitacional constante. Escriba las ecuaciones de
+    movimiento de la partícula.
 
-14. Demostrar que:
+12. Demostrar que:
 
-    - $\dfrac{d}{dt} \dfrac{\partial r_v}{\partial q_\alpha} = \dfrac{\partial
-      \dot{r}_v}{\partial q_\alpha}$.
-    - Si las ecuaciones de transformación son $r_\alpha = r_\alpha(q_1, \ldots,
-      q_n)$, entonces la energía cinética puede escribirse como
+    - (a) $\dfrac{d}{dt} \dfrac{\partial \vec{r}_i}{\partial q_j} =
+      \dfrac{\partial \dot{\vec{r}}_i}{\partial q_j}$.
+    - (b) Si las ecuaciones de transformación son $\vec{r}_i = \vec{r}_i(q_1,
+      \ldots, q_n)$, entonces la energía cinética puede escribirse como
 
       $$
-      T = \sum_{\alpha, \beta = 1}^n a_{\alpha\beta} \dot{q}_\alpha \dot{q}_\beta
+      T = \sum_{j, k = 1}^n a_{jk} \dot{q}_j \dot{q}_k
       $$
 
-      donde $a_{\alpha\beta}$ son funciones de las $q_\alpha$.
+      donde $a_{jk}$ son funciones de las $q_j$.
 
-15. Una partícula de masa $m$ en un plano horizontal está unida a un punto fijo
+13. Una partícula de masa $m$ en un plano horizontal está unida a un punto fijo
     $P$ por medio de una cuerda de longitud $l$. El plano rota con velocidad
     angular constante $\omega$ alrededor de un eje vertical que pasa por un
     punto $O$ del plano, donde $OP = a$. (a) Establecer la lagrangiana del

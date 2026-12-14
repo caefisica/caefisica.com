@@ -1,5 +1,5 @@
 ---
-title: "Curvatura"
+title: "Conexión y curvatura"
 description:
   "La métrica riemanniana, la derivada covariante y la conexión de Levi-Civita,
   el transporte paralelo y el tensor de curvatura de Riemann."
@@ -28,8 +28,10 @@ siguientes propiedades:
 
 - Simétrica: $g(X_p, Y_p) = g(Y_p, X_p)$ para todo $X_p, Y_p \in
   T_p\mathcal{M}$.
-- Definida positiva: $g(X_p, X_p) \geq 0$ para todo $X_p \in T_p\mathcal{M}$.
-- No degenerada: $g(X_p, X_p) = 0$ si y solo si $X_p = 0$.
+- Definida positiva: $g(X_p, X_p) > 0$ para todo $X_p \in T_p\mathcal{M}$ no
+  nulo.
+- No degenerada: si $g(X_p, Y_p) = 0$ para todo $Y_p \in T_p\mathcal{M}$,
+  entonces $X_p = 0$.
 
 Además, $g$ es suave en el sentido de que para cualesquiera campos vectoriales
 suaves $X$ e $Y$, la función $p \mapsto g_p(X_p, Y_p)$ es suave.
@@ -52,16 +54,17 @@ positivo. Si $x \in T_p\mathcal{M}$ es un vector no nulo:
 
 $$g(x, x) = \sum_\alpha \psi_\alpha(p)\, g_\alpha(x, x)\big|_p.$$
 
-La suma es positiva ya que $g_\alpha(x, x) > 0$, luego $g_p(x, x) > 0$.
+La suma es positiva, porque $\psi_\alpha \geq 0$, $\sum_\alpha \psi_\alpha = 1$
+y $g_\alpha(x, x) > 0$. Luego $g_p(x, x) > 0$.
 
 En física usamos variedades **pseudoriemannianas**, donde la métrica no es
 definida positiva; el número de autovalores negativos se llama la **signatura**.
-Para $\mathbb{R}^{1,3}$:
+Para $\mathbb{R}^{1,3}$, este curso usa la convención $(-,+,+,+)$:
 
-$$\begin{pmatrix} -1 & 0 & 0 & 0 \\ 0 & +1 & 0 & 0 \\ 0 & 0 & +1 & 0 \\ 0 & 0 & 0 & +1 \end{pmatrix} \quad\text{o, según la convención,}\quad \begin{pmatrix} +1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}.$$
+$$\eta = \begin{pmatrix} -1 & 0 & 0 & 0 \\ 0 & +1 & 0 & 0 \\ 0 & 0 & +1 & 0 \\ 0 & 0 & 0 & +1 \end{pmatrix}.$$
 
 Para un mapa suave $f : \mathcal{M} \to \mathcal{N}$, la métrica $g$ sobre
-$\mathcal{N}$ puede traerse a $\mathcal{M}$ como el pull-back $f^{\ast}g$, de
+$\mathcal{N}$ puede traerse a $\mathcal{M}$ como el pullback $f^{\ast}g$, de
 modo que para $X_p, Y_p \in T_p\mathcal{M}$:
 
 $$f^*g(X_p, Y_p) = g(f_*X_p, f_*Y_p).$$
@@ -171,7 +174,7 @@ Especial a la General, $\partial_\mu \to \nabla_\mu$. Por ejemplo:
 
 $$\begin{aligned} \partial_\nu F^{\mu\nu} = J^\mu &\quad\to\quad \nabla_\nu F^{\mu\nu} = J^\mu \\ \partial_\nu T^{\mu\nu} = 0 &\quad\to\quad \nabla_\nu T^{\mu\nu} = 0 \end{aligned}$$
 
-## Transporte paralelo y geodésicas
+## Transporte paralelo
 
 Dada una conexión $\nabla$ sobre un fibrado vectorial $E$, podemos definir
 direcciones horizontales en el espacio $\Gamma(E)$ de secciones. Una sección $s
@@ -209,118 +212,6 @@ $$\begin{aligned} \frac{Dv^\mu}{D\lambda} = \frac{dx^\nu}{d\lambda}\, \nabla_\nu
 donde $\Gamma^\mu_{\sigma\nu}$ determina cómo las componentes de un vector
 cambian a lo largo de una curva.
 
-Una **geodésica** es una curva a lo largo de la cual el vector tangente
-$\frac{dx^\mu}{d\lambda}$ se transporta en paralelo:
-
-$$v^\mu = \frac{dx^\mu}{d\lambda} \quad\Rightarrow\quad v^\nu \nabla_\nu v^\mu = 0 \quad\Rightarrow\quad \frac{d^2 x^\mu}{d\lambda^2} + \Gamma^\mu_{\sigma\nu} \frac{dx^\sigma}{d\lambda} \frac{dx^\nu}{d\lambda} = 0,$$
-
-que coincide con la ecuación geodésica al identificar $\Gamma^\mu_{\sigma\nu}$
-con la conexión de Levi-Civita.
-
-## Simetrías y vectores de Killing
-
-Un campo vectorial $X$ sobre una variedad riemanniana $(\mathcal{M}, g)$ es un
-**vector de Killing** si su flujo preserva la métrica, $\phi_t^{\ast} g = g$, o
-equivalentemente si la derivada de Lie de la métrica se anula:
-
-$$\mathcal{L}_X g = 0.$$
-
-Escribiendo la métrica $\mathrm{d}s^2 = g_{ij}\, \mathrm{d}x^i \mathrm{d}x^j$ y
-el campo $X = X^k \partial_k$ en coordenadas locales $(u; x^1, \dots, x^n)$, la
-ecuación de Killing queda
-
-$$X^k \partial_k g_{ij} + g_{kj} \partial_i X^k + g_{ik} \partial_j X^k = 0.$$
-
-Con la métrica $g$ tenemos un isomorfismo entre campos vectoriales y 1-formas,
-$\hat{g} : \mathfrak{X}(\mathcal{M}) \simeq \Omega^1(\mathcal{M})$, dado por
-$\hat{g}(X)(Y) = g(X, Y)$ para $X, Y \in \mathfrak{X}(\mathcal{M})$. Usando este
-isomorfismo $T_p\mathcal{M} \simeq T_p^{\ast}\mathcal{M}$ podemos inducir un
-producto interno sobre $T_p^{\ast}\mathcal{M}$.
-
-Consideremos $x^\mu \to \tilde{x}^\mu(x)$ como una transformación activa entre
-puntos de la variedad. Puntos vecinos se conectan por transformaciones
-infinitesimales:
-
-$$\tilde{x}^\mu(x) = x^\mu + \delta x^\mu = x^\mu - v^\mu.$$
-
-**Proposición.** La métrica cambia como $\delta g_{\mu\nu} = \nabla_\mu v_\nu +
-\nabla_\nu v_\mu$.
-
-_Demostración._ Recordemos que
-
-$$g_{\mu\nu}(x) \to \tilde{g}_{\mu\nu}(\tilde{x}) = \frac{\partial x^\rho}{\partial \tilde{x}^\mu} \frac{\partial x^\lambda}{\partial \tilde{x}^\nu}\, g_{\rho\lambda}(x),$$
-
-donde
-
-$$\frac{\partial \tilde{x}^\mu}{\partial x^\rho} = \delta^\mu_\rho -\partial_\rho v^\mu \quad\Rightarrow\quad \frac{\partial x^\rho}{\partial \tilde{x}^\mu} = \delta^\rho_\mu +\partial_\mu v^\rho.$$
-
-Así obtenemos
-
-$$\tilde{g}_{\mu\nu}(\tilde{x}) = (\delta^\rho_\mu + \partial_\mu v^\rho) (\delta^\lambda_\nu + \partial_\nu v^\lambda) g_{\rho\lambda}(x) = g_{\mu\nu}(x) + \partial_\mu v^\rho g_{\rho\nu}(x) + \partial_\nu v^\lambda g_{\mu\lambda}(x).$$
-
-Escribiendo $g_{\mu\nu}(x) = g_{\mu\nu}(\tilde{x} + v) = g_{\mu\nu}(\tilde{x}) +
-v^\lambda \partial_\lambda g_{\mu\nu}$, obtenemos
-
-$$\begin{aligned} \delta g_{\mu\nu} &= \tilde{g}_{\mu\nu}(\tilde{x}) - g_{\mu\nu}(\tilde{x}) \\ &= v^\lambda \partial_\lambda g_{\mu\nu} + \partial_\mu v^\rho g_{\rho\nu} + \partial_\nu v^\lambda g_{\mu\lambda} \\ &= \nabla_\mu v_\nu + \nabla_\nu v_\mu. \end{aligned}$$
-
-Para una transformación de simetría, $\delta g_{\mu\nu} = 0$ y por tanto
-
-$$\nabla_\mu v_\nu + \nabla_\nu v_\mu = 0$$
-
-(la **ecuación de Killing**), donde $v^\mu$ es un vector de Killing. Algunas
-propiedades:
-
-- Si $\partial_\alpha g_{\mu\nu} = 0$, entonces $\partial_\alpha$ es un vector
-  de Killing.
-- Si $K$ y $Z$ son vectores de Killing, entonces $\alpha K + \beta Z$ lo es.
-- Si $K$ y $Z$ son vectores de Killing, entonces $[K, Z]$ lo es.
-
-**Ejemplo.** Consideremos $\mathbb{R}^3$: $\mathrm{d}x^2 + \mathrm{d}y^2 +
-\mathrm{d}z^2$. Tres vectores de Killing son $X = \partial_x$, $Y = \partial_y$
-y $Z = \partial_z$, con componentes $X^\mu = (1, 0, 0)$, $Y^\mu = (0, 1, 0)$,
-$Z^\mu = (0, 0, 1)$: son las traslaciones a lo largo de $x$, $y$, $z$. Cambiando
-a coordenadas polares
-
-$$x = r\sin\theta\cos\varphi,\quad y = r\sin\theta\sin\varphi,\quad z = r\cos\theta,$$
-
-obtenemos $\mathrm{d}s^2 = \mathrm{d}r^2 + r^2\mathrm{d}\theta^2 +
-r^2\sin^2\theta\, \mathrm{d}\varphi^2$. Otro vector de Killing es
-
-$$R = \partial_\varphi = -y\, \partial_x + x\, \partial_y \quad\Rightarrow\quad R^\mu = (-y, x, 0).$$
-
-Permutando coordenadas obtenemos $R^\mu = (-y, x, 0)$, $S^\mu = (z, 0, -x)$,
-$T^\mu = (0, -z, y)$: las rotaciones alrededor de $z$, $y$ y $x$
-respectivamente.
-
-**Teorema de Noether.** Simetrías $\Rightarrow$ cantidades conservadas.
-
-**Proposición.** Consideremos una geodésica con vector tangente $P^\mu =
-\frac{dx^\mu}{d\lambda}$. Entonces $Q = K^\mu P_\mu$ es conservada a lo largo de
-la geodésica.
-
-_Demostración._ Tomemos la derivada direccional de $Q$:
-
-$$\begin{aligned} \frac{D(K^\nu P_\nu)}{D\lambda} &= P^\mu \nabla_\mu(K^\nu P_\nu) = P^\mu P^\nu \nabla_\mu K_\nu + (P^\mu \nabla_\mu P^\nu) K_\nu \\ &= \frac{1}{2}P^\mu P^\nu (\nabla_\mu K_\nu + \nabla_\nu K_\mu) = 0. \end{aligned}$$
-
-**Ejemplo.**
-
-- Traslaciones temporales $K = \partial_t$: $Q = K^\mu P_\mu = P_0$ (energía).
-- Traslaciones espaciales $K = \partial_i$: $Q = P_i$ (momentum).
-- Rotaciones $K = \partial_\varphi$: $Q = P_\varphi$ (momento angular).
-
-Sea $(u, \{x^i\})$ un sistema de coordenadas locales sobre $\mathcal{M}$. Ya que
-$\nabla_{\partial/\partial x^j} \frac{\partial}{\partial x^k}$ es un campo
-vectorial, puede expresarse como combinación lineal de los campos de la base
-sobre $u$:
-
-$$\nabla_{\frac{\partial}{\partial x^j}} \frac{\partial}{\partial x^k} := \Gamma^i_{jk} \frac{\partial}{\partial x^i},$$
-
-donde $\Gamma^i_{jk}$ son los símbolos de Christoffel. Si escribimos los campos
-$X = X^i \frac{\partial}{\partial x^i}$, $Y = Y^i \frac{\partial}{\partial x^i}$
-en esta base, la derivada covariante se expresa como
-
-$$\nabla_X Y = X^i \left(\frac{\partial Y^k}{\partial x^i} + \Gamma^k_{ij} Y^j\right) \frac{\partial}{\partial x^k}.$$
-
 Sea $\gamma : I \to \mathcal{M}$ una curva sobre $\mathcal{M}$ y definamos
 
 $$J(\gamma) = \{\text{campos vectoriales a lo largo de } \gamma\}.$$
@@ -353,12 +244,17 @@ con una única solución $x(t)$ para condiciones iniciales $x(0) \in
 T_{\gamma(0)}\mathcal{M}$. El vector $x(t)$ se obtiene de $x(0)$ por transporte
 paralelo a lo largo de $\gamma$.
 
+Una geodésica es una curva que transporta en paralelo su propio vector tangente.
+La ecuación geodésica, los vectores de Killing y las cantidades conservadas se
+estudian en el capítulo
+[Geodésicas]({{< relref "/apuntes/relatividad-general/3-geodésicas" >}}).
+
 ## Curvatura de Riemann
 
 Consideremos un paralelogramo infinitesimal:
 
-{{< img src="transporte-paralelo-esfera.png" alt="Un vector transportado paralelamente a lo largo de una curva sobre una esfera." caption="" class="mx-auto block w-1/2" >}}
-{{< img src="transporte-paralelogramo.png" alt="Paralelogramo infinitesimal con lados A y B y los dos caminos alternativos de transporte paralelo entre esquinas opuestas." caption="" class="mx-auto block w-2/3" >}}
+{{< svg src="transporte-paralelo-esfera.typ" alt="Un vector transportado paralelamente de A a N por dos caminos sobre una esfera: directo por un meridiano o por el ecuador y otro meridiano; llega rotado 90°." caption="Transporte paralelo de un vector por dos caminos distintos entre los mismos puntos de una esfera." >}}
+{{< svg src="transporte-paralelogramo.typ" alt="Paralelogramo infinitesimal con lados A y B y los dos caminos alternativos de transporte paralelo entre esquinas opuestas." caption="Transporte paralelo de V alrededor de un paralelogramo infinitesimal por los dos caminos posibles." >}}
 
 El cambio del vector a lo largo de un lado $\delta x^\rho$ es
 
@@ -377,7 +273,7 @@ $$\begin{aligned} \delta V^\mu &= \delta V^\mu_{(1)} - \delta V^\mu_{(2)} \\ &= 
 
 Usando $\partial_\sigma V^\nu = -\Gamma^\nu_{\sigma\lambda} V^\lambda$:
 
-$$\delta V^\mu = R^\mu_{\nu\rho\sigma} A^\rho B^\sigma V^\nu,$$
+$$\delta V^\mu = -R^\mu_{\nu\rho\sigma} A^\rho B^\sigma V^\nu,$$
 
 donde definimos el **tensor de Riemann** como
 
@@ -385,7 +281,7 @@ $$R^\mu_{\nu\rho\sigma} = \partial_\rho \Gamma^\mu_{\nu\sigma} - \partial_\sigma
 
 Por otra parte, consideremos el conmutador de derivadas covariantes:
 
-$$\begin{aligned} [\nabla_\mu, \nabla_\nu] V^\rho &= \nabla_\mu \nabla_\nu V^\rho - \nabla_\nu \nabla_\mu V^\rho \\ &= \partial_\mu(\nabla_\nu V^\rho) - \Gamma^\lambda_{\mu\nu} \nabla_\lambda V^\rho + \Gamma^\rho_{\mu\sigma} \nabla_\nu V^\sigma - (\mu \leftrightarrow \nu) \\ &= \bigl(\partial_\mu \Gamma^\rho_{\nu\sigma} - \partial_\nu \Gamma^\rho_{\mu\sigma} + \Gamma^\rho_{\mu\lambda} \Gamma^\lambda_{\nu\sigma} - \Gamma^\rho_{\nu\lambda} \Gamma^\lambda_{\mu\sigma}\bigr) V^\sigma -2\Gamma^\lambda_{\mu\nu} \nabla_\lambda V^\rho. \end{aligned}$$
+$$\begin{aligned} [\nabla_\mu, \nabla_\nu] V^\rho &= \nabla_\mu \nabla_\nu V^\rho - \nabla_\nu \nabla_\mu V^\rho \\ &= \partial_\mu(\nabla_\nu V^\rho) - \Gamma^\lambda_{\mu\nu} \nabla_\lambda V^\rho + \Gamma^\rho_{\mu\sigma} \nabla_\nu V^\sigma - (\mu \leftrightarrow \nu) \\ &= \bigl(\partial_\mu \Gamma^\rho_{\nu\sigma} - \partial_\nu \Gamma^\rho_{\mu\sigma} + \Gamma^\rho_{\mu\lambda} \Gamma^\lambda_{\nu\sigma} - \Gamma^\rho_{\nu\lambda} \Gamma^\lambda_{\mu\sigma}\bigr) V^\sigma - \bigl(\Gamma^\lambda_{\mu\nu} - \Gamma^\lambda_{\nu\mu}\bigr) \nabla_\lambda V^\rho. \end{aligned}$$
 
 Así encontramos
 
@@ -408,10 +304,10 @@ cuarto campo vectorial:
 $$R(X, Y)Z = \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{[X, Y]} Z.$$
 
 Podemos considerar el transporte paralelo sobre $S^n$ a lo largo de un camino
-cerrado recorrido en contra de las agujas del reloj: al volver, el vector es
-diferente al inicial. La curvatura de Riemann mide esa diferencia.
+cerrado: al volver, el vector es diferente al inicial. La curvatura de Riemann
+mide esa diferencia.
 
-{{< img src="transporte-bucle.png" alt="Un vector transportado paralelamente alrededor de un lazo cerrado sobre una esfera regresa al punto inicial rotado." caption="" class="mx-auto block w-1/2" >}}
+{{< svg src="transporte-bucle.typ" alt="Un vector transportado paralelamente alrededor del lazo cerrado A, B, N sobre una esfera regresa a A rotado un ángulo α." caption="Transporte paralelo alrededor de un lazo cerrado sobre una esfera." >}}
 
 Si el camino cerrado se parametriza como $(t, s) \mapsto \gamma(t, s)$, la
 diferencia de dos vectores viene dada por el tensor de Riemann:
@@ -446,21 +342,15 @@ En coordenadas locales, estas propiedades se reescriben como:
 $R^\mu_{\nu\rho\sigma}$ son independientes; el resto se relaciona por las
 simetrías de $R_{\mu\nu\rho\sigma} = g_{\mu\lambda} R^\lambda_{\nu\rho\sigma}$.
 
-Contrayendo el primer y último índice del tensor de curvatura de Riemann se
-obtiene el **tensor de Ricci**:
+**Definición (tensor de Ricci).** Contrayendo el primer y el tercer índice del
+tensor de Riemann se obtiene el tensor de Ricci:
 
-$$\mathrm{Ric}(g) = R_{ij}\, \mathrm{d}x^j \otimes \mathrm{d}x^i, \quad R_{ij} := R^s_{ijs} = R_{kijl} g^{kl}.$$
+$$R_{\mu\nu} = R^\lambda_{\mu\lambda\nu} = \partial_\lambda \Gamma^\lambda_{\mu\nu} - \partial_\nu \Gamma^\lambda_{\mu\lambda} + \Gamma^\lambda_{\lambda\rho} \Gamma^\rho_{\mu\nu} - \Gamma^\rho_{\mu\lambda} \Gamma^\lambda_{\nu\rho}.$$
 
-Si existe una constante $\Lambda$ tal que $R_{ij} = \Lambda g_{ij}$, entonces
-$(\mathcal{M}, g)$ es una **variedad de Einstein**. Contrayendo los índices de
-nuevo obtenemos el **escalar de curvatura**:
-
-$$R := R_{ij} g^{ij}.$$
-
-**Definición (tensor de Ricci).** La contracción del tensor de Riemann es
-
-$$R_{\mu\nu} = R^\lambda_{\mu\nu\lambda} = \partial_\lambda \Gamma^\lambda_{\mu\nu} - \partial_\nu \Gamma^\lambda_{\mu\lambda} + \Gamma^\lambda_{\lambda\rho} \Gamma^\rho_{\mu\nu} - \Gamma^\rho_{\mu\lambda} \Gamma^\lambda_{\nu\rho}.$$
-
-**Definición (escalar de Ricci).** La traza del tensor de Ricci es
+**Definición (escalar de Ricci).** La traza del tensor de Ricci es el escalar de
+curvatura:
 
 $$R = R^\mu_\mu = g^{\mu\nu} R_{\mu\nu}.$$
+
+Si existe una constante $\lambda$ tal que $R_{\mu\nu} = \lambda g_{\mu\nu}$,
+entonces $(\mathcal{M}, g)$ es una **variedad de Einstein**.

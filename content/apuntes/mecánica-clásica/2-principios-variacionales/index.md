@@ -2,10 +2,10 @@
 title: "Principios variacionales y ecuaciones de Lagrange"
 description:
   "El cálculo de variaciones, el principio de Hamilton, los multiplicadores de
-  Lagrange para vínculos no holónomos y las leyes de conservación."
+  Lagrange para ligaduras no holónomas y las leyes de conservación."
 lead:
   "El cálculo de variaciones, el principio de Hamilton, los multiplicadores de
-  Lagrange para vínculos no holónomos y las leyes de conservación."
+  Lagrange para ligaduras no holónomas y las leyes de conservación."
 date: 2026-12-14T00:00:00-05:00
 draft: false
 weight: 20
@@ -30,8 +30,10 @@ $$
 Así el funcional de $y$ es
 
 $$
-s[y] = \int_{x_1}^{x_2} \sqrt{1 + y'^2} \, dx, \qquad s = s(y')
+s[y] = \int_{x_1}^{x_2} \sqrt{1 + y'^2} \, dx
 $$
+
+El integrando depende de $y$ solo a través de $y'$.
 
 En general un funcional se denota por $J[y]$ y tiene la forma
 
@@ -57,8 +59,9 @@ $$
 J[\bar{y}(x)] = \int_{x_1}^{x_2} f(\bar{y}(x), \bar{y}'(x), x) \, dx = \Phi(\varepsilon)
 $$
 
-Cuando $\varepsilon = 0$, entonces $J[\bar{y}(x)]$ es máximo o mínimo. Esto
-implica que $\Phi(\varepsilon)$ es un máximo o mínimo:
+Cuando $\varepsilon = 0$, entonces $J[\bar{y}(x)]$ es estacionario (extremal).
+Esto implica que $\Phi(\varepsilon)$ tiene un punto estacionario en
+$\varepsilon = 0$:
 
 $$
 \begin{aligned}
@@ -238,14 +241,15 @@ S[q_1, \ldots, q_n] = \int_{t_1}^{t_2} L(q_1, \ldots, q_n, \dot{q}_1, \ldots, \d
 $$
 
 Las ecuaciones de movimiento son las ecuaciones de Euler para $S$. El movimiento
-de un sistema mecánico entre dos puntos en un espacio de configuraciones, en un
-intervalo de tiempo, es aquel que minimiza el funcional $S[q_1, \ldots, q_n]$
-llamado **acción**. Este principio es conocido como el principio de Hamilton o
-de mínima acción.
+de un sistema mecánico entre dos puntos en el espacio de configuración, en un
+intervalo de tiempo, es aquel que hace estacionario el funcional $S[q_1, \ldots,
+q_n]$ llamado **acción**. Este principio es conocido como el principio de
+Hamilton o de acción estacionaria. Muchas veces se le llama de "mínima acción",
+pero la acción es solo estacionaria: en general no es un mínimo.
 
 El principio de Hamilton dice: de todos los movimientos posibles que un sistema
 pudiera ejecutar partiendo de $t_1$ y llegar a $t_2$, la trayectoria física o
-realizada es aquella que torna a la acción $S[q_1, \ldots, q_n]$ mínima.
+realizada es aquella que hace estacionaria la acción $S[q_1, \ldots, q_n]$.
 
 Entonces
 
@@ -259,8 +263,9 @@ $$
 \dot{\bar{q}}_i(t) = \dot{q}_i(t) + \underbrace{\varepsilon \dot{\eta}_i(t)}_{\delta \dot{q}_i(t)}
 $$
 
-Por definición $\delta \dot{q}_i = \dfrac{d}{dt} \delta q_i(t)$, produciendo una
-variación en el funcional.
+Por definición $\delta \dot{q}_i = \dfrac{d}{dt} \delta q_i(t)$. Estas
+variaciones de $q_i$ y $\dot{q}_i$ producen una variación de la acción $S$, con
+$\delta q_i(t_1) = \delta q_i(t_2) = 0$.
 
 ### Variación del funcional
 
@@ -268,7 +273,7 @@ Del funcional $S(q_i) = \displaystyle\int_{t_1}^{t_2} L(q_i, \dot{q}_i, t) \,
 dt$ tenemos una variación en el funcional:
 
 $$
-\delta S = \int_{t_1}^{t_2} \sum_{i=1}^n \left( \frac{\partial L}{\partial q_i} \delta q_i + \frac{\partial L}{\partial \dot{q}_i} \delta \dot{q}_i \right) dt = S(\bar{q}) - S(q) \tag{α}
+\delta S = \int_{t_1}^{t_2} \sum_{i=1}^n \left( \frac{\partial L}{\partial q_i} \delta q_i + \frac{\partial L}{\partial \dot{q}_i} \delta \dot{q}_i \right) dt = S(\bar{q}) - S(q) \tag{1}
 $$
 
 donde solamente consideramos términos de primer orden:
@@ -277,7 +282,7 @@ $$
 S(\bar{q}) - S(q) = \int \left[ L(q + \delta q, \dot{q} + \delta \dot{q}, t) - L(q, \dot{q}, t) \right] dt
 $$
 
-Haciendo una integración por partes en ($\alpha$):
+Haciendo una integración por partes en (1):
 
 $$
 \delta S = \int_{t_1}^{t_2} \sum_{i=1}^n \underbrace{\left[ \frac{\partial L}{\partial q_i} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_i} \right]}_{0} \delta q_i \, dt = 0
@@ -319,14 +324,14 @@ $L$ y $\bar{L}$ generan las mismas ecuaciones.
 
 ## Principio de Hamilton para el caso no holónomo
 
-Existen coordenadas generalizadas independientes porque los vínculos son
-holónomos. Cuando los vínculos son no holónomos, en general es imposible
-introducir coordenadas generalizadas de modo que las ecuaciones de vínculo sean
+Existen coordenadas generalizadas independientes porque las ligaduras son
+holónomas. Cuando las ligaduras son no holónomas, no siempre es posible
+introducir coordenadas generalizadas de modo que las ecuaciones de ligadura sean
 satisfechas. Sin embargo, aun así es posible deducir las ecuaciones de
-movimiento a partir del principio de Hamilton en el caso de vínculos no
-holónomos.
+movimiento a partir del principio de Hamilton en el caso de ligaduras no
+holónomas.
 
-Para el caso de vínculos no holónomos, las ecuaciones diferenciales son de la
+Para el caso de ligaduras no holónomas, las ecuaciones diferenciales son de la
 forma
 
 $$
@@ -346,10 +351,10 @@ $$
 \delta S = \int_{t_1}^{t_2} dt \sum_{k=1}^n \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} \right] \delta q_k = 0
 $$
 
-Para vínculos holónomos, $q_k$ y $\delta q_k$ son independientes y arbitrarios.
-Cuando los vínculos son de la forma $\sum_{k=1}^n a_{lk} dq_k + a_{lt} dt = 0$,
-entonces $\delta q_k$ no son todos independientes entre sí porque están
-restringidos por los vínculos.
+Para ligaduras holónomas, los $\delta q_k$ son independientes y arbitrarios.
+Cuando las ligaduras son de la forma $\sum_{k=1}^n a_{lk} dq_k + a_{lt} dt = 0$,
+entonces los $\delta q_k$ no son todos independientes entre sí porque están
+limitados por las ligaduras.
 
 Si el tiempo es fijo, se tiene
 
@@ -368,62 +373,62 @@ $$
 Integrando:
 
 $$
-\int_{t_1}^{t_2} dt \sum_{l=1}^p \lambda_l \sum_{k=1}^n a_{lk} \delta q_k = 0 \tag{ω}
+\int_{t_1}^{t_2} dt \sum_{l=1}^p \lambda_l \sum_{k=1}^n a_{lk} \delta q_k = 0 \tag{2}
 $$
 
 Notar que:
 
 $$
-\delta S = \int_{t_1}^{t_2} dt \sum_{k=1}^n \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} \right] \delta q_k = 0 \tag{φ}
+\delta S = \int_{t_1}^{t_2} dt \sum_{k=1}^n \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} \right] \delta q_k = 0 \tag{3}
 $$
 
-Sumando ($\omega$) y ($\varphi$):
+Restando (2) de (3):
 
 $$
-\int_{t_1}^{t_2} dt \sum_{k=1}^n \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} + \sum_{l=1}^p \lambda_l a_{lk} \right] \delta q_k = 0
+\int_{t_1}^{t_2} dt \sum_{k=1}^n \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \sum_{l=1}^p \lambda_l a_{lk} \right] \delta q_k = 0
 $$
 
-donde $\delta q_k$ siguen siendo dependientes, pero $(n - p)$ coordenadas son
-independientes y los $p$ últimos vínculos son regidos por $\sum_{k=1}^n a_{lk}
-\delta q_k = 0$. Entonces suponemos que $\delta q_1, \ldots, \delta q_{n-p}$ son
-independientes y $\delta q_{n-p+1}, \ldots, \delta q_n$ son determinados en
-función de los que son independientes.
+donde los $\delta q_k$ siguen siendo dependientes: solo $(n - p)$ de ellos son
+independientes, porque las $p$ relaciones $\sum_{k=1}^n a_{lk} \delta q_k = 0$
+determinan los otros $p$. Entonces suponemos que $\delta q_1, \ldots, \delta
+q_{n-p}$ son independientes y $\delta q_{n-p+1}, \ldots, \delta q_n$ son
+determinados en función de los que son independientes.
 
-Podemos escoger $p$ multiplicadores de Lagrange que anulen el coeficiente de
-$\delta q_k$ para los $p$ últimos $\delta q_k$:
+Podemos escoger los $p$ multiplicadores de Lagrange de modo que se anule el
+coeficiente de cada uno de los $p$ últimos $\delta q_k$:
 
 $$
-\frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} + \sum_{l=1}^p \lambda_l a_{lk} = 0, \qquad k = n - p + 1, \ldots, n
+\frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \sum_{l=1}^p \lambda_l a_{lk} = 0, \qquad k = n - p + 1, \ldots, n
 $$
 
 Entonces
 
 $$
-\int_{t_1}^{t_2} dt \sum_{k=1}^{n-p} \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} + \sum_{l=1}^p \lambda_l a_{lk} \right] \delta q_k = 0
+\int_{t_1}^{t_2} dt \sum_{k=1}^{n-p} \left[ \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \sum_{l=1}^p \lambda_l a_{lk} \right] \delta q_k = 0
 $$
 
 como $\delta q_1, \ldots, \delta q_{n-p}$ son independientes y arbitrarios,
 entonces
 
 $$
-\frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} + \sum_{l=1}^p \lambda_l a_{lk} = 0, \qquad k = 1, \ldots, n - p
+\frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \sum_{l=1}^p \lambda_l a_{lk} = 0, \qquad k = 1, \ldots, n - p
 $$
 
 Entonces las ecuaciones de movimiento pueden ser escritas como
 
 $$
-\boxed{\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \frac{\partial L}{\partial q_k} = \sum_{l=1}^p \lambda_l a_{lk}}, \qquad k = 1, \ldots, n \tag{1}
+\boxed{\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \frac{\partial L}{\partial q_k} = \sum_{l=1}^p \lambda_l a_{lk}}, \qquad k = 1, \ldots, n \tag{4}
 $$
 
-la cual es la ecuación de movimiento para sistemas mecánicos sujetos a vínculos
-no holónomos lineales en las velocidades.
+la cual es la ecuación de movimiento para sistemas mecánicos sujetos a ligaduras
+no holónomas lineales en las velocidades.
 
 **Nota.**
 
 - $L$ solo envuelve las fuerzas aplicadas o asociadas a fuerzas activas; no
-  tiene nada que ver con las fuerzas de vínculo.
-- Se tienen $p$ ecuaciones de vínculo $\sum_{k=1}^n a_{lk} \dot{q}_k + a_{lt} =
-  0$ más $n$ ecuaciones de (1), que forman un conjunto de $(n + p)$ ecuaciones
+  tiene nada que ver con las fuerzas de ligadura.
+- Se tienen $p$ ecuaciones de ligadura $\sum_{k=1}^n a_{lk} \dot{q}_k + a_{lt} =
+  0$ más $n$ ecuaciones de (4), que forman un conjunto de $(n + p)$ ecuaciones
   para $(n + p)$ incógnitas, que son las $n$ $q_k$ y los $p$ $\lambda_l$; se
   tiene igual número de ecuaciones y de incógnitas.
 
@@ -435,8 +440,8 @@ $$
 $$
 
 donde $Q_k = -\dfrac{\partial U}{\partial q_k} + \dfrac{d}{dt} \dfrac{\partial
-U}{\partial \dot{q}_k} + Q'_k$ y $Q'_k$ es la fuerza de vínculo. Si $L = T - U$,
-entonces
+U}{\partial \dot{q}_k} + Q'_k$ y $Q'_k$ es la fuerza de ligadura. Si $L = T -
+U$, entonces
 
 $$
 Q'_k = \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \frac{\partial L}{\partial q_k}
@@ -448,11 +453,12 @@ $$
 Q'_k = \sum_{l=1}^p \lambda_l a_{lk}
 $$
 
-que son las fuerzas generalizadas de vínculo. Los multiplicadores de Lagrange
-van a dar la información sobre las fuerzas de vínculo que actúan sobre el
+que son las fuerzas generalizadas de ligadura. Los multiplicadores de Lagrange
+van a dar la información sobre las fuerzas de ligadura que actúan sobre el
 sistema.
 
-**Ejemplo.** Considerando un patinete en una superficie horizontal, donde
+**Ejemplo.** Considerando un patín (una cuchilla que solo puede deslizar en la
+dirección de su filo) sobre una superficie horizontal, donde
 
 $$
 \vec{v}_{CM} = \dot{x}\hat{x} + \dot{y}\hat{y}, \qquad \hat{u} \parallel \vec{v}_{CM}, \qquad \hat{u} = \cos\theta \hat{x} + \sin\theta \hat{y}
@@ -465,7 +471,7 @@ $$
 \vec{v}_{CM} \times \hat{u} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ \dot{x} & \dot{y} & 0 \\ \cos\theta & \sin\theta & 0 \end{vmatrix} = (\dot{x}\sin\theta - \dot{y}\cos\theta)\hat{k} = 0
 $$
 
-Tenemos la ecuación de vínculo
+Tenemos la ecuación de ligadura
 
 $$
 \dot{x}\sin\theta - \dot{y}\cos\theta = 0
@@ -475,17 +481,17 @@ Si tenemos que $q_1 = x$, $q_2 = y$ y $q_3 = \theta$, usando $\sum_{k=1}^n
 a_{lk}\dot{q}_k + a_{lt} = 0$, $l = 1, \ldots, p$, entonces
 
 $$
-a_{11} \underbrace{\dot{q}_1}_{\dot{x}} + a_{12} \underbrace{\dot{q}_2}_{\dot{y}} + a_{13} \underbrace{\dot{q}_3}_{\dot{\theta}} + a_{1t} = 0 \tag{α}
+a_{11} \underbrace{\dot{q}_1}_{\dot{x}} + a_{12} \underbrace{\dot{q}_2}_{\dot{y}} + a_{13} \underbrace{\dot{q}_3}_{\dot{\theta}} + a_{1t} = 0 \tag{5}
 $$
 
-Como tenemos una sola ecuación de vínculo, $l = 1$ y $p = 1$. Como el patinete
-se encuentra en el piso, $V = 0$ y
+Como tenemos una sola ecuación de ligadura, $l = 1$ y $p = 1$. Como el patín se
+encuentra en el piso, $V = 0$ y
 
 $$
 L = T = \frac{m}{2} (\dot{x}^2 + \dot{y}^2) + \frac{I}{2} \dot{\theta}^2
 $$
 
-Comparando con la ecuación de vínculo:
+Comparando con la ecuación de ligadura:
 
 $$
 \dot{x}\sin\theta - \dot{y}\cos\theta = 0 \quad \Rightarrow \quad a_{11} = \sin\theta, \quad a_{12} = -\cos\theta, \quad a_{13} = a_{1t} = 0
@@ -496,13 +502,13 @@ Reemplazando en la ecuación de multiplicadores de Lagrange:
 - Para $k = 1$:
 
   $$
-  \frac{d}{dt} \frac{\partial L}{\partial \dot{x}} - \frac{\partial L}{\partial x} = \lambda_1 a_{11} \quad \rightarrow \quad m\ddot{x} = \lambda_1 \sin\theta \tag{2}
+  \frac{d}{dt} \frac{\partial L}{\partial \dot{x}} - \frac{\partial L}{\partial x} = \lambda_1 a_{11} \quad \rightarrow \quad m\ddot{x} = \lambda_1 \sin\theta \tag{6}
   $$
 
 - Para $k = 2$:
 
   $$
-  \frac{d}{dt} \frac{\partial L}{\partial \dot{y}} - \frac{\partial L}{\partial y} = \lambda_1 a_{12} \quad \rightarrow \quad m\ddot{y} = -\lambda_1 \cos\theta \tag{3}
+  \frac{d}{dt} \frac{\partial L}{\partial \dot{y}} - \frac{\partial L}{\partial y} = \lambda_1 a_{12} \quad \rightarrow \quad m\ddot{y} = -\lambda_1 \cos\theta \tag{7}
   $$
 
 - Para $k = 3$:
@@ -511,20 +517,20 @@ Reemplazando en la ecuación de multiplicadores de Lagrange:
   \frac{d}{dt} \frac{\partial L}{\partial \dot{\theta}} - \frac{\partial L}{\partial \theta} = \lambda_1 a_{13} \quad \rightarrow \quad I\ddot{\theta} = 0 \quad \rightarrow \quad \theta(t) = \theta_0 + \Omega t
   $$
 
-De (2) ÷ (3):
+De (6) ÷ (7):
 
 $$
-\frac{\ddot{x}}{\ddot{y}} = -\frac{\sin\theta}{\cos\theta} \quad \Rightarrow \quad \ddot{x}\cos\theta + \ddot{y}\sin\theta = 0 \tag{4}
+\frac{\ddot{x}}{\ddot{y}} = -\frac{\sin\theta}{\cos\theta} \quad \Rightarrow \quad \ddot{x}\cos\theta + \ddot{y}\sin\theta = 0 \tag{8}
 $$
 
 Pero por la ecuación de ligadura $\dot{x}\sin\theta - \dot{y}\cos\theta = 0$,
 entonces $\dot{y} = \dot{x}\tan\theta$. Derivando:
 
 $$
-\ddot{y} = \ddot{x}\tan\theta + \dot{x}\dot{\theta}\sec^2\theta \tag{5}
+\ddot{y} = \ddot{x}\tan\theta + \dot{x}\dot{\theta}\sec^2\theta \tag{9}
 $$
 
-(5) en (4):
+(9) en (8):
 
 $$
 \begin{aligned}
@@ -541,13 +547,13 @@ $$
 y = y_0 - \frac{C}{\Omega} \cos(\theta_0 + \Omega t)
 $$
 
-Notamos que la trayectoria del patinete es una circunferencia:
+Notamos que la trayectoria del patín es una circunferencia:
 
 $$
 (x - x_0)^2 + (y - y_0)^2 = \left( \frac{C}{\Omega} \right)^2
 $$
 
-Las fuerzas de vínculo serán $Q'_k = \sum_{l=1}^p \lambda_l a_{lk}$. Para
+Las fuerzas de ligadura serán $Q'_k = \sum_{l=1}^p \lambda_l a_{lk}$. Para
 nuestro caso:
 
 $$
@@ -564,9 +570,13 @@ $$
 \vec{F}' = (Q'_x, Q'_y) = (-mC\Omega \sin\theta, \; mC\Omega \cos\theta) = k'(-\sin\theta, \cos\theta)
 $$
 
-## Vínculos holónomos y los multiplicadores de Lagrange
+con $k' = mC\Omega$ es perpendicular al filo del patín, que apunta en la
+dirección $(\cos\theta, \sin\theta)$. La ligadura solo ejerce fuerza en la
+dirección en que el patín no puede deslizar.
 
-Los vínculos holónomos son de la forma
+## Ligaduras holónomas y los multiplicadores de Lagrange
+
+Las ligaduras holónomas son de la forma
 
 $$
 f_l(q_1, \ldots, q_n, t) = 0, \qquad l = 1, \ldots, p
@@ -596,7 +606,7 @@ $$
 L = T - V = \frac{1}{2}m_1\dot{x}^2 + \frac{1}{2}m_2\dot{y}^2 + m_1gx + m_2gy
 $$
 
-El vínculo es $x + y = \mathrm{cte}$. Sea
+La ligadura es $x + y = \mathrm{cte}$. Sea
 
 $$
 f(x,y) = x + y \quad \rightarrow \quad \dot{x} + \dot{y} = 0 \tag{I}
@@ -605,12 +615,11 @@ $$
 Notar que $\dfrac{\partial f}{\partial x} = 1$ y $\dfrac{\partial f}{\partial
 y} = 1$.
 
-Sea $q_1 = x$, $q_2 = y$. Usando $\dfrac{\partial L}{\partial q_k} -
-\dfrac{d}{dt}\dfrac{\partial L}{\partial \dot{q}_k} + \lambda_l a_{lk} = 0$
-obtenemos
+Sea $q_1 = x$, $q_2 = y$. Usando $\dfrac{d}{dt}\dfrac{\partial L}{\partial
+\dot{q}_k} - \dfrac{\partial L}{\partial q_k} = \lambda_l a_{lk}$ obtenemos
 
 $$
-\frac{\partial L}{\partial x} - \frac{d}{dt} \frac{\partial L}{\partial \dot{x}} + \lambda a_{11} = 0, \qquad \frac{\partial L}{\partial y} - \frac{d}{dt} \frac{\partial L}{\partial \dot{y}} + \lambda a_{12} = 0 \tag{II}
+\frac{d}{dt} \frac{\partial L}{\partial \dot{x}} - \frac{\partial L}{\partial x} = \lambda a_{11}, \qquad \frac{d}{dt} \frac{\partial L}{\partial \dot{y}} - \frac{\partial L}{\partial y} = \lambda a_{12} \tag{II}
 $$
 
 Por otro lado
@@ -622,11 +631,11 @@ $$
 Comparando tenemos $a_{11} = 1$, $a_{12} = 1$ y $a_{1t} = 0$. En (II):
 
 $$
-m_1 g + \lambda = m_1 \ddot{x}, \qquad m_2 g + \lambda = m_2 \ddot{y} \tag{α}
+m_1 \ddot{x} - m_1 g = \lambda, \qquad m_2 \ddot{y} - m_2 g = \lambda \tag{III}
 $$
 
 Como $\dot{x} + \dot{y} = 0$, entonces $\ddot{x} = -\ddot{y}$. Resolviendo
-($\alpha$):
+(III):
 
 $$
 \ddot{x} = \frac{m_1 - m_2}{m_1 + m_2} g
@@ -638,6 +647,9 @@ $$
 \lambda = -\frac{2m_1 m_2}{m_1 + m_2} g \quad \rightarrow \quad \vec{F}_{vinc} = Q' = \lambda a_{11} \hat{x} = -\frac{2m_1 m_2}{m_1 + m_2} g \, \hat{x}
 $$
 
+La fuerza de ligadura es la tensión de la cuerda, con sentido opuesto al peso de
+$m_1$ (que apunta hacia $+x$).
+
 Por Newton:
 
 $$
@@ -646,11 +658,12 @@ $$
 
 ### Partícula que cae por un domo
 
-Una partícula se desliza sobre la superficie de un domo hemisférico. Encontrar
-la ecuación de movimiento y el ángulo donde se despega de la superficie. El
-despegue es la pérdida de contacto, es decir, el momento donde la fuerza de
-vínculo se anula; el movimiento circular sugiere usar coordenadas polares $(r,
-\varphi)$.
+Una partícula parte del reposo en la cima de un domo hemisférico de radio $a$ y
+se desliza sobre su superficie. Encontrar la ecuación de movimiento y el ángulo
+donde se despega de la superficie. El despegue es la pérdida de contacto, es
+decir, el momento donde la fuerza de ligadura se anula; el movimiento circular
+sugiere usar coordenadas polares $(r, \varphi)$, con $\varphi$ medido desde la
+vertical.
 
 Hallamos la energía cinética y potencial:
 
@@ -664,34 +677,34 @@ $$
 L = T - V = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\varphi}^2) - mgr\cos\varphi
 $$
 
-La ecuación de vínculo será $f(r, \varphi) = r - a = 0$. En la ecuación de
+La ecuación de ligadura será $f(r, \varphi) = r - a = 0$. En la ecuación de
 Lagrange:
 
 $$
-\frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} + \sum_{l=1}^p \lambda_l a_{lk} = 0, \qquad k = 1, \ldots, n, \quad \begin{cases} q_1 = r \\ q_2 = \varphi \end{cases}
+\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \frac{\partial L}{\partial q_k} = \sum_{l=1}^p \lambda_l a_{lk}, \qquad k = 1, \ldots, n, \quad \begin{cases} q_1 = r \\ q_2 = \varphi \end{cases}
 $$
 
-Como tenemos una ecuación de vínculo, $l = p = 1$:
+Como tenemos una ecuación de ligadura, $l = p = 1$:
 
 $$
-\frac{\partial L}{\partial r} - \frac{d}{dt} \frac{\partial L}{\partial \dot{r}} + \lambda a_{11} = 0, \qquad \frac{\partial L}{\partial \varphi} - \frac{d}{dt} \frac{\partial L}{\partial \dot{\varphi}} + \lambda a_{12} = 0 \tag{α}
+\frac{d}{dt} \frac{\partial L}{\partial \dot{r}} - \frac{\partial L}{\partial r} = \lambda a_{11}, \qquad \frac{d}{dt} \frac{\partial L}{\partial \dot{\varphi}} - \frac{\partial L}{\partial \varphi} = \lambda a_{12} \tag{IV}
 $$
 
 Ahora usando la condición de linealidad de la velocidad:
 
 $$
-a_{11}\dot{r} + a_{12}\dot{\varphi} + a_{1t} = 0 \tag{6}
+a_{11}\dot{r} + a_{12}\dot{\varphi} + a_{1t} = 0 \tag{10}
 $$
 
 De la ecuación de ligadura $f(r, \varphi) = r - a = 0$, entonces
 
 $$
-\dot{r} = 0 \tag{7}
+\dot{r} = 0 \tag{11}
 $$
 
-#### Cálculo de a₁₁ y a₁₂
+#### Cálculo de $a_{11}$ y $a_{12}$
 
-**Forma 1.** Comparando (6) y (7): $a_{11} = 1$, $a_{12} = 0$ y $a_{1t} = 0$.
+**Forma 1.** Comparando (10) y (11): $a_{11} = 1$, $a_{12} = 0$ y $a_{1t} = 0$.
 
 **Forma 2.** Teniendo que $a_{lk} = \dfrac{\partial f_l}{\partial q_k}$ con
 $f_l(r, \varphi) = r - a$, entonces
@@ -700,28 +713,28 @@ $$
 a_{11} = \frac{\partial f_l}{\partial r} = 1, \qquad a_{12} = \frac{\partial f_l}{\partial \varphi} = 0
 $$
 
-En ($\alpha$):
+En (IV):
 
 $$
-\frac{\partial L}{\partial r} - \frac{d}{dt} \frac{\partial L}{\partial \dot{r}} + \lambda = 0, \qquad \frac{\partial L}{\partial \varphi} - \frac{d}{dt} \frac{\partial L}{\partial \dot{\varphi}} = 0
+\frac{d}{dt} \frac{\partial L}{\partial \dot{r}} - \frac{\partial L}{\partial r} = \lambda, \qquad \frac{d}{dt} \frac{\partial L}{\partial \dot{\varphi}} - \frac{\partial L}{\partial \varphi} = 0
 $$
 
 Efectuando las operaciones se tiene
 
 $$
 \begin{aligned}
-mr\dot{\varphi}^2 - mg\cos\varphi - m\ddot{r} + \lambda &= 0 \\
-mgr\sin\varphi - mr^2\ddot{\varphi} - 2mr\dot{r}\dot{\varphi} &= 0
+m\ddot{r} - mr\dot{\varphi}^2 + mg\cos\varphi &= \lambda \\
+mr^2\ddot{\varphi} + 2mr\dot{r}\dot{\varphi} - mgr\sin\varphi &= 0
 \end{aligned}
 $$
 
 Usando la condición $r = a$, entonces $\dot{r} = \ddot{r} = 0$, obtenemos:
 
 $$
-ma\dot{\varphi}^2 - mg\cos\varphi + \lambda = 0, \qquad mga\sin\varphi - ma^2\ddot{\varphi} = 0 \tag{8}
+-ma\dot{\varphi}^2 + mg\cos\varphi = \lambda, \qquad ma^2\ddot{\varphi} - mga\sin\varphi = 0 \tag{V}
 $$
 
-De (8):
+De (V):
 
 $$
 \ddot{\varphi} = \frac{g}{a} \sin\varphi
@@ -732,8 +745,11 @@ Haciendo $\ddot{\varphi} = \dfrac{d\dot{\varphi}}{dt} =
 \dfrac{d\dot{\varphi}}{d\varphi}$:
 
 $$
-\dot{\varphi} \frac{d\dot{\varphi}}{d\varphi} = \frac{g}{a} \sin\varphi \quad \rightarrow \quad \int_0^\varphi \dot{\varphi} \, d\dot{\varphi} = \frac{g}{a} \int \sin\varphi \, d\varphi
+\dot{\varphi} \frac{d\dot{\varphi}}{d\varphi} = \frac{g}{a} \sin\varphi \quad \rightarrow \quad \int_0^{\dot{\varphi}} \dot{\varphi}' \, d\dot{\varphi}' = \frac{g}{a} \int_0^\varphi \sin\varphi' \, d\varphi'
 $$
+
+donde los límites inferiores corresponden al reposo en la cima ($\varphi = 0$,
+$\dot{\varphi} = 0$). Entonces
 
 $$
 \frac{\dot{\varphi}^2}{2} = \frac{g}{a} (1 - \cos\varphi)
@@ -742,40 +758,31 @@ $$
 Despejando el tiempo:
 
 $$
-dt = \frac{d\varphi}{2\sqrt{\frac{g}{a}(1 - \cos\varphi)}} \quad \rightarrow \quad t = \int_0^\varphi \frac{d\varphi}{2\sqrt{\frac{g}{a}(1 - \cos\varphi)}}
+dt = \frac{d\varphi}{\sqrt{\frac{2g}{a}(1 - \cos\varphi)}} \quad \rightarrow \quad t = \int_0^\varphi \frac{d\varphi'}{\sqrt{\frac{2g}{a}(1 - \cos\varphi')}}
 $$
 
-notamos que la integral diverge.
+Cerca de $\varphi = 0$ se tiene $1 - \cos\varphi \approx \varphi^2/2$ y el
+integrando se comporta como $1/\varphi$, así que la integral diverge. La cima es
+un equilibrio inestable: con reposo exacto la partícula nunca sale de ella. En
+la práctica basta una perturbación pequeña, y la ecuación (V) describe el
+movimiento a partir de ahí.
 
-Usando la ecuación (8) para obtener $\lambda$:
+Usando la ecuación (V) para obtener $\lambda$:
 
 $$
 \lambda = mg\cos\varphi - ma\dot{\varphi}^2 = mg\cos\varphi - ma\left( \frac{2g}{a} - \frac{2g}{a}\cos\varphi \right) = mg(3\cos\varphi - 2)
 $$
 
-La fuerza de vínculo será
+La fuerza de ligadura será
 
 $$
-F^{vinc} = a_{11} \lambda = mg(3\cos\varphi - 2)
+F^{lig} = a_{11} \lambda = mg(3\cos\varphi - 2)
 $$
 
-haciendo $F^{vinc} = 0$, entonces $3\cos\varphi - 2 = 0$ y
+haciendo $F^{lig} = 0$, entonces $3\cos\varphi - 2 = 0$ y
 
 $$
 \boxed{\varphi = \arccos \frac{2}{3}}
-$$
-
-### Cilindro fijo
-
-Sea un cilindro fijo sobre el cual rueda otro cilindro de radio $a$ sin
-deslizar. Calcular el momento que este cilindro abandona la superficie del
-cilindro fijo.
-
-Consideramos tres coordenadas independientes $r$, $\theta$ y $\varphi$, entonces
-su lagrangiano:
-
-$$
-L = T - V = \frac{m}{2} (\dot{r}^2 + r^2\dot{\theta}^2) + \frac{I}{2} \dot{\varphi}^2 - mgr\cos\theta
 $$
 
 ## Propiedades de simetría y leyes de conservación
@@ -803,8 +810,8 @@ $$
 \end{aligned}
 $$
 
-Por lo tanto $f(x, \dot{x}, t)$ es una constante de movimiento para el
-oscilador.
+En el cálculo se usó $\ddot{x} = -\omega^2 x$. Por lo tanto $f(x, \dot{x}, t)$
+es una constante de movimiento para el oscilador.
 
 **Definición.** El momento conjugado $p_i$ a una coordenada $q_i$ es definido
 por
@@ -865,7 +872,7 @@ haciendo una transformación infinitesimal $\vec{r}_i \rightarrow \vec{r}'_i =
 Analizando $L$ con la transformación:
 
 $$
-\delta L = L(\vec{r}'_i, \vec{v}'_i, t) - L(\vec{r}_i, \vec{v}_i, t) = \sum_{i=1}^n \left( \frac{\partial L}{\partial \vec{r}_i} \delta \vec{r}_i + \frac{\partial L}{\partial \vec{v}_i} \delta \vec{v}_i \right)
+\delta L = L(\vec{r}'_i, \vec{v}'_i, t) - L(\vec{r}_i, \vec{v}_i, t) = \sum_{i=1}^N \left( \frac{\partial L}{\partial \vec{r}_i} \cdot \delta \vec{r}_i + \frac{\partial L}{\partial \vec{v}_i} \cdot \delta \vec{v}_i \right)
 $$
 
 En coordenadas cartesianas:
@@ -888,6 +895,11 @@ $$
 
 #### Rotación infinitesimal
 
+Una rotación infinitesimal de ángulo $\delta\theta$ alrededor de un eje desplaza
+la partícula $i$ sobre una circunferencia centrada en el eje. Si $\alpha$ es el
+ángulo entre el eje y $\vec{r}_i$, el radio de la circunferencia es $r_i
+\sin\alpha$ y
+
 $$
 \|\delta \vec{r}_i\| = r_i \sin\alpha \, \delta\theta
 $$
@@ -898,20 +910,21 @@ $$
 \delta \vec{r}_i = \delta\vec{\theta} \times \vec{r}_i, \qquad \delta \vec{v}_i = \delta\vec{\theta} \times \vec{v}_i
 $$
 
-**Teorema.** Si $L$ y los vínculos son invariantes bajo traslaciones, entonces
+**Teorema.** Si $L$ y las ligaduras son invariantes bajo traslaciones, entonces
 el momento lineal total del sistema se conserva.
 
 **Demostración.** Sea la lagrangiana modificada $\mathcal{L} = L + \sum_{l=1}^p
 \lambda_l f_l$, la cual nos proporciona las ecuaciones correctas de movimiento,
-donde $f_l$ son las ecuaciones de vínculo.
+donde $f_l$ son las ecuaciones de ligadura.
 
-Como $\delta\mathcal{L} = 0$, entonces
+Como $L$ y las ligaduras $f_l$ son invariantes bajo la traslación,
+$\delta\mathcal{L} = 0$. Entonces
 
 $$
 \delta\mathcal{L} = \sum_{i=1}^N \frac{\partial \mathcal{L}}{\partial \vec{r}_i} (\delta \vec{r}_i) = \sum_{i=1}^N \frac{\partial \mathcal{L}}{\partial \vec{r}_i} (\varepsilon\hat{n}) = 0
 $$
 
-esta ecuación es para vínculos holónomos. Usando las ecuaciones de Lagrange:
+esta ecuación es para ligaduras holónomas. Usando las ecuaciones de Lagrange:
 
 $$
 \frac{d}{dt} \frac{\partial \mathcal{L}}{\partial \dot{\vec{r}}_i} - \frac{\partial \mathcal{L}}{\partial \vec{r}_i} = 0
@@ -928,7 +941,7 @@ $$
 Como $0 = \dfrac{d}{dt} \sum_i \vec{p}_i$, entonces $\vec{P} = \sum_i
 \vec{p}_i = \mathrm{cte}$.
 
-**Teorema.** Si $L$ y los vínculos son invariantes bajo rotaciones arbitrarias,
+**Teorema.** Si $L$ y las ligaduras son invariantes bajo rotaciones arbitrarias,
 entonces el momento angular total del sistema se conserva.
 
 **Demostración.** Partiendo de
@@ -1023,7 +1036,7 @@ $$
 h = \sum_k \dot{q}_k \frac{\partial L}{\partial \dot{q}_k} - L = \sum_k \dot{q}_k \frac{\partial T}{\partial \dot{q}_k} - (T - V)
 $$
 
-Suponiendo que los vínculos no dependen explícitamente del tiempo, $\vec{r}_i =
+Suponiendo que las ligaduras no dependen explícitamente del tiempo, $\vec{r}_i =
 \vec{r}_i(q_k)$, entonces $\dfrac{\partial \vec{r}_i}{\partial t} = 0$ y
 
 $$
@@ -1035,7 +1048,7 @@ $$
 Sea $f(x_1, \ldots, x_n)$; multiplicamos cada variable por $\lambda$:
 
 $$
-f(\lambda x_1, \ldots, \lambda x_n) = \lambda^p f(x_1, \ldots, x_n), \quad \forall \lambda
+f(\lambda x_1, \ldots, \lambda x_n) = \lambda^p f(x_1, \ldots, x_n), \quad \forall \lambda > 0
 $$
 
 entonces $f$ es una función homogénea de grado $p$.
@@ -1129,7 +1142,8 @@ $$
 \Delta S = \varepsilon \int_{t_1}^{t_2} \left[ \sum_{i=1}^n \left( \frac{\partial L}{\partial q_i} \psi_i + \frac{\partial L}{\partial \dot{q}_i} \xi_i \right) + \frac{\partial L}{\partial t} X + L\dot{X} \right] dt = 0
 $$
 
-Si $\Delta S = 0$, siendo $\varepsilon$ y $dt$ arbitrarios, entonces
+Si $\Delta S = 0$ para $\varepsilon$ y límites $t_1$, $t_2$ arbitrarios, el
+integrando se anula:
 
 $$
 \sum_{i=1}^n \left[ \frac{\partial L}{\partial q_i} \psi_i + \frac{\partial L}{\partial \dot{q}_i} (\dot{\psi}_i - \dot{q}_i \dot{X}) \right] + \frac{\partial L}{\partial t} X + L\dot{X} = 0
@@ -1157,78 +1171,112 @@ $$
 
 **Ejemplo.** Recordando la transformación temporal $t' = t + \varepsilon$ y
 $q'_i(t') = q_i(t)$, entonces $X = 1$ y $\psi_i = 0$, y la cantidad conservada
-es $-h$: la energía.
+es $h$: la energía.
 
-**Ejemplo.** Oscilador armónico amortiguado $\ddot{x} + \lambda\dot{x} +
-\omega^2 x = 0$. Existen varios lagrangianos equivalentes:
+**Ejemplo.** Oscilador armónico amortiguado $\ddot{x} + \gamma\dot{x} + \omega^2
+x = 0$. Un lagrangiano que da esta ecuación es:
 
 $$
-L = e^{\lambda t} \left( \frac{m\dot{x}^2}{2} - \frac{m\omega^2}{2} x^2 \right) \quad \rightarrow \quad e^{\lambda t} (m\ddot{x} + m\lambda\dot{x} + m\omega^2 x) = 0
+L = e^{\gamma t} \left( \frac{m\dot{x}^2}{2} - \frac{m\omega^2}{2} x^2 \right) \quad \rightarrow \quad e^{\gamma t} (m\ddot{x} + m\gamma\dot{x} + m\omega^2 x) = 0
 $$
 
 entonces
 
 $$
-S = \int_{t_1}^{t_2} e^{\lambda t} \left( \frac{m\dot{x}^2}{2} - \frac{m\omega^2}{2} x^2 \right) dt
+S = \int_{t_1}^{t_2} e^{\gamma t} \left( \frac{m\dot{x}^2}{2} - \frac{m\omega^2}{2} x^2 \right) dt
 $$
 
 Por inspección, notamos que la acción es invariante sobre una transformación
 finita. Haciendo
 
 $$
-t = t' + \alpha, \qquad x'(t') = e^{-\lambda\alpha/2} x(t)
+t = t' + \alpha, \qquad x'(t') = e^{-\gamma\alpha/2} x(t)
 $$
 
 entonces
 
 $$
 \begin{aligned}
-S' &= \int_{t'_1}^{t'_2} e^{\lambda t'} \left( \frac{m}{2} \left( \frac{dx'(t')}{dt'} \right)^2 - \frac{m\omega^2}{2} x'^2(t') \right) dt' \\
-S' &= \int_{t_1}^{t_2} e^{\lambda t} e^{\lambda\alpha} \left( \frac{m}{2} e^{-\lambda\alpha} \dot{x}^2 - \frac{m\omega^2}{2} e^{-\lambda\alpha} x^2 \right) dt = S
+S' &= \int_{t'_1}^{t'_2} e^{\gamma t'} \left( \frac{m}{2} \left( \frac{dx'(t')}{dt'} \right)^2 - \frac{m\omega^2}{2} x'^2(t') \right) dt' \\
+S' &= \int_{t_1}^{t_2} e^{\gamma t} e^{\gamma\alpha} \left( \frac{m}{2} e^{-\gamma\alpha} \dot{x}^2 - \frac{m\omega^2}{2} e^{-\gamma\alpha} x^2 \right) dt = S
 \end{aligned}
 $$
 
 Suponiendo $\alpha = \varepsilon$ infinitesimal:
 
 $$
-t' = t + \varepsilon, \qquad x'(t') = e^{-\lambda\varepsilon/2} x(t) = \left( 1 - \frac{\lambda\varepsilon}{2} \right) x = x - \frac{\lambda\varepsilon}{2} x
+t' = t + \varepsilon, \qquad x'(t') = e^{-\gamma\varepsilon/2} x(t) = \left( 1 - \frac{\gamma\varepsilon}{2} \right) x = x - \frac{\gamma\varepsilon}{2} x
 $$
 
-Luego $X = 1$ y $\psi = -\dfrac{\lambda}{2}x$. Por tanto la cantidad de
-movimiento asociada es
+Luego $X = 1$ y $\psi = -\dfrac{\gamma}{2}x$. Por tanto la cantidad conservada
+asociada es
 
 $$
-\frac{\partial L}{\partial \dot{x}} \left( \dot{x} X - \psi \right) - LX = C \quad \rightarrow \quad \frac{\partial L}{\partial \dot{x}} \left( \dot{x} + \frac{\lambda}{2} x \right) - L = C
+\frac{\partial L}{\partial \dot{x}} \left( \dot{x} X - \psi \right) - LX = C \quad \rightarrow \quad \frac{\partial L}{\partial \dot{x}} \left( \dot{x} + \frac{\gamma}{2} x \right) - L = C
 $$
 
 entonces
 
 $$
-e^{\lambda t} m\dot{x} \left( \dot{x} + \frac{\lambda}{2} x \right) - e^{\lambda t} \left( \frac{m\dot{x}^2}{2} - \frac{m\omega^2}{2} x^2 \right) = C
+e^{\gamma t} m\dot{x} \left( \dot{x} + \frac{\gamma}{2} x \right) - e^{\gamma t} \left( \frac{m\dot{x}^2}{2} - \frac{m\omega^2}{2} x^2 \right) = C
 $$
 
 $$
-e^{\lambda t} \left( \frac{m\dot{x}^2}{2} + \frac{m\omega^2}{2} x^2 + \frac{m\lambda}{2} x\dot{x} \right) = C
+e^{\gamma t} \left( \frac{m\dot{x}^2}{2} + \frac{m\omega^2}{2} x^2 + \frac{m\gamma}{2} x\dot{x} \right) = C
 $$
 
 ## Problemas
 
-1. (a) Hallar el extremal del funcional $J = \displaystyle\int_1^2 (y' + y)^2 \,
+1. Halle los extremales del funcional $J = \displaystyle\int_{x_1}^{x_2} (y'^2 +
+   y^2 + 2ye^x) \, dx$.
+
+   **Solución.** Con $f = y'^2 + y^2 + 2ye^x$, la ecuación de Euler
+   $\dfrac{\partial f}{\partial y} - \dfrac{d}{dx}\dfrac{\partial f}{\partial
+   y'} = 0$ da
+
+   $$
+   2y + 2e^x - 2y'' = 0 \quad \rightarrow \quad y'' - y = e^x
+   $$
+
+   La solución general es
+
+   $$
+   y = c_1 e^x + c_2 e^{-x} + \frac{1}{2} x e^x
+   $$
+
+2. Halle la extremal del funcional $J = \displaystyle\int_1^2 \dfrac{y'^2}{4x}
+   \, dx$ con $y(1) = 5$ e $y(2) = 11$. ¿Es un máximo o un mínimo?
+
+   **Solución.** Con $f = \dfrac{y'^2}{4x}$, la ecuación de Euler da
+
+   $$
+   \frac{d}{dx}\left( \frac{y'}{2x} \right) = 0 \quad \rightarrow \quad y' = c_1 x \quad \rightarrow \quad y = \frac{c_1}{2} x^2 + c_2
+   $$
+
+   Las condiciones de frontera dan $c_1 = 4$ y $c_2 = 3$, es decir,
+
+   $$
+   y = 2x^2 + 3
+   $$
+
+   Como $f_{y'y'} = \dfrac{1}{2x} > 0$ en $[1, 2]$, la extremal es un mínimo.
+
+3. (a) Halle el extremal del funcional $J = \displaystyle\int_1^2 (y' + y)^2 \,
    dx$ bajo la condición de frontera $y(1) = 1$ y $y(2) = 0$. (b) Demuestre la
    invariancia de la ecuación de Euler frente a cambios de coordenadas.
 
-2. Halle la ecuación de Euler-Lagrange para el funcional de orden superior
+4. Halle la ecuación de Euler-Lagrange para el funcional de orden superior
    $J[y(x)] = \displaystyle\int_a^b f(x, y(x), y'(x), y''(x)) \, dx$ con las
    condiciones de frontera $y(a) = A$, $y(b) = B$, $y'(a) = A'$ e $y'(b) = B'$.
 
-3. Problema de Kelvin: supongamos que en el plano $XOY$ está distribuida una
-   masa de densidad continua $\mu(x,y)$ y que se tiene en el plano una curva
-   $\Gamma$ suave a trozos y dos puntos $P_1$ y $P_2$ sobre la misma. Entre
-   todas las curvas $C$ de longitud fija $L$ que unen estos puntos, hállese la
-   que, conjuntamente con el arco $P_1P_2$ de la curva $\Gamma$, forme un
-   recinto $D$ de masa máxima. Los puntos $P_1$ y $P_2$ pueden coincidir.
+5. Problema de Kelvin: suponga que en el plano $XOY$ está distribuida una masa
+   de densidad continua $\mu(x,y)$ y que se tiene en el plano una curva $\Gamma$
+   suave a trozos y dos puntos $P_1$ y $P_2$ sobre la misma. Entre todas las
+   curvas $C$ de longitud fija $L$ que unen estos puntos, halle la que,
+   conjuntamente con el arco $P_1P_2$ de la curva $\Gamma$, forme un recinto $D$
+   de masa máxima. Los puntos $P_1$ y $P_2$ pueden coincidir.
 
-4. (a) Una partícula se mueve a lo largo de una hélice dada por las ecuaciones
+6. (a) Una partícula se mueve a lo largo de una hélice dada por las ecuaciones
    $\rho = az$ y $\varphi = -bz$ ($a$ y $b$ son constantes) en un campo
    gravitatorio con aceleración de magnitud $g$. Demuestre que la ecuación de
    movimiento está dada por
@@ -1247,17 +1295,17 @@ $$
    resuelva las ecuaciones de movimiento. ¿Qué sistema describe $L$? ¿Qué tiene
    de especial la situación $ac = b^2$?
 
-5. Halle las ecuaciones de movimiento para los siguientes lagrangianos:
+7. Halle las ecuaciones de movimiento para los siguientes lagrangianos:
 
    - $L(x, \dot{x}) = e^{x^2 - \dot{x}} + 2\dot{x} e^{-x^2}
      \displaystyle\int_0^{\dot{x}} e^{-y^2} dy$
    - $L(x, \dot{x}, t) = \dfrac{1}{2}m(\dot{x}^2 - \omega^2x^2)e^{\gamma t}$,
      donde $\omega$ y $\gamma$ son constantes positivas.
 
-6. Encuentre la ecuación de movimiento de un péndulo paramétrico de masa $m$
+8. Encuentre la ecuación de movimiento de un péndulo paramétrico de masa $m$
    cuya longitud se hace variar de la forma $l = l_0(1 + b\sin\omega t)$.
 
-7. El lagrangiano de un sistema esclerónomo con tres grados de libertad viene
+9. El lagrangiano de un sistema esclerónomo con tres grados de libertad viene
    dado por
 
    $$
@@ -1268,19 +1316,19 @@ $$
    Obtenga las ecuaciones de movimiento. (b) ¿Es posible resolver las ecuaciones
    de movimiento? Si es posible, demuestre que son integrables.
 
-8. Un péndulo compuesto está formado por una varilla de masa despreciable y
-   longitud $l$, con un extremo fijo y el otro conectado al punto medio de una
-   segunda varilla de masa despreciable y longitud $a$ ($a < l$), en cuyos
-   extremos hay dos masas $m_1$ y $m_2$. Las varillas pueden rotar sin fricción
-   en un mismo plano vertical. Encuentre las ecuaciones de movimiento de este
-   sistema.
+10. Un péndulo compuesto está formado por una varilla de masa despreciable y
+    longitud $l$, con un extremo fijo y el otro conectado al punto medio de una
+    segunda varilla de masa despreciable y longitud $a$ ($a < l$), en cuyos
+    extremos hay dos masas $m_1$ y $m_2$. Las varillas pueden rotar sin fricción
+    en un mismo plano vertical. Encuentre las ecuaciones de movimiento de este
+    sistema.
 
-9. La energía cinética de un sistema dinámico es $T = \dfrac{1}{2}(q_1^2 +
-   q_2^2)(\dot{q}_1^2 + \dot{q}_2^2)$ y la energía potencial es $V =
-   \dfrac{1}{q_1^2 + q_2^2}$. Demuestre que la relación entre $q_1$ y $q_2$ es
+11. La energía cinética de un sistema dinámico es $T = \dfrac{1}{2}(q_1^2 +
+    q_2^2)(\dot{q}_1^2 + \dot{q}_2^2)$ y la energía potencial es $V =
+    \dfrac{1}{q_1^2 + q_2^2}$. Demuestre que la relación entre $q_1$ y $q_2$ es
 
-   $$
-   a^2q_1^2 + b^2q_2^2 + 2abq_1q_2\cos\gamma = \sin^2\gamma
-   $$
+$$
+a^2q_1^2 + b^2q_2^2 + 2abq_1q_2\cos\gamma = \sin^2\gamma
+$$
 
-   donde $a$, $b$, $\gamma$ son constantes de integración.
+donde $a$, $b$, $\gamma$ son constantes de integración.

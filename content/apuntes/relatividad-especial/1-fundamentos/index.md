@@ -17,12 +17,12 @@ types: ["física"]
 
 A finales del siglo XIX, la mecánica clásica era una teoría cuyas ecuaciones de
 movimiento eran invariantes bajo las llamadas transformaciones de Galileo. Estas
-incluyen rotaciones en el espacio tridimensional y _boosts_. Primero repasemos
-los axiomas de Newton:
+incluyen rotaciones en el espacio tridimensional e impulsos (_boosts_). Primero
+repasemos los axiomas de Newton:
 
 1. Existe un sistema inercial de referencia en el que el movimiento de una
    partícula sobre la que no actúan fuerzas externas se describe mediante una
-   velocidad constante, $\vec{v} = \mathbf{v} = \text{cte}$.
+   velocidad constante, $\mathbf{v} = \text{cte}$.
 2. En sistemas inerciales, el movimiento de una partícula bajo la influencia de
    una fuerza se describe mediante la ecuación de movimiento $m\mathbf{a} =
    \sum_i \mathbf{F}_i = \dot{\mathbf{p}}$, donde $\mathbf{p} = m\mathbf{v}$.
@@ -87,6 +87,12 @@ postulados:
    inerciales.
 2. La luz se propaga a la misma velocidad $c$ en todos los sistemas de
    referencia inerciales, sin importar el estado de movimiento del emisor.
+
+Las transformaciones de Lorentz, la dinámica relativista y los diagramas de
+espacio-tiempo se presentan en el [capítulo de principio de equivalencia y
+relatividad
+especial]({{< relref "/apuntes/relatividad-general/2-relatividad-especial" >}})
+del curso de relatividad general.
 
 ## Bibliografía
 
