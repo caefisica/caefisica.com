@@ -353,18 +353,21 @@ constante cosmológica ($w = -1$), $\rho$ constante.
       cada caso?
 
 6. **Parámetros en inflación.** Derive algunas identidades útiles que involucran
-   los parámetros de desaceleración durante la inflación en tiempo conforme
-   $\tau$.
+   los parámetros de rodadura lenta durante la inflación en tiempo conforme
+   $\tau$. Con $t$ el tiempo cósmico y $\varphi$ el inflatón, se definen
+
+   $$\varepsilon \equiv \frac{d}{dt}\left(\frac{1}{H}\right) = -\frac{\dot{H}}{H^2}, \qquad \delta \equiv -\frac{\ddot{\varphi}}{H\dot{\varphi}}.$$
 
    1. Demuestre que $\frac{d}{d\tau}\left(\frac{1}{aH}\right) = \varepsilon -
       1$.
    2. Muestre que el factor de Hubble satisface $4\pi G\dot{\varphi}^2 =
       \varepsilon H^2$.
    3. Usando las definiciones de $\varepsilon$ y $\delta$, demuestre que
-      $\frac{d\varepsilon}{dt} = -2aH\varepsilon(\varepsilon + \delta)$.
-   4. Exprese los parámetros de desaceleración $\varepsilon$ y $\delta$ en
-      términos del potencial $V$ y sus derivadas respecto a $\varphi$. Demuestre
-      que $$\varepsilon = \frac{1}{16\pi G}\left(\frac{V'}{V}\right)^2, \quad \delta = -\varepsilon + \frac{1}{8\pi G}\frac{V''}{V},$$
+      $\frac{d\varepsilon}{d\tau} = 2aH\varepsilon(\varepsilon - \delta)$.
+   4. Exprese $\varepsilon$ y $\delta$ en términos del potencial $V$ y sus
+      derivadas respecto a $\varphi$. Demuestre que, en la aproximación de
+      rodadura
+      lenta, $$\varepsilon = \frac{1}{16\pi G}\left(\frac{V'}{V}\right)^2, \quad \delta = -\varepsilon + \frac{1}{8\pi G}\frac{V''}{V},$$
       donde las primas denotan derivadas respecto a $\varphi$.
 
 7. **Usando el campo de Higgs como inflatón.** Estudie si el campo de Higgs
