@@ -144,6 +144,17 @@
     }
   }
 
+  /* A Typst figure keeps its drawn size, so its text matches the page's. */
+  .typst-figure {
+    max-width: none;
+    text-align: center;
+
+    & svg {
+      width: auto;
+      max-width: 100%;
+    }
+  }
+
   /* The button clipboard.ts adds to every code block. */
   .copy-button {
     position: absolute;

@@ -7,6 +7,7 @@ resources
 hugo_stats.json
 assets/jsconfig.json
 assets/math.json
+assets/figuras
 .hugo_build.lock
 
 # wrangler dev state

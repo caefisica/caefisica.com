@@ -19,7 +19,7 @@ funciones reales y vectoriales de una o más variables.
 Los vectores son objetos matemáticos que tienen módulo, dirección y sentido. Se
 representan gráficamente mediante una flecha.
 
-{{< img src="vector.png" alt="Flecha que muestra el módulo, la dirección, el sentido y el punto de aplicación de un vector" caption="Componentes de un vector." class="mx-auto block w-2/3" >}}
+{{< svg src="vector.typ" alt="Flecha que muestra el módulo, la dirección, el sentido y el punto de aplicación de un vector" caption="Componentes de un vector." >}}
 
 Un vector en $\mathbb{R}^3$ es una terna ordenada de números reales:
 
