@@ -15,6 +15,18 @@
     "url": "https://www.igp.gob.pe/convocatorias/docs/2026/bases-proceso-cas-na-013-2026-igp-analista-de-aduanas-oa-ufl.pdf"
   },
   {
+    "id": "gobpe-ingemmet-8795609-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Otro",
+    "number": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+    "title": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+    "published": "2026-12-14",
+    "stipend": 3554.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10917034/8795609-bases-cap-003-2026-drme.pdf"
+  },
+  {
     "id": "gobpe-ingemmet-8926638-0",
     "source": "gobpe-ingemmet",
     "employer": "INGEMMET",
@@ -219,18 +231,6 @@
     "url": "https://cdn.www.gob.pe/uploads/document/file/10917083/8795645-bases-cap-004-2026-dl.pdf"
   },
   {
-    "id": "gobpe-ingemmet-8795609-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Otro",
-    "number": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-    "title": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-    "published": "2026-12-07",
-    "stipend": 3554.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/10917034/8795609-bases-cap-003-2026-drme.pdf"
-  },
-  {
     "id": "bumeran-1118690620",
     "source": "bumeran",
     "employer": "Caja Ica",
@@ -362,7 +362,7 @@
     "number": "",
     "title": "Asistente de Metrologia / Cercado de Lima",
     "published": "2026-11-30",
-    "closes": "2027-02-28",
+    "closes": "2026-12-14",
     "place": "Lima, Lima, Peru",
     "unit": "Ingenierías",
     "degrees": "Sistema Integrado de Gestión de PROMECAL. Realizar las demás actividades o tareas que su Jefe inmediato lo asigne. ¿Qué necesitas tener para trabajar con nosotros? Formación: Egresados o Bachiller en Física, Ingeniería Física o afines Experiencia: Experiencia de 6 meses en calibración de instrumentos. Conocimiento: Conocimiento en instrumentos de medición. Conocimiento: Conocimiento en calibración",
@@ -376,7 +376,7 @@
     ],
     "stipend": null,
     "vacancies": 1,
-    "state": "activo",
+    "state": "offline",
     "url": "https://www.bumeran.com.pe/empleos/asistente-de-metrologia-cercado-de-lima-promelsa-1118683584.html"
   },
   {

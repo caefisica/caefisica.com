@@ -1,5 +1,25 @@
 [
  {
+  "id": "gobpe-ingemmet-8795609-0",
+  "source": "gobpe-ingemmet",
+  "employer": "INGEMMET",
+  "kind": "Otro",
+  "number": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+  "title": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+  "published": "2026-12-14",
+  "closes": "",
+  "place": "",
+  "unit": "",
+  "degrees": "",
+  "physics": false,
+  "fields": [],
+  "skills": [],
+  "stipend": 3554.0,
+  "vacancies": 1,
+  "state": "",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/10917034/8795609-bases-cap-003-2026-drme.pdf"
+ },
+ {
   "id": "gobpe-ingemmet-8926638-0",
   "source": "gobpe-ingemmet",
   "employer": "INGEMMET",
@@ -338,26 +358,6 @@
   "vacancies": 1,
   "state": "",
   "url": "https://cdn.www.gob.pe/uploads/document/file/10917083/8795645-bases-cap-004-2026-dl.pdf"
- },
- {
-  "id": "gobpe-ingemmet-8795609-0",
-  "source": "gobpe-ingemmet",
-  "employer": "INGEMMET",
-  "kind": "Otro",
-  "number": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-  "title": "Convocatoria CAP N.º 003-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-  "published": "2026-12-07",
-  "closes": "",
-  "place": "",
-  "unit": "",
-  "degrees": "",
-  "physics": false,
-  "fields": [],
-  "skills": [],
-  "stipend": 3554.0,
-  "vacancies": 1,
-  "state": "",
-  "url": "https://cdn.www.gob.pe/uploads/document/file/10917034/8795609-bases-cap-003-2026-drme.pdf"
  },
  {
   "id": "gobpe-ingemmet-8759982-0",
