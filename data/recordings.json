@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-15",
   "series": [
     {
       "id": "coloquio",
@@ -7,8 +7,8 @@
       "organiser": "Sección Física de la PUCP",
       "one": "charla",
       "unit": "charlas",
-      "talks": 280,
-      "videos": 262,
+      "talks": 284,
+      "videos": 266,
       "first": "2011",
       "last": "2026"
     },
@@ -46,6 +46,17 @@
       "last": "2021"
     },
     {
+      "id": "divulgacion",
+      "name": "Divulgación",
+      "organiser": null,
+      "one": "charla",
+      "unit": "charlas",
+      "talks": 46,
+      "videos": 38,
+      "first": "2011",
+      "last": "2026"
+    },
+    {
       "id": "unt",
       "name": "Coloquio de Física de la UNT",
       "organiser": "Grupo GRACOCC de la Universidad Nacional de Trujillo",
@@ -54,17 +65,6 @@
       "talks": 27,
       "videos": 27,
       "first": "2026",
-      "last": "2026"
-    },
-    {
-      "id": "divulgacion",
-      "name": "Divulgación",
-      "organiser": null,
-      "one": "charla",
-      "unit": "charlas",
-      "talks": 24,
-      "videos": 16,
-      "first": "2011",
       "last": "2026"
     },
     {
@@ -835,6 +835,23 @@
       "month": "2026-08"
     },
     {
+      "id": "yt-_VwDRAJ2kts",
+      "series": "divulgacion",
+      "date": "2026-08-20",
+      "minutes": 121,
+      "url": "https://www.youtube.com/watch?v=_VwDRAJ2kts",
+      "host": "YouTube",
+      "title": "El reconocido físico Barton Zwiebach, egresado UNI y docente del MIT, regresa a su alma mater",
+      "speakers": [
+        {
+          "name": "Barton Zwiebach",
+          "affiliation": "Massachusetts Institute of Technology",
+          "slug": "barton-zwiebach"
+        }
+      ],
+      "month": "2026-08"
+    },
+    {
       "id": "tps-2026-08-18",
       "series": "tps",
       "title": "Interacción del sector oscuro en gravedad de Rastall generalizada",
@@ -1092,6 +1109,22 @@
       "month": "2026-06"
     },
     {
+      "id": "yt-7KRdGPqdGws",
+      "series": "divulgacion",
+      "date": "2026-06-21",
+      "minutes": 102,
+      "url": "https://www.youtube.com/watch?v=7KRdGPqdGws",
+      "host": "YouTube",
+      "title": "Cuantización geométrica, clase 2",
+      "speakers": [
+        {
+          "name": "Jimmy Rosales Ventocilla",
+          "slug": "jimmy-leonardo-rosales-ventocilla"
+        }
+      ],
+      "month": "2026-06"
+    },
+    {
       "id": "yt-L15_4yWQ69M",
       "series": "unt",
       "date": "2026-06-20",
@@ -1287,6 +1320,23 @@
       "month": "2026-05"
     },
     {
+      "id": "yt-qOIampy2Xhs",
+      "series": "coloquio",
+      "date": "2026-05-29",
+      "minutes": 70,
+      "url": "https://www.youtube.com/watch?v=qOIampy2Xhs",
+      "host": "YouTube",
+      "title": "High-energy neutrinos: a new trail towards new physics",
+      "speakers": [
+        {
+          "name": "Carlos Argüelles Delgado",
+          "affiliation": "Universidad de Harvard",
+          "slug": "carlos-arguelles-delgado"
+        }
+      ],
+      "month": "2026-05"
+    },
+    {
       "id": "yt-YMlXsLzvuIA",
       "series": "aeft-uni",
       "date": "2026-05-27",
@@ -1344,6 +1394,23 @@
         }
       ],
       "invitation": "https://www.facebook.com/photo/?fbid=914730111591222",
+      "month": "2026-05"
+    },
+    {
+      "id": "yt-A9HghHDEFQI",
+      "series": "divulgacion",
+      "date": "2026-05-17",
+      "minutes": 64,
+      "url": "https://www.youtube.com/watch?v=A9HghHDEFQI",
+      "host": "YouTube",
+      "title": "Search for New Physics With Neutrino Telescopes",
+      "speakers": [
+        {
+          "name": "Carlos Argüelles Delgado",
+          "affiliation": "Universidad de Harvard",
+          "slug": "carlos-arguelles-delgado"
+        }
+      ],
       "month": "2026-05"
     },
     {
@@ -1897,6 +1964,39 @@
         {
           "name": "Juan Primera Ferrer",
           "affiliation": "Universidad Técnica de Manabí, Ecuador"
+        }
+      ],
+      "month": "2026-02"
+    },
+    {
+      "id": "yt-ED-Fx9vY3dg",
+      "series": "divulgacion",
+      "date": "2026-02-07",
+      "minutes": 123,
+      "url": "https://www.youtube.com/watch?v=ED-Fx9vY3dg",
+      "host": "YouTube",
+      "title": "Relatividad general y aspectos de gravedad alternativa, sesión 3",
+      "speakers": [
+        {
+          "name": "Marco Cuyubamba Espinoza",
+          "slug": "marco-antonio-cuyubamba-espinoza"
+        }
+      ],
+      "month": "2026-02"
+    },
+    {
+      "id": "yt-nl1R84Yx2P0",
+      "series": "divulgacion",
+      "date": "2026-02-02",
+      "minutes": 16,
+      "url": "https://www.youtube.com/watch?v=nl1R84Yx2P0",
+      "host": "YouTube",
+      "title": "Una mujer en la ciencia: la física como vocación",
+      "speakers": [
+        {
+          "name": "Patrizia Pereyra Anaya",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "patrizia-edel-pereyra-anaya"
         }
       ],
       "month": "2026-02"
@@ -3428,6 +3528,23 @@
       "month": "2025-01"
     },
     {
+      "id": "yt-yikModQXIVg",
+      "series": "divulgacion",
+      "date": "2025-01-04",
+      "minutes": 47,
+      "url": "https://www.youtube.com/watch?v=yikModQXIVg",
+      "host": "YouTube",
+      "title": "Bioinformática como herramienta contra tuberculosis",
+      "speakers": [
+        {
+          "name": "Mirko Zimic",
+          "affiliation": "Universidad Peruana Cayetano Heredia",
+          "slug": "mirko-juan-zimic-peralta"
+        }
+      ],
+      "month": "2025-01"
+    },
+    {
       "id": "yt-hPaVMgldsbs",
       "series": "lafmat",
       "date": "2024-12-23",
@@ -3715,6 +3832,40 @@
       "month": "2024-09"
     },
     {
+      "id": "yt-TCCE8d3BAr8",
+      "series": "divulgacion",
+      "date": "2024-09-18",
+      "minutes": 22,
+      "url": "https://www.youtube.com/watch?v=TCCE8d3BAr8",
+      "host": "YouTube",
+      "title": "El potencial del hidrógeno verde y la electromovilidad en Perú",
+      "speakers": [
+        {
+          "name": "Arturo Talledo Coronado",
+          "affiliation": "Universidad Nacional de Ingeniería",
+          "slug": "arturo-fernando-talledo-coronado"
+        }
+      ],
+      "month": "2024-09"
+    },
+    {
+      "id": "yt-yzEAtlhYBPg",
+      "series": "divulgacion",
+      "date": "2024-09-18",
+      "minutes": 28,
+      "url": "https://www.youtube.com/watch?v=yzEAtlhYBPg",
+      "host": "YouTube",
+      "title": "Hidrógeno verde impulsando la industrialización sostenible en Perú",
+      "speakers": [
+        {
+          "name": "Arturo Talledo Coronado",
+          "affiliation": "Universidad Nacional de Ingeniería",
+          "slug": "arturo-fernando-talledo-coronado"
+        }
+      ],
+      "month": "2024-09"
+    },
+    {
       "id": "yt-LuJcZcq_bmA",
       "series": "lafmat",
       "date": "2024-09-14",
@@ -3985,6 +4136,23 @@
       ]
     },
     {
+      "id": "yt-11NID-OxYpw",
+      "series": "divulgacion",
+      "date": "2024-06-24",
+      "minutes": 49,
+      "url": "https://www.youtube.com/watch?v=11NID-OxYpw",
+      "host": "YouTube",
+      "title": "Dinámica y escenario sísmico en el sur peruano",
+      "speakers": [
+        {
+          "name": "Rossmary Pinto Chávez",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "rossmary-milagros-pinto-chavez"
+        }
+      ],
+      "month": "2024-06"
+    },
+    {
       "id": "yt-1JCXAnHAlE8",
       "series": "lafmat",
       "date": "2024-06-22",
@@ -4033,6 +4201,22 @@
           "affiliation": "Universidad de Playa Ancha"
         }
       ]
+    },
+    {
+      "id": "yt-cAyy-VD4qHQ",
+      "series": "divulgacion",
+      "date": "2024-06-17",
+      "minutes": 50,
+      "url": "https://www.youtube.com/watch?v=cAyy-VD4qHQ",
+      "host": "YouTube",
+      "title": "Cosmological interactions in Proca theories: a thermodynamical approach",
+      "speakers": [
+        {
+          "name": "Manuel Alva Morales",
+          "slug": "manuel-alva-morales"
+        }
+      ],
+      "month": "2024-06"
     },
     {
       "id": "yt-jswToobCQDQ",
@@ -5488,6 +5672,23 @@
       "month": "2023-04"
     },
     {
+      "id": "yt-TZQ7NspUEok",
+      "series": "coloquio",
+      "date": "2023-03-29",
+      "minutes": 86,
+      "url": "https://www.youtube.com/watch?v=TZQ7NspUEok",
+      "host": "YouTube",
+      "title": "Constraining sleptons at the LHC in a supersymmetric low-scale seesaw scenario",
+      "speakers": [
+        {
+          "name": "Nhell Cerna Velazco",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "nhell-heder-cerna-velazco"
+        }
+      ],
+      "month": "2023-03"
+    },
+    {
       "id": "yt-4d7zrshAB4w",
       "series": "lafmat",
       "date": "2023-03-25",
@@ -5641,6 +5842,23 @@
       "month": "2022-12"
     },
     {
+      "id": "yt-LG4p2vWJ8Yo",
+      "series": "divulgacion",
+      "date": "2022-12-14",
+      "minutes": 94,
+      "url": "https://www.youtube.com/watch?v=LG4p2vWJ8Yo",
+      "host": "YouTube",
+      "title": "Neutrinos: una ventana al universo oscuro",
+      "speakers": [
+        {
+          "name": "Carlos Argüelles Delgado",
+          "affiliation": "Universidad de Harvard",
+          "slug": "carlos-arguelles-delgado"
+        }
+      ],
+      "month": "2022-12"
+    },
+    {
       "id": "yt-r5qPEACcHhM",
       "series": "lafmat",
       "date": "2022-12-10",
@@ -5709,6 +5927,22 @@
       "month": "2022-11"
     },
     {
+      "id": "yt-x4psefpoqzg",
+      "series": "divulgacion",
+      "date": "2022-11-18",
+      "minutes": 194,
+      "url": "https://www.youtube.com/watch?v=x4psefpoqzg",
+      "host": "YouTube",
+      "title": "LACAME'22 - Wednesday (Nov, 09)",
+      "speakers": [
+        {
+          "name": "Renzo Rueda Vellasmín",
+          "slug": "renzo-rueda-vellasmin"
+        }
+      ],
+      "month": "2022-11"
+    },
+    {
       "id": "yt-a9ggN_epOhc",
       "series": "lafmat",
       "date": "2022-11-14",
@@ -5723,6 +5957,23 @@
         }
       ],
       "invitation": "https://www.facebook.com/photo/?fbid=513205470823635&set=a.463310019146514",
+      "month": "2022-11"
+    },
+    {
+      "id": "yt-8PuIxzIZX_o",
+      "series": "divulgacion",
+      "date": "2022-11-12",
+      "minutes": 50,
+      "url": "https://www.youtube.com/watch?v=8PuIxzIZX_o",
+      "host": "YouTube",
+      "title": "Constraining sleptons at the LHC in a supersymmetric low-scale seesaw scenario",
+      "speakers": [
+        {
+          "name": "Nhell Cerna Velazco",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "nhell-heder-cerna-velazco"
+        }
+      ],
       "month": "2022-11"
     },
     {
@@ -6518,6 +6769,22 @@
       "month": "2021-09"
     },
     {
+      "id": "yt-bCcQqcuov8U",
+      "series": "divulgacion",
+      "date": "2021-09-02",
+      "minutes": 29,
+      "url": "https://www.youtube.com/watch?v=bCcQqcuov8U",
+      "host": "YouTube",
+      "title": "Bajas temperaturas",
+      "speakers": [
+        {
+          "name": "Rodolfo Ccolque Rojas",
+          "slug": "rodolfo-ccolque-rojas"
+        }
+      ],
+      "month": "2021-09"
+    },
+    {
       "id": "yt-4DF3cbzf6gA",
       "series": "encuentro",
       "date": "2021-08-24",
@@ -7006,6 +7273,26 @@
       "month": "2021-07"
     },
     {
+      "id": "yt-jOpd-J1nrgM",
+      "series": "divulgacion",
+      "date": "2021-06-26",
+      "minutes": 88,
+      "url": "https://www.youtube.com/watch?v=jOpd-J1nrgM",
+      "host": "YouTube",
+      "title": "Física médica a portas do bicentenário",
+      "speakers": [
+        {
+          "name": "Sandra Guzmán"
+        },
+        {
+          "name": "Jhonny Benavente Castillo",
+          "affiliation": "Instituto Nacional de Enfermedades Neoplásicas",
+          "slug": "jhonny-antonio-benavente-castillo"
+        }
+      ],
+      "month": "2021-06"
+    },
+    {
       "id": "yt-gSs2LPm6ajE",
       "series": "lafmat",
       "date": "2021-06-18",
@@ -7015,6 +7302,22 @@
       "title": "CONCYTEC TALK - Wednesday June 6th 2021",
       "speakers": [],
       "month": "2021-06"
+    },
+    {
+      "id": "yt-9tm8xK8iPV4",
+      "series": "divulgacion",
+      "date": "2021-05-19",
+      "minutes": 32,
+      "url": "https://www.youtube.com/watch?v=9tm8xK8iPV4",
+      "host": "YouTube",
+      "title": "Implementación de un laboratorio de preparación y caracterización de nanomateriales",
+      "speakers": [
+        {
+          "name": "Odón Aréstegui Sierra",
+          "slug": "odon-arestegui-sierra"
+        }
+      ],
+      "month": "2021-05"
     },
     {
       "id": "yt-hczOpuZLsLs",
@@ -7337,6 +7640,23 @@
       "month": "2020-12"
     },
     {
+      "id": "yt-rG7sGNNaw_s",
+      "series": "coloquio",
+      "date": "2020-12-12",
+      "minutes": 76,
+      "url": "https://www.youtube.com/watch?v=rG7sGNNaw_s",
+      "host": "YouTube",
+      "title": "Cómo amplificar señales usando óptica no lineal y materiales nanoestructurados",
+      "speakers": [
+        {
+          "name": "Aransselly Quiroz Chang",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "aransselly-jesus-quiroz-chang"
+        }
+      ],
+      "month": "2020-12"
+    },
+    {
       "id": "yt-yo6W1YvoGro",
       "series": "aeft-uni",
       "date": "2020-12-09",
@@ -7489,6 +7809,23 @@
           "name": "Melina Valencia Mori"
         }
       ]
+    },
+    {
+      "id": "yt-Ge4buLZxkrw",
+      "series": "divulgacion",
+      "date": "2020-11-08",
+      "minutes": 48,
+      "url": "https://www.youtube.com/watch?v=Ge4buLZxkrw",
+      "host": "YouTube",
+      "title": "Tercer conversatorio de la Escuela Profesional de Física",
+      "speakers": [
+        {
+          "name": "Alejandra Ayulo Cumpalli",
+          "affiliation": "Universidad Nacional Federico Villarreal",
+          "slug": "alejandra-ayulo-cumpalli"
+        }
+      ],
+      "month": "2020-11"
     },
     {
       "id": "yt-WFaxbBtsIAE",
@@ -7729,6 +8066,23 @@
       "month": "2020-09"
     },
     {
+      "id": "yt-TaDUzO1bxC8",
+      "series": "divulgacion",
+      "date": "2020-08-22",
+      "minutes": 109,
+      "url": "https://www.youtube.com/watch?v=TaDUzO1bxC8",
+      "host": "YouTube",
+      "title": "Avances en la búsqueda de una vacuna y un tratamiento contra el Covid-19",
+      "speakers": [
+        {
+          "name": "Mirko Zimic",
+          "affiliation": "Universidad Peruana Cayetano Heredia",
+          "slug": "mirko-juan-zimic-peralta"
+        }
+      ],
+      "month": "2020-08"
+    },
+    {
       "id": "yt-EqI-_VGPTDQ",
       "series": "asdf-pucp",
       "date": "2020-07-17",
@@ -7756,6 +8110,23 @@
       "speakers": [
         {
           "name": "Deliang Zhang (investigador Principal del Proyecto)"
+        }
+      ],
+      "month": "2020-06"
+    },
+    {
+      "id": "yt-6WznJdJNxrM",
+      "series": "coloquio",
+      "date": "2020-06-18",
+      "minutes": 96,
+      "url": "https://www.youtube.com/watch?v=6WznJdJNxrM",
+      "host": "YouTube",
+      "title": "Materia oscura supersimétrica",
+      "speakers": [
+        {
+          "name": "Joel Jones Pérez",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "joel-jones-perez"
         }
       ],
       "month": "2020-06"
@@ -8795,6 +9166,22 @@
         }
       ],
       "summary": "La vestimenta es una suerte de segunda piel que nos protege del entorno que nos rodea. Este entorno puede ser especialmente agresivo en ambientes internos, como lo son los intrahospitalarios, donde las infecciones asociadas a la atención de la salud son un problema de salud pública que cobra especial importancia. Sin embargo, en ambientes externos también se enfrenta un agente muy agresivo: la radiación UV proveniente del Sol. Ante estos ambientes adversos y de diferente naturaleza, los textiles funcionalizados con nanopartículas se presentan como una opción que debe ser explorada para prevenir enfermedades.",
+      "month": "2018-09"
+    },
+    {
+      "id": "yt-0NQH_wtHnR0",
+      "series": "divulgacion",
+      "date": "2018-09-09",
+      "minutes": 38,
+      "url": "https://www.youtube.com/watch?v=0NQH_wtHnR0",
+      "host": "YouTube",
+      "title": "Structure characterization of triple perovskites by transmission electron microscopy",
+      "speakers": [
+        {
+          "name": "Robert Paria Sena",
+          "slug": "robert-paria-sena"
+        }
+      ],
       "month": "2018-09"
     },
     {
@@ -10804,6 +11191,22 @@
       "month": "2015-06"
     },
     {
+      "id": "yt-y6b3FiMvsHM",
+      "series": "divulgacion",
+      "date": "2015-05-29",
+      "minutes": 45,
+      "url": "https://www.youtube.com/watch?v=y6b3FiMvsHM",
+      "host": "YouTube",
+      "title": "Taller de lanzamiento del proyecto «Sistema óptico para espectroscopia lineal y no lineal»",
+      "speakers": [
+        {
+          "name": "Whualkuer Lozano Bartra",
+          "slug": "whualkuer-enrique-lozano-bartra"
+        }
+      ],
+      "month": "2015-05"
+    },
+    {
       "id": "educast-5214",
       "series": "coloquio",
       "title": "Aplicaciones de la polarimetría astronómica",
@@ -12104,6 +12507,23 @@
       "month": "2013-05"
     },
     {
+      "id": "yt-J1dqgJOUCzw",
+      "series": "divulgacion",
+      "date": "2013-05-04",
+      "minutes": 34,
+      "url": "https://www.youtube.com/watch?v=J1dqgJOUCzw",
+      "host": "YouTube",
+      "title": "Los riesgos de las radiaciones no ionizantes en el Inictel-UNI",
+      "speakers": [
+        {
+          "name": "Rolando Adriano Peña",
+          "affiliation": "Universidad Nacional de Ingeniería",
+          "slug": "rolando-wilder-adriano-pena"
+        }
+      ],
+      "month": "2013-05"
+    },
+    {
       "id": "educast-2252",
       "series": "coloquio",
       "title": "Física y energía renovable",
@@ -12238,6 +12658,23 @@
       ],
       "summary": "El radón-222 es un gas radioactivo, que existe como fuente de contaminación natural al emitir partículas alfa a temperatura ambiente. Se le considera como un indicador de la presencia de otros contaminantes naturales radiactivos como el uranio y el radio, al encontrarse dentro de las respectivas cadenas de decaimiento. Al gas radón se le relaciona con la incidencia de algunos tipos de cáncer según la concentración presente en las viviendas o en los ambientes de trabajo. En el Perú se han desarrollado algunas mediciones de este contaminante natural, particularmente en la ciudad de Lima, y actualmente hay un creciente interés en realizar mediciones en otras ciudades del país. Su estudio en zonas urbanas por métodos ya implementados en la PUCP es de importancia para varios sectores, como el sector salud, o para la implementación de un plan de normas de seguridad en construcción, especialmente teniendo en cuenta el tema de ventilación de los ambientes, etc.",
       "month": "2013-03"
+    },
+    {
+      "id": "yt-YioKGbKSVp4",
+      "series": "divulgacion",
+      "date": "2013-01-05",
+      "minutes": 19,
+      "url": "https://www.youtube.com/watch?v=YioKGbKSVp4",
+      "host": "YouTube",
+      "title": "Synthesis and nonlinear optical characterization of Ag and Au nanoparticles",
+      "speakers": [
+        {
+          "name": "Marlon Valerio Cuadros",
+          "affiliation": "Universidad Federal de Alagoas",
+          "slug": "marlon-ivan-valerio-cuadros"
+        }
+      ],
+      "month": "2013-01"
     },
     {
       "id": "educast-1970",
