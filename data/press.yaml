@@ -2623,3 +2623,43 @@
     Estrada
   url: https://www.youtube.com/watch?v=nwYl4lK2jCc
   video: true
+- person: ken-takahashi-guevara
+  outlet: Modesto Montoya
+  date: 2015-08-19
+  title:
+    "El fenómeno «El Niño»: ya viene... Ken Takahashi (IGP) y Dimitri Gutiérrez
+    (IMARPE)"
+  url: https://www.youtube.com/watch?v=9fKzjcofgFE
+  video: true
+- person: hector-manuel-bedon-monzon
+  outlet: Modesto Montoya
+  date: 2014-07-18
+  title: "Tecnología de satélites. Héctor Bedón Monzón"
+  url: https://www.youtube.com/watch?v=eJ1v6JHgc3Y
+  video: true
+- person: cristobal-condori-quispe
+  outlet: Instituto Geofísico del Perú
+  date: 2015-08-12
+  title: Ing. Condori expuso en el ECI2015
+  url: https://www.youtube.com/watch?v=g1RNFeCsM7U
+  video: true
+- person: cristobal-condori-quispe
+  outlet: Instituto Geofísico del Perú
+  date: 2018-01-07
+  title:
+    Resumen del estudio de la estructura de la litósfera en el norte del Perú
+  url: https://www.youtube.com/watch?v=D_bnhwTB1O4
+  video: true
+- person: danny-eddy-scipion-castillo
+  outlet: Instituto Geofísico del Perú
+  date: 2022-06-03
+  title:
+    "#IGPcienciaParaTi: la importancia de los radares meteorológicos en el Perú"
+  url: https://www.youtube.com/watch?v=QXc9SP06FAs
+  video: true
+- person: danny-eddy-scipion-castillo
+  outlet: Instituto Geofísico del Perú
+  date: 2026-07-16
+  title: Desarrollo tecnológico IGP
+  url: https://www.youtube.com/watch?v=ONWEqZ-cvsM
+  video: true

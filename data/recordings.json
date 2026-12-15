@@ -7,8 +7,8 @@
       "organiser": "Sección Física de la PUCP",
       "one": "charla",
       "unit": "charlas",
-      "talks": 284,
-      "videos": 266,
+      "talks": 287,
+      "videos": 269,
       "first": "2011",
       "last": "2026"
     },
@@ -35,6 +35,17 @@
       "last": "2026"
     },
     {
+      "id": "divulgacion",
+      "name": "Divulgación",
+      "organiser": null,
+      "one": "charla",
+      "unit": "charlas",
+      "talks": 56,
+      "videos": 48,
+      "first": "2011",
+      "last": "2026"
+    },
+    {
       "id": "encuentro",
       "name": "Encuentro de Física",
       "organiser": "Facultad de Ciencias de la UNI",
@@ -44,17 +55,6 @@
       "videos": 39,
       "first": "2020",
       "last": "2021"
-    },
-    {
-      "id": "divulgacion",
-      "name": "Divulgación",
-      "organiser": null,
-      "one": "charla",
-      "unit": "charlas",
-      "talks": 46,
-      "videos": 38,
-      "first": "2011",
-      "last": "2026"
     },
     {
       "id": "unt",
@@ -106,8 +106,8 @@
       "organiser": null,
       "one": "charla",
       "unit": "charlas",
-      "talks": 2,
-      "videos": 2,
+      "talks": 3,
+      "videos": 3,
       "first": "2020",
       "last": "2023"
     },
@@ -671,6 +671,23 @@
           "slug": "jorge-andres-guerra-torres"
         }
       ]
+    },
+    {
+      "id": "yt-kdewSV1pOgA",
+      "series": "coloquio",
+      "date": "2026-09-14",
+      "minutes": 53,
+      "url": "https://www.youtube.com/watch?v=kdewSV1pOgA",
+      "host": "YouTube",
+      "title": "Idealized Modeling of Amazon Forest–Atmosphere Interactions: Preliminary Results from the AmazClim Project",
+      "speakers": [
+        {
+          "name": "Ken Takahashi Guevara",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "ken-takahashi-guevara"
+        }
+      ],
+      "month": "2026-09"
     },
     {
       "id": "yt-I9R4R9EiA40",
@@ -4633,6 +4650,23 @@
       "month": "2024-03"
     },
     {
+      "id": "yt-ePfwo6zSgi4",
+      "series": "divulgacion",
+      "date": "2024-03-08",
+      "minutes": 57,
+      "url": "https://www.youtube.com/watch?v=ePfwo6zSgi4",
+      "host": "YouTube",
+      "title": "I Ciclo de Conferencias Interalage: Dr. Danny Scipión",
+      "speakers": [
+        {
+          "name": "Danny Scipión",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "danny-eddy-scipion-castillo"
+        }
+      ],
+      "month": "2024-03"
+    },
+    {
       "id": "yt-fan2rw7jUWU",
       "series": "lafmat",
       "date": "2024-03-02",
@@ -5160,6 +5194,23 @@
       "speakers": [
         {
           "name": "Igor Fier"
+        }
+      ],
+      "month": "2023-10"
+    },
+    {
+      "id": "yt-wSi7puk50ZI",
+      "series": "divulgacion",
+      "date": "2023-10-09",
+      "minutes": 73,
+      "url": "https://www.youtube.com/watch?v=wSi7puk50ZI",
+      "host": "YouTube",
+      "title": "Semana Mundial del Espacio 2023: Cynthia Quispe",
+      "speakers": [
+        {
+          "name": "Cynthia Quispe",
+          "affiliation": "CONIDA",
+          "slug": "cynthia-antonia-quispe-mancco"
         }
       ],
       "month": "2023-10"
@@ -5791,6 +5842,23 @@
       "month": "2023-02"
     },
     {
+      "id": "yt-wWDbA9TmD1Q",
+      "series": "divulgacion",
+      "date": "2023-02-06",
+      "minutes": 62,
+      "url": "https://www.youtube.com/watch?v=wWDbA9TmD1Q",
+      "host": "YouTube",
+      "title": "Research in the Flavour Physics Sector",
+      "speakers": [
+        {
+          "name": "Diego Milanés",
+          "affiliation": "Universidad Nacional de Colombia",
+          "slug": "diego-milanes"
+        }
+      ],
+      "month": "2023-02"
+    },
+    {
       "id": "yt-75gXkGUd0Eg",
       "series": "lafmat",
       "date": "2023-02-04",
@@ -5890,6 +5958,23 @@
         }
       ],
       "invitation": "https://www.facebook.com/photo/?fbid=532328928911289&set=a.463310019146514",
+      "month": "2022-12"
+    },
+    {
+      "id": "yt-NAG2g2oGyYQ",
+      "series": "coloquio",
+      "date": "2022-12-03",
+      "minutes": 68,
+      "url": "https://www.youtube.com/watch?v=NAG2g2oGyYQ",
+      "host": "YouTube",
+      "title": "Estudio de muones con detectores Cherenkov: simulación y teoría",
+      "speakers": [
+        {
+          "name": "Franz Machado",
+          "affiliation": "Illinois Institute of Technology",
+          "slug": "franz-machado"
+        }
+      ],
       "month": "2022-12"
     },
     {
@@ -6140,6 +6225,23 @@
         {
           "name": "Eduardo Bedê Barros",
           "affiliation": "Universidade Federal do Ceará, Departamento de Física Fortaleza-Brasil"
+        }
+      ],
+      "month": "2022-08"
+    },
+    {
+      "id": "yt-8o4MMumbC3s",
+      "series": "divulgacion",
+      "date": "2022-08-27",
+      "minutes": 86,
+      "url": "https://www.youtube.com/watch?v=8o4MMumbC3s",
+      "host": "YouTube",
+      "title": "La diversidad de los eventos El niño en el Perú",
+      "speakers": [
+        {
+          "name": "Ken Takahashi",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "ken-takahashi-guevara"
         }
       ],
       "month": "2022-08"
@@ -6769,6 +6871,22 @@
       "month": "2021-09"
     },
     {
+      "id": "yt-4e3qAowCvdc",
+      "series": "sustentacion",
+      "date": "2021-09-08",
+      "minutes": 55,
+      "url": "https://www.youtube.com/watch?v=4e3qAowCvdc",
+      "host": "YouTube",
+      "title": "Defesa de Doutorado Cristobal Condori",
+      "speakers": [
+        {
+          "name": "Cristobal Condori",
+          "slug": "cristobal-condori-quispe"
+        }
+      ],
+      "month": "2021-09"
+    },
+    {
       "id": "yt-bCcQqcuov8U",
       "series": "divulgacion",
       "date": "2021-09-02",
@@ -7329,6 +7447,23 @@
       "title": "Una Mecánica Cuántica para los Rayos de luz",
       "speakers": [],
       "month": "2021-05"
+    },
+    {
+      "id": "yt-GL5WRbwJMEI",
+      "series": "coloquio",
+      "date": "2021-04-22",
+      "minutes": 98,
+      "url": "https://www.youtube.com/watch?v=GL5WRbwJMEI",
+      "host": "YouTube",
+      "title": "Universalidad leptónica en el LHCb",
+      "speakers": [
+        {
+          "name": "Diego Milanés",
+          "affiliation": "Universidad Nacional de Colombia",
+          "slug": "diego-milanes"
+        }
+      ],
+      "month": "2021-04"
     },
     {
       "id": "yt-8joHU06VaTI",
@@ -8064,6 +8199,23 @@
         }
       ],
       "month": "2020-09"
+    },
+    {
+      "id": "yt-lB_LSnyINQI",
+      "series": "divulgacion",
+      "date": "2020-08-24",
+      "minutes": 16,
+      "url": "https://www.youtube.com/watch?v=lB_LSnyINQI",
+      "host": "YouTube",
+      "title": "Webinar Escenarios climáticos en el Perú hacia el 2050",
+      "speakers": [
+        {
+          "name": "Gerardo Jácome",
+          "affiliation": "SENAMHI",
+          "slug": "gerardo-cristian-jacome-vergaray"
+        }
+      ],
+      "month": "2020-08"
     },
     {
       "id": "yt-TaDUzO1bxC8",
@@ -9563,6 +9715,23 @@
       "month": "2018-02"
     },
     {
+      "id": "yt-K1wMDgMed3k",
+      "series": "divulgacion",
+      "date": "2017-11-24",
+      "minutes": 35,
+      "url": "https://www.youtube.com/watch?v=K1wMDgMed3k",
+      "host": "YouTube",
+      "title": "V Workshop on Poisson Geometry and Related Topics - Genaro Zamudio (USP)",
+      "speakers": [
+        {
+          "name": "Genaro Zamudio",
+          "affiliation": "Universidade de São Paulo",
+          "slug": "genaro-pablo-zamudio-chauca"
+        }
+      ],
+      "month": "2017-11"
+    },
+    {
       "id": "educast-9414",
       "series": "coloquio",
       "title": "Agujeros negros y holografía",
@@ -10127,6 +10296,40 @@
       "month": "2017-03"
     },
     {
+      "id": "yt-26qx_lH6o9o",
+      "series": "divulgacion",
+      "date": "2017-01-21",
+      "minutes": 24,
+      "url": "https://www.youtube.com/watch?v=26qx_lH6o9o",
+      "host": "YouTube",
+      "title": "Cristobal Condori. Estructura de la corteza en la región norte del Perú",
+      "speakers": [
+        {
+          "name": "Cristobal Condori",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "cristobal-condori-quispe"
+        }
+      ],
+      "month": "2017-01"
+    },
+    {
+      "id": "yt-EdNhdzKw0sg",
+      "series": "divulgacion",
+      "date": "2016-12-05",
+      "minutes": 27,
+      "url": "https://www.youtube.com/watch?v=EdNhdzKw0sg",
+      "host": "YouTube",
+      "title": "Monitoreo del fenómeno El Niño",
+      "speakers": [
+        {
+          "name": "Ken Takahashi",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "ken-takahashi-guevara"
+        }
+      ],
+      "month": "2016-12"
+    },
+    {
       "id": "educast-7901",
       "series": "coloquio",
       "title": "Huellas nucleares y arqueología: mediciones de la exhalación de radón-222 y progenie en el sitio arqueológico Huaca 20",
@@ -10433,6 +10636,23 @@
         }
       ],
       "summary": "Enseñar matemáticas es complejo y apasionante. Decía Albert Einstein que",
+      "month": "2016-08"
+    },
+    {
+      "id": "yt-roZ1cj0zqAQ",
+      "series": "divulgacion",
+      "date": "2016-08-12",
+      "minutes": 35,
+      "url": "https://www.youtube.com/watch?v=roZ1cj0zqAQ",
+      "host": "YouTube",
+      "title": "La ciencia de El Niño y el evento 2015-16",
+      "speakers": [
+        {
+          "name": "Ken Takahashi",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "ken-takahashi-guevara"
+        }
+      ],
       "month": "2016-08"
     },
     {
@@ -11433,6 +11653,23 @@
       ],
       "summary": "El nombre de Alan Turing está asociado a grandes avances en computación. En esta charla conversaremos acerca de algunos de sus logros, desde sus contribuciones al",
       "month": "2015-03"
+    },
+    {
+      "id": "yt-SeCWwr8iguU",
+      "series": "divulgacion",
+      "date": "2015-01-20",
+      "minutes": 101,
+      "url": "https://www.youtube.com/watch?v=SeCWwr8iguU",
+      "host": "YouTube",
+      "title": "Introducción a la física de partículas: la física del B",
+      "speakers": [
+        {
+          "name": "Diego Milanés",
+          "affiliation": "Universidad Nacional de Colombia",
+          "slug": "diego-milanes"
+        }
+      ],
+      "month": "2015-01"
     },
     {
       "id": "educast-4405",
