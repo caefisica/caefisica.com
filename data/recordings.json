@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-16",
   "series": [
     {
       "id": "coloquio",
@@ -40,8 +40,8 @@
       "organiser": null,
       "one": "charla",
       "unit": "charlas",
-      "talks": 56,
-      "videos": 48,
+      "talks": 57,
+      "videos": 49,
       "first": "2011",
       "last": "2026"
     },
@@ -6542,6 +6542,23 @@
         {
           "name": "Julius Andrew P. Nuñez",
           "affiliation": "Université Grenoble Alpes, CNRS, Institut Néel, 38000 Grenoble, France"
+        }
+      ],
+      "month": "2022-05"
+    },
+    {
+      "id": "yt-oRCZO0lcokA",
+      "series": "divulgacion",
+      "date": "2022-05-13",
+      "minutes": 115,
+      "url": "https://www.youtube.com/watch?v=oRCZO0lcokA",
+      "host": "YouTube",
+      "title": "GEMRA PUCP Vida Sin Ruido",
+      "speakers": [
+        {
+          "name": "Richard Moscoso",
+          "affiliation": "Pontificia Universidad Católica del Perú",
+          "slug": "richard-alfredo-moscoso-bullon"
         }
       ],
       "month": "2022-05"
