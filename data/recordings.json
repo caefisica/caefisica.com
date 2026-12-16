@@ -18,8 +18,8 @@
       "organiser": "Red LAFMAT de investigadores en materiales",
       "one": "charla",
       "unit": "charlas",
-      "talks": 234,
-      "videos": 233,
+      "talks": 235,
+      "videos": 234,
       "first": "2020",
       "last": "2026"
     },
@@ -29,8 +29,8 @@
       "organiser": "Asociación Estudiantil de Física Teórica de la UNI",
       "one": "charla",
       "unit": "charlas",
-      "talks": 88,
-      "videos": 88,
+      "talks": 89,
+      "videos": 89,
       "first": "2019",
       "last": "2026"
     },
@@ -157,6 +157,38 @@
     }
   ],
   "recordings": [
+    {
+      "id": "yt-XQ8eQMeKl6w",
+      "series": "lafmat",
+      "date": "2026-12-12",
+      "minutes": 64,
+      "url": "https://www.youtube.com/watch?v=XQ8eQMeKl6w",
+      "host": "YouTube",
+      "title": "Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice",
+      "speakers": [
+        {
+          "name": "Gema Monserrate Zambrano Baque",
+          "affiliation": "Universidad Técnica de Manabí, Ecuador"
+        }
+      ],
+      "month": "2026-12"
+    },
+    {
+      "id": "yt-iEGK7IrknFE",
+      "series": "aeft-uni",
+      "date": "2026-12-12",
+      "minutes": 78,
+      "url": "https://www.youtube.com/watch?v=iEGK7IrknFE",
+      "host": "YouTube",
+      "title": "De la Gravedad Cuántica a la Inteligencia Artificial",
+      "speakers": [
+        {
+          "name": "Max Guillen",
+          "slug": "max-guillen"
+        }
+      ],
+      "month": "2026-12"
+    },
     {
       "id": "fb-1719739243062338",
       "date": "2026-12-11",
