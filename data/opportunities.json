@@ -15,6 +15,30 @@
     "url": "https://www.igp.gob.pe/convocatorias/docs/2026/bases-proceso-cas-na-013-2026-igp-analista-de-aduanas-oa-ufl.pdf"
   },
   {
+    "id": "gobpe-ingemmet-8795689-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Otro",
+    "number": "Convocatoria CAP N.º 005-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+    "title": "Convocatoria CAP N.º 005-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+    "published": "2026-12-15",
+    "stipend": 6204.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10917159/8795689-bases-cap-005-2026-utn-dcm.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8795645-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Otro",
+    "number": "Convocatoria CAP N.º 004-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+    "title": "Convocatoria CAP N.º 004-2026 - PUBLICACIÓN DE RESULTADOS FINALES",
+    "published": "2026-12-15",
+    "stipend": 5854.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10917083/8795645-bases-cap-004-2026-dl.pdf"
+  },
+  {
     "id": "gobpe-ingemmet-8795609-0",
     "source": "gobpe-ingemmet",
     "employer": "INGEMMET",
@@ -205,30 +229,6 @@
     "stipend": 3704.0,
     "vacancies": 1,
     "url": "https://cdn.www.gob.pe/uploads/document/file/11044201/8876726-bases-cap-006-2026-uri.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8795689-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Otro",
-    "number": "Convocatoria CAP N.º 005-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-    "title": "Convocatoria CAP N.º 005-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-    "published": "2026-12-10",
-    "stipend": 6204.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/10917159/8795689-bases-cap-005-2026-utn-dcm.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8795645-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Otro",
-    "number": "Convocatoria CAP N.º 004-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-    "title": "Convocatoria CAP N.º 004-2026 - PUBLICACIÓN DE EVALUACIÓN PSICOLÓGICA",
-    "published": "2026-12-10",
-    "stipend": 5854.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/10917083/8795645-bases-cap-004-2026-dl.pdf"
   },
   {
     "id": "bumeran-1118690620",
@@ -33151,6 +33151,7 @@
     "published": "2023-09-20",
     "stipend": 4200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://cdn.www.gob.pe/uploads/document/file/5162954/12%20-TECNICO%20INVESTIGADOR%20VI%20DGIOCC%20%5BR%5D%5BR%5D%5BR%5D.pdf"
   },
   {
