@@ -7,8 +7,8 @@
       "organiser": "Sección Física de la PUCP",
       "one": "charla",
       "unit": "charlas",
-      "talks": 287,
-      "videos": 269,
+      "talks": 303,
+      "videos": 285,
       "first": "2011",
       "last": "2026"
     },
@@ -40,8 +40,8 @@
       "organiser": null,
       "one": "charla",
       "unit": "charlas",
-      "talks": 57,
-      "videos": 49,
+      "talks": 62,
+      "videos": 54,
       "first": "2011",
       "last": "2026"
     },
@@ -674,7 +674,7 @@
     },
     {
       "id": "yt-kdewSV1pOgA",
-      "series": "coloquio",
+      "series": "divulgacion",
       "date": "2026-09-14",
       "minutes": 53,
       "url": "https://www.youtube.com/watch?v=kdewSV1pOgA",
@@ -1338,7 +1338,7 @@
     },
     {
       "id": "yt-qOIampy2Xhs",
-      "series": "coloquio",
+      "series": "divulgacion",
       "date": "2026-05-29",
       "minutes": 70,
       "url": "https://www.youtube.com/watch?v=qOIampy2Xhs",
@@ -5724,7 +5724,7 @@
     },
     {
       "id": "yt-TZQ7NspUEok",
-      "series": "coloquio",
+      "series": "divulgacion",
       "date": "2023-03-29",
       "minutes": 86,
       "url": "https://www.youtube.com/watch?v=TZQ7NspUEok",
@@ -5962,7 +5962,7 @@
     },
     {
       "id": "yt-NAG2g2oGyYQ",
-      "series": "coloquio",
+      "series": "divulgacion",
       "date": "2022-12-03",
       "minutes": 68,
       "url": "https://www.youtube.com/watch?v=NAG2g2oGyYQ",
@@ -7467,7 +7467,7 @@
     },
     {
       "id": "yt-GL5WRbwJMEI",
-      "series": "coloquio",
+      "series": "divulgacion",
       "date": "2021-04-22",
       "minutes": 98,
       "url": "https://www.youtube.com/watch?v=GL5WRbwJMEI",
@@ -7801,9 +7801,25 @@
       "title": "Cómo amplificar señales usando óptica no lineal y materiales nanoestructurados",
       "speakers": [
         {
-          "name": "Aransselly Quiroz Chang",
-          "affiliation": "Pontificia Universidad Católica del Perú",
+          "name": "Aransselly Quiroz",
+          "affiliation": "Sección Física PUCP",
           "slug": "aransselly-jesus-quiroz-chang"
+        }
+      ],
+      "month": "2020-12"
+    },
+    {
+      "id": "yt-VoA-efTC_5A",
+      "series": "coloquio",
+      "date": "2020-12-11",
+      "minutes": 68,
+      "url": "https://www.youtube.com/watch?v=VoA-efTC_5A",
+      "host": "YouTube",
+      "title": "COVID-19 en el Perú: lo que los datos nos cuentan",
+      "speakers": [
+        {
+          "name": "Edith Seier",
+          "affiliation": "East Tennessee State University / Universidad Nacional Mayor de San Marcos"
         }
       ],
       "month": "2020-12"
@@ -7887,6 +7903,22 @@
       "month": "2020-12"
     },
     {
+      "id": "yt-g1ZlJw_ObJo",
+      "series": "coloquio",
+      "date": "2020-12-03",
+      "minutes": 60,
+      "url": "https://www.youtube.com/watch?v=g1ZlJw_ObJo",
+      "host": "YouTube",
+      "title": "Catching the sources of ultra-high-energy cosmic rays",
+      "speakers": [
+        {
+          "name": "Kumiko Kotera",
+          "affiliation": "Institut d’Astrophysique de Paris"
+        }
+      ],
+      "month": "2020-12"
+    },
+    {
       "id": "yt-EMSXlLyEE7A",
       "series": "aeft-uni",
       "date": "2020-12-02",
@@ -7948,6 +7980,22 @@
       "month": "2020-11"
     },
     {
+      "id": "yt-Q1tx7U4Z_dc",
+      "series": "coloquio",
+      "date": "2020-11-27",
+      "minutes": 72,
+      "url": "https://www.youtube.com/watch?v=Q1tx7U4Z_dc",
+      "host": "YouTube",
+      "title": "Neutrinos and medical imaging: the odd couple",
+      "speakers": [
+        {
+          "name": "Paola Ferrario",
+          "affiliation": "Donostia International Physics Center"
+        }
+      ],
+      "month": "2020-11"
+    },
+    {
       "id": "fb-post-431745981546929",
       "series": "conferencias",
       "title": "Cómo afrontar un proceso de selección de manera exitosa",
@@ -8003,6 +8051,88 @@
       "month": "2020-11"
     },
     {
+      "id": "yt-TZnbfTqo6Qc",
+      "series": "coloquio",
+      "date": "2020-11-06",
+      "minutes": 69,
+      "url": "https://www.youtube.com/watch?v=TZnbfTqo6Qc",
+      "host": "YouTube",
+      "title": "Computación cuántica, de la ciencia a la tecnología",
+      "speakers": [
+        {
+          "name": "Enrique Solano",
+          "affiliation": "IQM Germany"
+        }
+      ],
+      "month": "2020-11"
+    },
+    {
+      "id": "yt-UTLf5GtWOSs",
+      "series": "coloquio",
+      "date": "2020-10-29",
+      "minutes": 72,
+      "url": "https://www.youtube.com/watch?v=UTLf5GtWOSs",
+      "host": "YouTube",
+      "title": "Navegar por los aires",
+      "speakers": [
+        {
+          "name": "Luciano Stucchi",
+          "affiliation": "Universidad del Pacífico",
+          "slug": "luciano-stucchi"
+        }
+      ],
+      "month": "2020-10"
+    },
+    {
+      "id": "yt-XiVUWyv4utw",
+      "series": "coloquio",
+      "date": "2020-10-24",
+      "minutes": 66,
+      "url": "https://www.youtube.com/watch?v=XiVUWyv4utw",
+      "host": "YouTube",
+      "title": "Solid-state sources of non-classical light",
+      "speakers": [
+        {
+          "name": "Juan Carlos Loredo",
+          "affiliation": "Universität Wien"
+        }
+      ],
+      "month": "2020-10"
+    },
+    {
+      "id": "yt-Uww3B67llEw",
+      "series": "coloquio",
+      "date": "2020-10-15",
+      "minutes": 77,
+      "url": "https://www.youtube.com/watch?v=Uww3B67llEw",
+      "host": "YouTube",
+      "title": "Develando los fenómenos más poderosos de la Vía Láctea usando rayos gamma",
+      "speakers": [
+        {
+          "name": "Miguel Mostafá",
+          "affiliation": "Pennsylvania State University"
+        }
+      ],
+      "month": "2020-10"
+    },
+    {
+      "id": "yt-xcFZOqmEcWg",
+      "series": "coloquio",
+      "date": "2020-10-02",
+      "minutes": 86,
+      "url": "https://www.youtube.com/watch?v=xcFZOqmEcWg",
+      "host": "YouTube",
+      "title": "Sobre álgebras de Clifford y sus aplicaciones a la mecánica cuántica",
+      "speakers": [
+        {
+          "name": "Pedro Amao",
+          "affiliation": "Sección Física PUCP",
+          "slug": "pedro-amao-cutipa"
+        }
+      ],
+      "month": "2020-10"
+    },
+    {
       "id": "yt-MAUP6Er9qS0",
       "series": "encuentro",
       "date": "2020-10-01",
@@ -8011,23 +8141,6 @@
       "host": "YouTube",
       "title": "Mesa redonda",
       "speakers": [],
-      "month": "2020-10"
-    },
-    {
-      "id": "yt-xcFZOqmEcWg",
-      "series": "coloquio",
-      "date": "2020-10-01",
-      "minutes": 86,
-      "url": "https://www.youtube.com/watch?v=xcFZOqmEcWg",
-      "host": "YouTube",
-      "title": "Sobre álgebras de Clifford y sus aplicaciones a la mecánica cuántica",
-      "speakers": [
-        {
-          "name": "Pedro Amao",
-          "affiliation": "Pontificia Universidad Católica del Perú",
-          "slug": "pedro-amao-cutipa"
-        }
-      ],
       "month": "2020-10"
     },
     {
@@ -8218,6 +8331,71 @@
       "month": "2020-09"
     },
     {
+      "id": "yt-i3vwF8R-oOw",
+      "series": "coloquio",
+      "date": "2020-09-24",
+      "minutes": 81,
+      "url": "https://www.youtube.com/watch?v=i3vwF8R-oOw",
+      "host": "YouTube",
+      "title": "Los hielos polares de Marte y su registro climático",
+      "speakers": [
+        {
+          "name": "Patricio Becerra",
+          "affiliation": "Universität Bern"
+        }
+      ],
+      "month": "2020-09"
+    },
+    {
+      "id": "yt-YkIKQZQrcsg",
+      "series": "coloquio",
+      "date": "2020-09-18",
+      "minutes": 117,
+      "url": "https://www.youtube.com/watch?v=YkIKQZQrcsg",
+      "host": "YouTube",
+      "title": "Tecnologías fotovoltaicas comerciales emergentes",
+      "speakers": [
+        {
+          "name": "Amaru Palomino",
+          "affiliation": "Sección Física PUCP"
+        }
+      ],
+      "month": "2020-09"
+    },
+    {
+      "id": "yt-tkuxT03CeUA",
+      "series": "coloquio",
+      "date": "2020-09-11",
+      "minutes": 91,
+      "url": "https://www.youtube.com/watch?v=tkuxT03CeUA",
+      "host": "YouTube",
+      "title": "Transistores de grafeno: ¿el futuro de los dispositivos electrónicos?",
+      "speakers": [
+        {
+          "name": "Laura Serkovic",
+          "affiliation": "Centro Atómico Bariloche",
+          "slug": "laura-natalia-serkovic-loli"
+        }
+      ],
+      "month": "2020-09"
+    },
+    {
+      "id": "yt-XVo6s_h_b94",
+      "series": "coloquio",
+      "date": "2020-09-03",
+      "minutes": 77,
+      "url": "https://www.youtube.com/watch?v=XVo6s_h_b94",
+      "host": "YouTube",
+      "title": "Directly detecting dark matter",
+      "speakers": [
+        {
+          "name": "Kimberly Palladino",
+          "affiliation": "Oxford University"
+        }
+      ],
+      "month": "2020-09"
+    },
+    {
       "id": "yt-lB_LSnyINQI",
       "series": "divulgacion",
       "date": "2020-08-24",
@@ -8268,6 +8446,22 @@
       "month": "2020-07"
     },
     {
+      "id": "yt-SFIUF71U1oU",
+      "series": "coloquio",
+      "date": "2020-07-04",
+      "minutes": 73,
+      "url": "https://www.youtube.com/watch?v=SFIUF71U1oU",
+      "host": "YouTube",
+      "title": "Rise in freeform optics: success stories and challenges",
+      "speakers": [
+        {
+          "name": "Jannick Rolland",
+          "affiliation": "University of Rochester"
+        }
+      ],
+      "month": "2020-07"
+    },
+    {
       "id": "yt-pJfGnFKC9Fw",
       "series": "lafmat",
       "date": "2020-06-25",
@@ -8284,6 +8478,22 @@
       "month": "2020-06"
     },
     {
+      "id": "yt-XanEMRSjiZM",
+      "series": "coloquio",
+      "date": "2020-06-25",
+      "minutes": 87,
+      "url": "https://www.youtube.com/watch?v=XanEMRSjiZM",
+      "host": "YouTube",
+      "title": "El plancton y su vida turbulenta",
+      "speakers": [
+        {
+          "name": "Patricia Ayón",
+          "affiliation": "Instituto del Mar del Perú"
+        }
+      ],
+      "month": "2020-06"
+    },
+    {
       "id": "yt-6WznJdJNxrM",
       "series": "coloquio",
       "date": "2020-06-18",
@@ -8293,12 +8503,148 @@
       "title": "Materia oscura supersimétrica",
       "speakers": [
         {
-          "name": "Joel Jones Pérez",
-          "affiliation": "Pontificia Universidad Católica del Perú",
+          "name": "Joel Jones",
+          "affiliation": "Sección Física PUCP",
           "slug": "joel-jones-perez"
         }
       ],
       "month": "2020-06"
+    },
+    {
+      "id": "yt-_gDvUXYg5U0",
+      "series": "coloquio",
+      "date": "2020-06-11",
+      "minutes": 117,
+      "url": "https://www.youtube.com/watch?v=_gDvUXYg5U0",
+      "host": "YouTube",
+      "title": "Redes complejas",
+      "speakers": [
+        {
+          "name": "José Luis Herrera",
+          "affiliation": "International Centre for Theoretical Physics SAIFR / Universidad de los Andes"
+        }
+      ],
+      "month": "2020-06"
+    },
+    {
+      "id": "yt-Ocye24BCYhQ",
+      "series": "coloquio",
+      "date": "2020-06-04",
+      "minutes": 85,
+      "url": "https://www.youtube.com/watch?v=Ocye24BCYhQ",
+      "host": "YouTube",
+      "title": "Incendios forestales durante eventos El Niño en el Perú",
+      "speakers": [
+        {
+          "name": "Ricardo Zubieta",
+          "affiliation": "Instituto Geofísico del Perú",
+          "slug": "ricardo-zubieta-barragan"
+        }
+      ],
+      "month": "2020-06"
+    },
+    {
+      "id": "yt-1pvIxq-R8J0",
+      "series": "coloquio",
+      "date": "2020-05-29",
+      "minutes": 75,
+      "url": "https://www.youtube.com/watch?v=1pvIxq-R8J0",
+      "host": "YouTube",
+      "title": "Modelamiento bayesiano del número de fallecidos por COVID-19",
+      "speakers": [
+        {
+          "name": "Giancarlo Sal y Rosas",
+          "affiliation": "Sección Matemáticas PUCP"
+        }
+      ],
+      "month": "2020-05"
+    },
+    {
+      "id": "yt-0fgyoBEcYao",
+      "series": "coloquio",
+      "date": "2020-05-22",
+      "minutes": 77,
+      "url": "https://www.youtube.com/watch?v=0fgyoBEcYao",
+      "host": "YouTube",
+      "title": "Un modelo matemático para la caracterización genética y epidemiológica del COVID-19",
+      "speakers": [
+        {
+          "name": "Roxana López",
+          "affiliation": "Universidad Nacional Mayor de San Marcos / Universidad de Lima"
+        }
+      ],
+      "month": "2020-05"
+    },
+    {
+      "id": "yt-DpoiQ2EXpUc",
+      "series": "coloquio",
+      "date": "2020-05-07",
+      "minutes": 63,
+      "url": "https://www.youtube.com/watch?v=DpoiQ2EXpUc",
+      "host": "YouTube",
+      "embed": false,
+      "title": "Skyrmions magnéticos en sistemas nanoestructurados",
+      "speakers": [
+        {
+          "name": "Rafael Pujada",
+          "affiliation": "Universidad Nacional de Ingeniería",
+          "slug": "rafael-pujada"
+        }
+      ],
+      "month": "2020-05"
+    },
+    {
+      "id": "yt-hcGqaN2JDpw",
+      "series": "coloquio",
+      "date": "2020-05-01",
+      "minutes": 80,
+      "url": "https://www.youtube.com/watch?v=hcGqaN2JDpw",
+      "host": "YouTube",
+      "embed": false,
+      "title": "Radio Observatorio de Jicamarca",
+      "speakers": [
+        {
+          "name": "Marco Milla",
+          "affiliation": "Instituto Geofisico del Perú",
+          "slug": "marco-antonio-milla-bravo"
+        }
+      ],
+      "month": "2020-05"
+    },
+    {
+      "id": "yt-qyG7IPvJ2a4",
+      "series": "coloquio",
+      "date": "2020-04-23",
+      "minutes": 82,
+      "url": "https://www.youtube.com/watch?v=qyG7IPvJ2a4",
+      "host": "YouTube",
+      "embed": false,
+      "title": "Prueba nula de concentradores solares",
+      "speakers": [
+        {
+          "name": "Rufino Díaz",
+          "affiliation": "Instituto de Ciencias Aplicadas y Tecnología de la UNAM, México (ICAT-UNAM)"
+        }
+      ],
+      "month": "2020-04"
+    },
+    {
+      "id": "yt-Exa0bR9-M64",
+      "series": "coloquio",
+      "date": "2020-04-16",
+      "minutes": 82,
+      "url": "https://www.youtube.com/watch?v=Exa0bR9-M64",
+      "host": "YouTube",
+      "embed": false,
+      "title": "The dissolution of star clusters and the formation of wide binaries",
+      "speakers": [
+        {
+          "name": "César Guerra",
+          "affiliation": "Sección Física PUCP",
+          "slug": "cesar-augusto-guerra-gutierrez"
+        }
+      ],
+      "month": "2020-04"
     },
     {
       "id": "yt-psvik-BUkzQ",
