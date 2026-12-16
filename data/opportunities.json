@@ -51,6 +51,31 @@
     "url": "https://cdn.www.gob.pe/uploads/document/file/10917034/8795609-bases-cap-003-2026-drme.pdf"
   },
   {
+    "id": "bumeran-1118699380",
+    "source": "bumeran",
+    "employer": "PROMELSA",
+    "kind": "Privado",
+    "number": "",
+    "title": "Asistente de Metrología / Cercado de Lima",
+    "published": "2026-12-14",
+    "closes": "2027-03-14",
+    "place": "Cercado De Lima, Lima, Peru",
+    "unit": "Oficios y Otros",
+    "degrees": "Sistema Integrado de Gestión de PROMECAL. Realizar las demás actividades o tareas que su Jefe inmediato lo asigne. ¿Qué necesitas tener para trabajar con nosotros? Formación: Egresados o Bachiller en Física, Ingeniería Física o afines Experiencia: Experiencia de 6 meses en calibración de instrumentos. Conocimiento: Conocimiento en instrumentos de medición. Conocimiento: Conocimiento en calibración",
+    "physics": true,
+    "fields": [
+      "Física",
+      "Ingeniería física"
+    ],
+    "skills": [
+      "Metrología"
+    ],
+    "stipend": null,
+    "vacancies": 1,
+    "state": "activo",
+    "url": "https://www.bumeran.com.pe/empleos/asistente-de-metrologia-cercado-de-lima-promelsa-1118699380.html"
+  },
+  {
     "id": "gobpe-ingemmet-8926638-0",
     "source": "gobpe-ingemmet",
     "employer": "INGEMMET",
@@ -2421,6 +2446,7 @@
     "number": "Proceso de Nombramiento del Personal Administrativo Contratado bajo el Régimen del Decreto Legislativo N° 276",
     "title": "Proceso de Nombramiento del Personal Administrativo Contratado bajo el Régimen del Decreto Legislativo N° 276",
     "published": "2026-09-28",
+    "state": "retirado",
     "url": "https://www.gob.pe/institucion/inen/informes-publicaciones/8654678-proceso-de-nombramiento-del-personal-administrativo-contratado-bajo-el-regimen-del-decreto-legislativo-n-276"
   },
   {
@@ -33151,7 +33177,6 @@
     "published": "2023-09-20",
     "stipend": 4200.0,
     "vacancies": 1,
-    "state": "retirado",
     "url": "https://cdn.www.gob.pe/uploads/document/file/5162954/12%20-TECNICO%20INVESTIGADOR%20VI%20DGIOCC%20%5BR%5D%5BR%5D%5BR%5D.pdf"
   },
   {
