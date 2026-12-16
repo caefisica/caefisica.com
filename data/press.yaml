@@ -2663,3 +2663,43 @@
   title: Desarrollo tecnológico IGP
   url: https://www.youtube.com/watch?v=ONWEqZ-cvsM
   video: true
+- person: humberto-torreblanca
+  outlet: Modesto Montoya
+  date: 2020-09-06
+  title:
+    "Cómo lo hizo, Humberto Torreblanca. De niño jugaba con imanes, hoy
+    investiga fusión nuclear"
+  url: https://www.youtube.com/watch?v=M65nslFzD1o
+  video: true
+- person: humberto-torreblanca
+  outlet: RPP Noticias
+  date: 2023-12-30
+  title: "¿Cómo promover la ciencia en los niños en las vacaciones?"
+  url: https://www.youtube.com/watch?v=RsH0nIc7elY
+  video: true
+- person: humberto-torreblanca
+  outlet: Fusion Focused
+  date: 2023-04-10
+  title: Dr. Humberto Torreblanca
+  url: https://podcasts.apple.com/us/podcast/s2-e5-dr-humberto-torreblanca/id1579734265?i=1000608176395&uo=4
+  podcast: true
+- person: humberto-torreblanca
+  outlet: Yachaq Warmi
+  date: 2023-09-25
+  title:
+    "¿Sueñas con un doctorado en EEUU? TheGradSchoolApp, la herramienta secreta
+    para una postulación exitosa con Humberto Torreblanca, PhD"
+  url: https://podcasts.apple.com/us/podcast/sue%C3%B1as-con-un-doctorado-en-eeuu-thegradschoolapp-la/id1585035449?i=1000629117204&uo=4
+  podcast: true
+- person: luis-pablo-vilcapoma-lazaro
+  outlet: Grupo Civilízate
+  date: 2022-06-07
+  title: "Un Podcast Civilizado T4E2 | Luis Vilcapoma"
+  url: https://www.youtube.com/watch?v=6lxhuvpc9oA
+  video: true
+- person: luis-pablo-vilcapoma-lazaro
+  outlet: Centro Federado de Estudios Generales Ciencias
+  date: 2025-02-27
+  title: Ping Pong con profesores de Ciencias PUCP
+  url: https://www.youtube.com/watch?v=_TeDgNQzqdI
+  video: true
