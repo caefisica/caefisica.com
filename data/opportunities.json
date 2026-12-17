@@ -15,6 +15,54 @@
     "url": "https://www.igp.gob.pe/convocatorias/docs/2026/bases-proceso-cas-na-013-2026-igp-analista-de-aduanas-oa-ufl.pdf"
   },
   {
+    "id": "gobpe-ingemmet-8947330-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "number": "Convocatoria de Practicantes N° 061-2026 para la Dirección de Geología Regional – DGR",
+    "title": "Convocatoria de Practicantes N° 061-2026 para la Dirección de Geología Regional – DGR",
+    "published": "2026-12-16",
+    "stipend": 1400.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142729/8947330-bases-pro-061-2026-dgr.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8947329-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "number": "Convocatoria de Practicantes N° 060-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR",
+    "title": "Convocatoria de Practicantes N° 060-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR",
+    "published": "2026-12-16",
+    "stipend": 1400.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142728/8947329-bases-pro-060-2026-dgar.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8947328-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "number": "Convocatoria de Practicantes N° 059-2026 para la Dirección de Geología Regional – DGR",
+    "title": "Convocatoria de Practicantes N° 059-2026 para la Dirección de Geología Regional – DGR",
+    "published": "2026-12-16",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142727/8947328-bases-pre-059-2026-dgr.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8947327-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "number": "Convocatoria de Practicantes N° 058-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR",
+    "title": "Convocatoria de Practicantes N° 058-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR",
+    "published": "2026-12-16",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142726/8947327-bases-pre-058-2026-dgar.pdf"
+  },
+  {
     "id": "gobpe-ingemmet-8795689-0",
     "source": "gobpe-ingemmet",
     "employer": "INGEMMET",
@@ -2164,7 +2212,7 @@
     "number": "",
     "title": "Practicante PreProfesional Tutor(a) de Matemáticas - UTP Chimbote",
     "published": "2026-10-12",
-    "closes": "2027-02-09",
+    "closes": "2027-02-08",
     "place": "Chimbote, Ancash, Peru",
     "unit": "Ingenierías",
     "degrees": "fesional de tutor(a) de matemática” para nuestro campus de Chimbote . A continuación, los detalles. ¿A quiénes buscamos? Estudiante universitario a partir del 7mo ciclo de las carreras de Matemática, Física, Ingenierías o afines. Optimo conocimiento en Matemáticas. (Indispensable) Conocimiento de Microsoft Office a nivel intermedio. ¿Qué funciones realizarías? Brindar refuerzo académico mediante t",
@@ -2915,7 +2963,7 @@
     "number": "",
     "title": "Ingeniero Geofísico- Mina (14x7)",
     "published": "2026-09-06",
-    "closes": "2027-01-04",
+    "closes": "2026-12-16",
     "place": "Huancayo, Junin, Peru",
     "unit": "Minería, Petróleo y Gas",
     "degrees": "Buscamos un Ingeniero Geofísico para incorporarse a nuestra unidad minera ubicada en la zona centro del Perú, trabajando en un régimen atípico presencial de 14x7. El puesto estará a cargo del procesamiento y monitoreo de la sismicidad inducida, el análisis de riesgo sísmico minero y la gestión de la instrumentación geofísica/geomecánica instalada. Requisitos del Perfil: Mínimo 3 años de experienci",
@@ -2932,7 +2980,7 @@
     ],
     "stipend": null,
     "vacancies": 1,
-    "state": "activo",
+    "state": "offline",
     "url": "https://www.bumeran.com.pe/empleos/ingeniero-geofisico-mina-14x7-1118430674.html"
   },
   {
