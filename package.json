@@ -1,11 +1,11 @@
 {
-  "name": "@caefisica/caefisica.com",
+  "name": "@caefisica/web",
   "version": "0.9.6",
   "private": true,
   "author": "David Duran <contacto@altmails.com> (https://totallynotdavid.github.io/)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/caefisica/caefisica.com.git"
+    "url": "https://github.com/caefisica/web.git"
   },
   "funding": {
     "type": "individual",

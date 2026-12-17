@@ -17,7 +17,7 @@ channels:
       "Abre un issue en GitHub, o corrígelo tú desde «Edita esta página» al pie
       de cada guía."
     handle: "github.com"
-    url: "https://github.com/caefisica/caefisica.com/issues/new"
+    url: "https://github.com/caefisica/web/issues/new"
   - name: "Instagram"
     note: "Mensajes directos y novedades del centro."
     handle: "@caefisica"
