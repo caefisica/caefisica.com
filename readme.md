@@ -1,7 +1,7 @@
 # caefisica
 
-[![checks](https://github.com/caefisica/caefisica.com/actions/workflows/ci.yml/badge.svg)](https://github.com/caefisica/caefisica.com/actions/workflows/ci.yml)
-[![url health](https://github.com/caefisica/caefisica.com/actions/workflows/check_broken_links.yml/badge.svg)](https://github.com/caefisica/caefisica.com/actions/workflows/check_broken_links.yml)
+[![checks](https://github.com/caefisica/web/actions/workflows/ci.yml/badge.svg)](https://github.com/caefisica/web/actions/workflows/ci.yml)
+[![url health](https://github.com/caefisica/web/actions/workflows/check_broken_links.yml/badge.svg)](https://github.com/caefisica/web/actions/workflows/check_broken_links.yml)
 
 Sitio web del Centro de Apoyo al Estudiante de Física de la
 [Escuela Profesional de Física](https://fisica.unmsm.edu.pe) de la UNMSM: guías
@@ -14,7 +14,7 @@ estático hecho con [Hugo](https://gohugo.io), publicado en
 Necesitas [mise](https://mise.jdx.dev).
 
 ```bash
-git clone https://github.com/caefisica/caefisica.com.git caefisica
+git clone https://github.com/caefisica/web.git web
 cd caefisica
 mise install
 bun run dev

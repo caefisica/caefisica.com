@@ -29,7 +29,7 @@ schemaImageWidth = 1280
 schemaImageHeight = 640
 schemaTwitter = "https://twitter.com/caefisica"
 schemaLinkedIn = "https://www.linkedin.com/company/caefisica/"
-schemaGitHub = "https://github.com/caefisica/caefisica.com"
+schemaGitHub = "https://github.com/caefisica/web"
 
 themeColor = "#fff"
 
@@ -45,7 +45,7 @@ alert = false
 alertDismissable = true
 alertText = "Tenemos nueva charla 🥳: \"¿Cómo publicar en una revista científica en pregrado?\", regístrese <a href=\"https://forms.gle/bhDitoK3ymySbJgZ7\">aquí</a>."
 
-docsRepo = "https://github.com/caefisica/caefisica.com"
+docsRepo = "https://github.com/caefisica/web"
 docsRepoBranch = "master"
 editPage = true
 lastMod = true

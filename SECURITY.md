@@ -38,7 +38,7 @@ incluyendo pero no limitado a:
 ### Cómo reportar
 
 Para reportar un problema de seguridad, por favor abre un
-[aviso de seguridad privado en GitHub](https://github.com/caefisica/caefisica.com/security/advisories/new).
+[aviso de seguridad privado en GitHub](https://github.com/caefisica/web/security/advisories/new).
 
 En tu reporte, por favor incluye:
 
@@ -93,7 +93,7 @@ Please report any security issues you discover, including but not limited to:
 ### How to Report
 
 To report a security issue, please open a
-[private security advisory on GitHub](https://github.com/caefisica/caefisica.com/security/advisories/new).
+[private security advisory on GitHub](https://github.com/caefisica/web/security/advisories/new).
 
 In your report, please include:
 

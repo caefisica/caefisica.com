@@ -69,7 +69,7 @@ determinen otros miembros del equipo de mantenimiento del proyecto.
 El actual Comité de Ética consiste de:
 
 - David Duran
-  ([reporte privado en GitHub](https://github.com/caefisica/caefisica.com/security/advisories/new))
+  ([reporte privado en GitHub](https://github.com/caefisica/web/security/advisories/new))
 - Andrea Palacios
 - Liuba Ramos
 
