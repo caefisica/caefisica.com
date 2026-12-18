@@ -32,13 +32,14 @@ commit con la API de GitHub, que lo firma, porque `master` exige commits
 firmados y la organización no deja que Actions abra pull requests. La app
 `github-actions` está en la lista de excepciones de la regla de pull requests de
 `master`, así que ese commit pasa. El SENAMHI, el ITP y el INAIGEM rechazan las
-direcciones de fuera del Perú, así que esas tres pasan por un proxy HTTP en
-Lima: el runner entra a la tailnet como `tag:ci-harvest`, que solo alcanza ese
-proxy, y `OPP_PROXY` lo nombra. Las fuentes de portales distintos corren en
-paralelo; las de un mismo portal, una tras otra. `harvested.tsv` anota el último
-día en que terminó cada fuente. La corrida programada de `checks` falla cuando
-una fuente lleva tres días sin terminar, así que un portal que cambió de formato
-aparece como un job fallido. Para correr una sola fuente:
+direcciones de fuera del Perú y Bumeran responde 403 a los runners de GitHub,
+así que esas cuatro pasan por un proxy HTTP en Lima: el runner entra a la
+tailnet como `tag:ci-harvest`, que solo alcanza ese proxy, y `OPP_PROXY` lo
+nombra. Las fuentes de portales distintos corren en paralelo; las de un mismo
+portal, una tras otra. `harvested.tsv` anota el último día en que terminó cada
+fuente. La corrida programada de `checks` falla cuando una fuente lleva tres
+días sin terminar, así que un portal que cambió de formato aparece como un job
+fallido. Para correr una sola fuente:
 `uvx --with pypdf python -I harvest/opportunities/run.py igp`.
 
 Cada convocatoria tiene `id`, `source`, `employer`, `kind`, `number`, `title`,
