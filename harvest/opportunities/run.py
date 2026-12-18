@@ -10,8 +10,8 @@ older than a few days. The exit status is 1 when any source failed, after the
 build, so the postings that did arrive still reach the site.
 
 SENAMHI, ITP and INAIGEM refuse addresses outside Peru, cloud ones in São Paulo
-included. When OPP_PROXY names an HTTP proxy in Peru, those three go through it
-and the rest connect directly.
+included. Bumeran answers 403 to GitHub's runners. When OPP_PROXY names an HTTP
+proxy in Peru, those four go through it and the rest connect directly.
 """
 
 import concurrent.futures
@@ -29,7 +29,7 @@ OUT = os.path.join(HERE, "..", "..", "data", "opportunities.json")
 # hours, and the build, the checks and the cache save need the rest. A cold run
 # that misses the deadline resumes from the cached pages the next day.
 DEADLINE = time.monotonic() + 5 * 3600
-PERU_ONLY = {"senamhi", "itp", "inaigem"}
+PROXIED = {"senamhi", "itp", "inaigem", "bumeran"}
 
 SOURCES = {
     "igp": ["igp.py"],
@@ -53,7 +53,7 @@ def stamps():
 def environment(name):
     env = dict(os.environ)
     proxy = os.environ.get("OPP_PROXY")
-    if proxy and name in PERU_ONLY:
+    if proxy and name in PROXIED:
         env["HTTP_PROXY"] = env["HTTPS_PROXY"] = proxy
     return env
 

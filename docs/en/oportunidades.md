@@ -30,13 +30,14 @@ cache in the Actions cache. It runs the checks on the result, commits it to
 commit through GitHub's API, which signs it, because `master` requires signed
 commits and the organization does not let Actions open pull requests. The
 `github-actions` app is on the bypass list of `master`'s pull request rule, so
-that commit is allowed. SENAMHI, ITP and INAIGEM refuse addresses outside Peru,
-so those three go through an HTTP proxy in Lima: the runner joins the tailnet as
-`tag:ci-harvest`, which reaches only that proxy, and `OPP_PROXY` names it.
-Sources on different portals run in parallel; sources on one portal run in turn.
-`harvested.tsv` records the last day each source finished. The scheduled run of
-`checks` fails when a source has not finished in three days, so a portal that
-changed its layout shows up as a failed job. Run one source with
+that commit is allowed. SENAMHI, ITP and INAIGEM refuse addresses outside Peru
+and Bumeran answers 403 to GitHub's runners, so those four go through an HTTP
+proxy in Lima: the runner joins the tailnet as `tag:ci-harvest`, which reaches
+only that proxy, and `OPP_PROXY` names it. Sources on different portals run in
+parallel; sources on one portal run in turn. `harvested.tsv` records the last
+day each source finished. The scheduled run of `checks` fails when a source has
+not finished in three days, so a portal that changed its layout shows up as a
+failed job. Run one source with
 `uvx --with pypdf python -I harvest/opportunities/run.py igp`.
 
 Each call has `id`, `source`, `employer`, `kind`, `number`, `title`,
